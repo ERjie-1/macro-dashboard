@@ -1,8 +1,8 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-11-30",
-  "generatedAtUtc": "2026-11-30T21:31:20Z",
-  "generatedAtEt": "2026-11-30T16:31:20.302743-05:00",
+  "generatedAtUtc": "2026-11-30T23:01:42Z",
+  "generatedAtEt": "2026-11-30T18:01:42.744131-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
@@ -70,8 +70,8 @@
       "lagTradingDays": 1
     },
     "T10YIE": {
-      "lastDate": "2026-11-27",
-      "lagTradingDays": 1
+      "lastDate": "2026-11-30",
+      "lagTradingDays": 0
     },
     "NFCI": {
       "lastDate": "2026-11-20",
@@ -114,8 +114,8 @@
       "lagTradingDays": 0
     },
     "DX-Y.NYB": {
-      "lastDate": "2026-11-30",
-      "lagTradingDays": 0
+      "lastDate": null,
+      "lagTradingDays": null
     }
   },
   "marketCloseInputs": {
@@ -132,10 +132,10 @@
       "dailyReturnPct": -0.6728
     },
     "wti": {
-      "close": 82.63,
+      "close": 82.51,
       "prevClose": 83.08,
       "asOfDate": "2026-11-30",
-      "dailyReturnPct": -0.5417
+      "dailyReturnPct": -0.6861
     },
     "dxyBroad": {
       "close": 123.9881,
@@ -144,10 +144,9 @@
       "dailyReturnPct": -0.0929
     },
     "dxyIce": {
-      "close": 104.436,
-      "prevClose": 104.01,
-      "asOfDate": "2026-11-30",
-      "dailyReturnPct": 0.4096
+      "close": null,
+      "prevClose": null,
+      "asOfDate": null
     },
     "vix": {
       "close": 21.96,
@@ -390,18 +389,18 @@
       "lagTradingDays": 1
     },
     "t10yie": {
-      "score": 85.32,
+      "score": 85.33,
       "status": "Supportive",
       "rawValue": 0.0215,
       "scoreInput": 0.0215,
-      "rawPercentile5Y": 14.68,
+      "rawPercentile5Y": 14.67,
       "factorId": "t10yie",
       "slug": "10y-breakeven",
       "module": "rates",
       "direction": "lower_better",
       "weightInModule": 0.35,
-      "asOfDate": "2026-11-27",
-      "lagTradingDays": 1
+      "asOfDate": "2026-11-30",
+      "lagTradingDays": 0
     },
     "nfci": {
       "score": 47.98,
@@ -546,7 +545,7 @@
     "wti": {
       "score": 100.0,
       "status": "Supportive",
-      "rawValue": 82.629997,
+      "rawValue": 82.510002,
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 87.245,
@@ -600,7 +599,7 @@
   "trendDirection": "stable",
   "percentile5Y": 11.3,
   "lastUpdated": "Updated Nov 30, 2026",
-  "updatedAt": "2026-11-30T21:31:20Z",
+  "updatedAt": "2026-11-30T23:01:42Z",
   "trendData": [
     {
       "date": "7/24",
@@ -974,7 +973,7 @@
       "trendDirection": "stable",
       "percentile5Y": 15.3,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -4681,7 +4680,7 @@
       "trendDirection": "declining",
       "percentile5Y": 5.9,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -9635,7 +9634,7 @@
       "trendDirection": "declining",
       "percentile5Y": 63.7,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13338,7 +13337,7 @@
       "trendDirection": "stable",
       "percentile5Y": 50.8,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -14541,8 +14540,8 @@
           "id": "10y-breakeven",
           "name": "10Y Breakeven",
           "value": "2.15%",
-          "sevenDayChange": "\u2192 +0 bps",
-          "changeDirection": "flat",
+          "sevenDayChange": "\u2197 +0 bps",
+          "changeDirection": "up",
           "historicalPercentile5Y": 14.7,
           "status": "supportive",
           "velocity": "flat",
@@ -14911,7 +14910,7 @@
           "percentileData": [
             {
               "range": "0-10",
-              "freq": 115
+              "freq": 116
             },
             {
               "range": "10-20",
@@ -14943,16 +14942,16 @@
             },
             {
               "range": "80-90",
-              "freq": 126
+              "freq": 111
             },
             {
               "range": "90-100",
-              "freq": 126
+              "freq": 139
             }
           ],
           "isExtra": false,
           "factorId": "t10yie",
-          "score": 85.32
+          "score": 85.33
         },
         {
           "id": "5y-real-rate",
@@ -15796,7 +15795,7 @@
       "trendDirection": "declining",
       "percentile5Y": 18.7,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -15945,7 +15944,7 @@
         },
         {
           "date": "9/15",
-          "value": 56.5
+          "value": 56.4
         },
         {
           "date": "9/16",
@@ -17841,7 +17840,7 @@
       "trendDirection": "improving",
       "percentile5Y": 6.7,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -20301,7 +20300,7 @@
       "trendDirection": "stable",
       "percentile5Y": 79.4,
       "lastUpdated": "Updated Nov 30, 2026",
-      "updatedAt": "2026-11-30T21:31:20Z",
+      "updatedAt": "2026-11-30T23:01:42Z",
       "color": "#14b8a6",
       "trendData": [
         {
@@ -21503,8 +21502,8 @@
         {
           "id": "wti-oil",
           "name": "WTI Oil",
-          "value": "$82.63",
-          "sevenDayChange": "\u2197 +1.21%",
+          "value": "$82.51",
+          "sevenDayChange": "\u2197 +1.09%",
           "changeDirection": "up",
           "historicalPercentile5Y": 0.0,
           "status": "supportive",
@@ -21868,7 +21867,7 @@
             },
             {
               "date": "11/30",
-              "value": 82.63
+              "value": 82.51
             }
           ],
           "percentileData": [
