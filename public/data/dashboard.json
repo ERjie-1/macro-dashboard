@@ -1,8 +1,8 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-04",
-  "generatedAtUtc": "2026-12-04T21:31:13Z",
-  "generatedAtEt": "2026-12-04T16:31:13.832493-05:00",
+  "generatedAtUtc": "2026-12-04T23:01:32Z",
+  "generatedAtEt": "2026-12-04T18:01:32.449181-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
@@ -30,7 +30,7 @@
       "lagTradingDays": 1
     },
     "IORB": {
-      "lastDate": "2026-12-04",
+      "lastDate": "2026-12-07",
       "lagTradingDays": 0
     },
     "RRPONTSYAWARD": {
@@ -70,8 +70,8 @@
       "lagTradingDays": 1
     },
     "T10YIE": {
-      "lastDate": "2026-12-03",
-      "lagTradingDays": 1
+      "lastDate": "2026-12-04",
+      "lagTradingDays": 0
     },
     "NFCI": {
       "lastDate": "2026-11-27",
@@ -94,8 +94,8 @@
       "lagTradingDays": 0
     },
     "^VIX": {
-      "lastDate": null,
-      "lagTradingDays": null
+      "lastDate": "2026-12-04",
+      "lagTradingDays": 0
     },
     "^OVX": {
       "lastDate": "2026-12-03",
@@ -132,10 +132,10 @@
       "dailyReturnPct": 1.193
     },
     "wti": {
-      "close": 83.03,
+      "close": 83.07,
       "prevClose": 84.36,
       "asOfDate": "2026-12-04",
-      "dailyReturnPct": -1.5766
+      "dailyReturnPct": -1.5292
     },
     "dxyBroad": {
       "close": 123.9881,
@@ -144,15 +144,16 @@
       "dailyReturnPct": -0.0929
     },
     "dxyIce": {
-      "close": 104.936,
+      "close": 104.945,
       "prevClose": 105.04,
       "asOfDate": "2026-12-04",
-      "dailyReturnPct": -0.099
+      "dailyReturnPct": -0.0904
     },
     "vix": {
-      "close": null,
-      "prevClose": null,
-      "asOfDate": null
+      "close": 21.67,
+      "prevClose": 18.46,
+      "asOfDate": "2026-12-04",
+      "dailyReturnPct": 17.389
     },
     "us10yYieldPct": {
       "close": 5.08,
@@ -389,18 +390,18 @@
       "lagTradingDays": 1
     },
     "t10yie": {
-      "score": 86.05,
+      "score": 86.84,
       "status": "Supportive",
-      "rawValue": 0.0213,
-      "scoreInput": 0.0213,
-      "rawPercentile5Y": 13.95,
+      "rawValue": 0.0211,
+      "scoreInput": 0.0211,
+      "rawPercentile5Y": 13.16,
       "factorId": "t10yie",
       "slug": "10y-breakeven",
       "module": "rates",
       "direction": "lower_better",
       "weightInModule": 0.35,
-      "asOfDate": "2026-12-03",
-      "lagTradingDays": 1
+      "asOfDate": "2026-12-04",
+      "lagTradingDays": 0
     },
     "nfci": {
       "score": 38.33,
@@ -455,6 +456,34 @@
       "module": "credit",
       "direction": "higher_better",
       "weightInModule": 0.2,
+      "asOfDate": "2026-12-04",
+      "lagTradingDays": 0
+    },
+    "vix": {
+      "score": 32.7,
+      "status": "Restrictive",
+      "rawValue": 21.67,
+      "scoreInput": 21.67,
+      "rawPercentile5Y": 67.3,
+      "factorId": "vix",
+      "slug": "vix",
+      "module": "risk",
+      "direction": "lower_better",
+      "weightInModule": 0.3,
+      "asOfDate": "2026-12-04",
+      "lagTradingDays": 0
+    },
+    "vix_term_structure": {
+      "score": 15.0,
+      "status": "Restrictive",
+      "rawValue": 0.961402,
+      "scoreInput": 0.961402,
+      "rawPercentile5Y": 85.0,
+      "factorId": "vix_term_structure",
+      "slug": "vix-term-structure",
+      "module": "risk",
+      "direction": "lower_better",
+      "weightInModule": 0.25,
       "asOfDate": "2026-12-04",
       "lagTradingDays": 0
     },
@@ -517,7 +546,7 @@
     "wti": {
       "score": 100.0,
       "status": "Supportive",
-      "rawValue": 83.029999,
+      "rawValue": 83.07,
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 87.245,
@@ -565,317 +594,317 @@
       "lagTradingDays": 3
     }
   },
-  "score": 37.5,
-  "prevScore": 38.1,
+  "score": 37.6,
+  "prevScore": 37.7,
   "trendDays": 2,
-  "trendDirection": "improving",
-  "percentile5Y": 12.1,
+  "trendDirection": "declining",
+  "percentile5Y": 9.7,
   "lastUpdated": "Updated Dec 04, 2026",
-  "updatedAt": "2026-12-04T21:31:13Z",
+  "updatedAt": "2026-12-04T23:01:32Z",
   "trendData": [
     {
       "date": "7/30",
-      "value": 51.5
+      "value": 51.1
     },
     {
       "date": "7/31",
-      "value": 49.0
-    },
-    {
-      "date": "8/3",
-      "value": 50.0
-    },
-    {
-      "date": "8/4",
-      "value": 50.2
-    },
-    {
-      "date": "8/5",
-      "value": 50.3
-    },
-    {
-      "date": "8/6",
-      "value": 49.5
-    },
-    {
-      "date": "8/7",
-      "value": 51.6
-    },
-    {
-      "date": "8/10",
-      "value": 50.8
-    },
-    {
-      "date": "8/11",
-      "value": 51.8
-    },
-    {
-      "date": "8/12",
-      "value": 53.4
-    },
-    {
-      "date": "8/13",
-      "value": 54.0
-    },
-    {
-      "date": "8/14",
-      "value": 53.9
-    },
-    {
-      "date": "8/17",
-      "value": 52.8
-    },
-    {
-      "date": "8/18",
-      "value": 54.1
-    },
-    {
-      "date": "8/19",
-      "value": 52.5
-    },
-    {
-      "date": "8/20",
-      "value": 50.8
-    },
-    {
-      "date": "8/21",
-      "value": 50.8
-    },
-    {
-      "date": "8/24",
-      "value": 52.4
-    },
-    {
-      "date": "8/25",
-      "value": 50.4
-    },
-    {
-      "date": "8/26",
-      "value": 50.7
-    },
-    {
-      "date": "8/27",
-      "value": 51.0
-    },
-    {
-      "date": "8/28",
       "value": 50.5
     },
     {
-      "date": "8/31",
-      "value": 50.0
-    },
-    {
-      "date": "9/1",
-      "value": 45.4
-    },
-    {
-      "date": "9/2",
-      "value": 50.3
-    },
-    {
-      "date": "9/3",
-      "value": 49.0
-    },
-    {
-      "date": "9/4",
+      "date": "8/3",
       "value": 51.3
     },
     {
-      "date": "9/8",
-      "value": 48.7
+      "date": "8/4",
+      "value": 50.7
     },
     {
-      "date": "9/9",
-      "value": 51.2
+      "date": "8/5",
+      "value": 52.0
     },
     {
-      "date": "9/10",
-      "value": 49.8
+      "date": "8/6",
+      "value": 51.9
     },
     {
-      "date": "9/11",
-      "value": 50.3
+      "date": "8/7",
+      "value": 53.8
     },
     {
-      "date": "9/14",
-      "value": 50.1
+      "date": "8/10",
+      "value": 52.6
     },
     {
-      "date": "9/15",
-      "value": 49.1
+      "date": "8/11",
+      "value": 53.9
     },
     {
-      "date": "9/16",
-      "value": 48.9
+      "date": "8/12",
+      "value": 55.6
     },
     {
-      "date": "9/17",
-      "value": 49.3
+      "date": "8/13",
+      "value": 56.3
     },
     {
-      "date": "9/18",
-      "value": 49.7
+      "date": "8/14",
+      "value": 56.2
     },
     {
-      "date": "9/21",
-      "value": 48.5
+      "date": "8/17",
+      "value": 54.4
     },
     {
-      "date": "9/22",
-      "value": 48.9
+      "date": "8/18",
+      "value": 55.5
     },
     {
-      "date": "9/23",
+      "date": "8/19",
+      "value": 54.7
+    },
+    {
+      "date": "8/20",
+      "value": 52.3
+    },
+    {
+      "date": "8/21",
+      "value": 53.0
+    },
+    {
+      "date": "8/24",
+      "value": 53.9
+    },
+    {
+      "date": "8/25",
+      "value": 52.7
+    },
+    {
+      "date": "8/26",
+      "value": 53.1
+    },
+    {
+      "date": "8/27",
+      "value": 53.9
+    },
+    {
+      "date": "8/28",
+      "value": 53.7
+    },
+    {
+      "date": "8/31",
+      "value": 52.3
+    },
+    {
+      "date": "9/1",
       "value": 46.7
     },
     {
+      "date": "9/2",
+      "value": 52.3
+    },
+    {
+      "date": "9/3",
+      "value": 52.3
+    },
+    {
+      "date": "9/4",
+      "value": 53.5
+    },
+    {
+      "date": "9/8",
+      "value": 50.5
+    },
+    {
+      "date": "9/9",
+      "value": 52.4
+    },
+    {
+      "date": "9/10",
+      "value": 49.6
+    },
+    {
+      "date": "9/11",
+      "value": 52.4
+    },
+    {
+      "date": "9/14",
+      "value": 51.0
+    },
+    {
+      "date": "9/15",
+      "value": 50.5
+    },
+    {
+      "date": "9/16",
+      "value": 49.7
+    },
+    {
+      "date": "9/17",
+      "value": 52.2
+    },
+    {
+      "date": "9/18",
+      "value": 53.3
+    },
+    {
+      "date": "9/21",
+      "value": 52.2
+    },
+    {
+      "date": "9/22",
+      "value": 52.7
+    },
+    {
+      "date": "9/23",
+      "value": 49.4
+    },
+    {
       "date": "9/24",
-      "value": 47.5
+      "value": 49.7
     },
     {
       "date": "9/25",
-      "value": 46.5
+      "value": 49.2
     },
     {
       "date": "9/28",
-      "value": 44.5
+      "value": 45.8
     },
     {
       "date": "9/29",
-      "value": 44.2
+      "value": 45.6
     },
     {
       "date": "9/30",
-      "value": 43.6
-    },
-    {
-      "date": "10/1",
-      "value": 40.3
-    },
-    {
-      "date": "10/2",
-      "value": 42.0
-    },
-    {
-      "date": "10/5",
-      "value": 42.5
-    },
-    {
-      "date": "10/6",
-      "value": 42.6
-    },
-    {
-      "date": "10/7",
-      "value": 43.4
-    },
-    {
-      "date": "10/8",
-      "value": 43.4
-    },
-    {
-      "date": "10/9",
-      "value": 44.8
-    },
-    {
-      "date": "10/12",
-      "value": 45.3
-    },
-    {
-      "date": "10/13",
-      "value": 46.5
-    },
-    {
-      "date": "10/14",
       "value": 44.9
     },
     {
-      "date": "10/15",
-      "value": 45.2
-    },
-    {
-      "date": "10/16",
-      "value": 43.3
-    },
-    {
-      "date": "10/19",
-      "value": 43.5
-    },
-    {
-      "date": "10/20",
-      "value": 42.0
-    },
-    {
-      "date": "10/21",
-      "value": 42.8
-    },
-    {
-      "date": "10/22",
+      "date": "10/1",
       "value": 41.7
     },
     {
+      "date": "10/2",
+      "value": 44.4
+    },
+    {
+      "date": "10/5",
+      "value": 44.3
+    },
+    {
+      "date": "10/6",
+      "value": 44.9
+    },
+    {
+      "date": "10/7",
+      "value": 46.0
+    },
+    {
+      "date": "10/8",
+      "value": 46.0
+    },
+    {
+      "date": "10/9",
+      "value": 48.0
+    },
+    {
+      "date": "10/12",
+      "value": 48.1
+    },
+    {
+      "date": "10/13",
+      "value": 49.4
+    },
+    {
+      "date": "10/14",
+      "value": 46.4
+    },
+    {
+      "date": "10/15",
+      "value": 47.0
+    },
+    {
+      "date": "10/16",
+      "value": 43.0
+    },
+    {
+      "date": "10/19",
+      "value": 44.1
+    },
+    {
+      "date": "10/20",
+      "value": 43.5
+    },
+    {
+      "date": "10/21",
+      "value": 44.6
+    },
+    {
+      "date": "10/22",
+      "value": 42.4
+    },
+    {
       "date": "10/23",
-      "value": 39.8
+      "value": 40.3
     },
     {
       "date": "10/26",
-      "value": 38.6
+      "value": 39.7
     },
     {
       "date": "10/27",
-      "value": 38.5
+      "value": 40.1
     },
     {
       "date": "10/28",
-      "value": 35.0
+      "value": 37.3
     },
     {
       "date": "10/29",
-      "value": 35.4
+      "value": 37.5
     },
     {
       "date": "10/30",
-      "value": 33.1
+      "value": 34.3
     },
     {
       "date": "11/2",
-      "value": 33.6
+      "value": 34.2
     },
     {
       "date": "11/3",
-      "value": 33.7
+      "value": 34.0
     },
     {
       "date": "11/4",
-      "value": 36.8
+      "value": 39.7
     },
     {
       "date": "11/5",
-      "value": 36.2
+      "value": 35.7
     },
     {
       "date": "11/6",
-      "value": 38.4
+      "value": 38.1
     },
     {
       "date": "11/9",
-      "value": 40.7
+      "value": 41.7
     },
     {
       "date": "11/10",
-      "value": 43.2
+      "value": 44.5
     },
     {
       "date": "11/11",
-      "value": 44.7
+      "value": 47.0
     },
     {
       "date": "11/12",
-      "value": 43.1
+      "value": 44.7
     },
     {
       "date": "11/13",
-      "value": 42.0
+      "value": 43.5
     },
     {
       "date": "11/16",
@@ -883,55 +912,55 @@
     },
     {
       "date": "11/17",
-      "value": 39.9
-    },
-    {
-      "date": "11/18",
-      "value": 42.1
-    },
-    {
-      "date": "11/19",
-      "value": 41.3
-    },
-    {
-      "date": "11/20",
-      "value": 36.9
-    },
-    {
-      "date": "11/23",
-      "value": 39.9
-    },
-    {
-      "date": "11/24",
       "value": 39.6
     },
     {
+      "date": "11/18",
+      "value": 42.0
+    },
+    {
+      "date": "11/19",
+      "value": 40.9
+    },
+    {
+      "date": "11/20",
+      "value": 36.1
+    },
+    {
+      "date": "11/23",
+      "value": 39.7
+    },
+    {
+      "date": "11/24",
+      "value": 39.2
+    },
+    {
       "date": "11/25",
-      "value": 38.5
+      "value": 37.8
     },
     {
       "date": "11/27",
-      "value": 38.1
+      "value": 37.7
     },
     {
       "date": "11/30",
-      "value": 38.0
+      "value": 38.2
     },
     {
       "date": "12/1",
-      "value": 38.5
+      "value": 39.4
     },
     {
       "date": "12/2",
-      "value": 36.7
+      "value": 38.3
     },
     {
       "date": "12/3",
-      "value": 37.3
+      "value": 38.9
     },
     {
       "date": "12/4",
-      "value": 37.5
+      "value": 37.6
     }
   ],
   "modules": [
@@ -945,7 +974,7 @@
       "trendDirection": "stable",
       "percentile5Y": 8.3,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -4652,7 +4681,7 @@
       "trendDirection": "improving",
       "percentile5Y": 12.6,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -8355,7 +8384,7 @@
           "value": "3.90%",
           "sevenDayChange": "\u2192 +0 bps",
           "changeDirection": "flat",
-          "historicalPercentile5Y": 38.0,
+          "historicalPercentile5Y": 37.9,
           "status": "neutral",
           "velocity": "flat",
           "trendData": [
@@ -8723,7 +8752,7 @@
           "percentileData": [
             {
               "range": "0-10",
-              "freq": 151
+              "freq": 148
             },
             {
               "range": "10-20",
@@ -8739,7 +8768,7 @@
             },
             {
               "range": "40-50",
-              "freq": 205
+              "freq": 208
             },
             {
               "range": "50-60",
@@ -9606,7 +9635,7 @@
       "trendDirection": "stable",
       "percentile5Y": 60.3,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13302,14 +13331,14 @@
     {
       "slug": "rates",
       "name": "Rates",
-      "score": 36.0,
+      "score": 36.3,
       "prevScore": 37.0,
-      "sevenDayChangePct": -2.7,
+      "sevenDayChangePct": -1.89,
       "trendDays": 2,
       "trendDirection": "stable",
-      "percentile5Y": 48.6,
+      "percentile5Y": 49.0,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13670,7 +13699,7 @@
         },
         {
           "date": "12/4",
-          "value": 36.0
+          "value": 36.3
         }
       ],
       "factors": [
@@ -14511,10 +14540,10 @@
         {
           "id": "10y-breakeven",
           "name": "10Y Breakeven",
-          "value": "2.13%",
+          "value": "2.11%",
           "sevenDayChange": "\u2198 -0 bps",
           "changeDirection": "down",
-          "historicalPercentile5Y": 14.0,
+          "historicalPercentile5Y": 13.2,
           "status": "supportive",
           "velocity": "flat",
           "trendData": [
@@ -14876,13 +14905,13 @@
             },
             {
               "date": "12/4",
-              "value": 0.0213
+              "value": 0.0211
             }
           ],
           "percentileData": [
             {
               "range": "0-10",
-              "freq": 119
+              "freq": 120
             },
             {
               "range": "10-20",
@@ -14923,7 +14952,7 @@
           ],
           "isExtra": false,
           "factorId": "t10yie",
-          "score": 86.05
+          "score": 86.84
         },
         {
           "id": "5y-real-rate",
@@ -15767,7 +15796,7 @@
       "trendDirection": "declining",
       "percentile5Y": 13.8,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -16609,7 +16638,7 @@
             },
             {
               "date": "8/17",
-              "value": 0.0106
+              "value": 0.0107
             },
             {
               "date": "8/18",
@@ -17805,378 +17834,1212 @@
     {
       "slug": "risk",
       "name": "Risk",
-      "score": 23.5,
-      "prevScore": 20.4,
-      "sevenDayChangePct": 15.2,
+      "score": 24.1,
+      "prevScore": 17.6,
+      "sevenDayChangePct": 36.93,
       "trendDays": 2,
       "trendDirection": "declining",
-      "percentile5Y": 18.3,
+      "percentile5Y": 8.6,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#ef4444",
       "trendData": [
         {
           "date": "7/30",
-          "value": 65.6
+          "value": 62.4
         },
         {
           "date": "7/31",
-          "value": 58.5
+          "value": 68.5
         },
         {
           "date": "8/3",
-          "value": 61.8
+          "value": 70.8
         },
         {
           "date": "8/4",
-          "value": 63.7
+          "value": 67.0
         },
         {
           "date": "8/5",
-          "value": 57.3
+          "value": 69.5
         },
         {
           "date": "8/6",
-          "value": 55.4
+          "value": 72.6
         },
         {
           "date": "8/7",
-          "value": 62.0
+          "value": 77.2
         },
         {
           "date": "8/10",
-          "value": 62.2
+          "value": 74.5
         },
         {
           "date": "8/11",
-          "value": 60.6
+          "value": 74.9
         },
         {
           "date": "8/12",
-          "value": 64.4
+          "value": 79.4
         },
         {
           "date": "8/13",
-          "value": 62.0
+          "value": 78.1
         },
         {
           "date": "8/14",
-          "value": 64.5
+          "value": 80.3
         },
         {
           "date": "8/17",
-          "value": 67.9
+          "value": 79.0
         },
         {
           "date": "8/18",
-          "value": 63.4
+          "value": 73.4
         },
         {
           "date": "8/19",
-          "value": 60.7
+          "value": 76.3
         },
         {
           "date": "8/20",
-          "value": 56.9
+          "value": 67.6
         },
         {
           "date": "8/21",
-          "value": 58.0
+          "value": 72.8
         },
         {
           "date": "8/24",
-          "value": 52.6
+          "value": 63.7
         },
         {
           "date": "8/25",
-          "value": 46.2
+          "value": 62.7
         },
         {
           "date": "8/26",
-          "value": 47.2
+          "value": 64.1
         },
         {
           "date": "8/27",
-          "value": 48.1
+          "value": 68.7
         },
         {
           "date": "8/28",
-          "value": 46.2
+          "value": 68.2
         },
         {
           "date": "8/31",
-          "value": 47.9
+          "value": 64.3
         },
         {
           "date": "9/1",
-          "value": 42.4
+          "value": 52.0
         },
         {
           "date": "9/2",
-          "value": 49.7
+          "value": 63.2
         },
         {
           "date": "9/3",
-          "value": 45.2
+          "value": 68.4
         },
         {
           "date": "9/4",
-          "value": 57.1
+          "value": 72.8
         },
         {
           "date": "9/8",
-          "value": 49.9
+          "value": 62.5
         },
         {
           "date": "9/9",
-          "value": 48.3
+          "value": 56.6
         },
         {
           "date": "9/10",
-          "value": 51.0
+          "value": 49.6
         },
         {
           "date": "9/11",
-          "value": 46.9
+          "value": 61.6
         },
         {
           "date": "9/14",
-          "value": 43.6
+          "value": 50.5
         },
         {
           "date": "9/15",
-          "value": 37.7
+          "value": 47.2
         },
         {
           "date": "9/16",
-          "value": 40.5
+          "value": 45.9
         },
         {
           "date": "9/17",
-          "value": 43.3
+          "value": 63.8
         },
         {
           "date": "9/18",
-          "value": 41.3
+          "value": 66.7
         },
         {
           "date": "9/21",
-          "value": 38.3
+          "value": 64.1
         },
         {
           "date": "9/22",
-          "value": 42.6
+          "value": 69.0
         },
         {
           "date": "9/23",
-          "value": 45.3
+          "value": 64.4
         },
         {
           "date": "9/24",
-          "value": 46.9
+          "value": 62.1
         },
         {
           "date": "9/25",
-          "value": 49.4
+          "value": 68.2
         },
         {
           "date": "9/28",
-          "value": 47.5
+          "value": 56.2
         },
         {
           "date": "9/29",
-          "value": 44.1
+          "value": 54.0
         },
         {
           "date": "9/30",
-          "value": 43.7
+          "value": 52.5
         },
         {
           "date": "10/1",
-          "value": 44.4
+          "value": 53.6
         },
         {
           "date": "10/2",
-          "value": 45.7
+          "value": 62.4
         },
         {
           "date": "10/5",
-          "value": 47.8
+          "value": 60.6
         },
         {
           "date": "10/6",
-          "value": 47.3
+          "value": 63.8
         },
         {
           "date": "10/7",
-          "value": 43.9
+          "value": 62.0
         },
         {
           "date": "10/8",
-          "value": 41.0
+          "value": 59.6
         },
         {
           "date": "10/9",
-          "value": 42.3
+          "value": 64.4
         },
         {
           "date": "10/12",
-          "value": 41.0
+          "value": 60.7
         },
         {
           "date": "10/13",
-          "value": 39.2
+          "value": 59.5
         },
         {
           "date": "10/14",
-          "value": 34.6
+          "value": 45.4
         },
         {
           "date": "10/15",
-          "value": 35.7
+          "value": 48.1
         },
         {
           "date": "10/16",
-          "value": 30.2
+          "value": 28.4
         },
         {
           "date": "10/19",
-          "value": 30.2
+          "value": 34.5
         },
         {
           "date": "10/20",
-          "value": 29.7
+          "value": 39.9
         },
         {
           "date": "10/21",
-          "value": 33.7
+          "value": 46.4
         },
         {
           "date": "10/22",
-          "value": 25.5
+          "value": 30.6
         },
         {
           "date": "10/23",
-          "value": 26.3
+          "value": 29.7
         },
         {
           "date": "10/26",
-          "value": 27.8
+          "value": 35.4
         },
         {
           "date": "10/27",
-          "value": 31.1
+          "value": 42.2
         },
         {
           "date": "10/28",
-          "value": 29.4
+          "value": 45.5
         },
         {
           "date": "10/29",
-          "value": 27.4
+          "value": 42.4
         },
         {
           "date": "10/30",
-          "value": 19.9
+          "value": 28.3
         },
         {
           "date": "11/2",
-          "value": 16.2
+          "value": 20.1
         },
         {
           "date": "11/3",
-          "value": 20.4
+          "value": 22.3
         },
         {
           "date": "11/4",
-          "value": 21.9
+          "value": 42.5
         },
         {
           "date": "11/5",
-          "value": 12.2
+          "value": 8.7
         },
         {
           "date": "11/6",
-          "value": 14.0
+          "value": 11.9
         },
         {
           "date": "11/9",
-          "value": 16.9
+          "value": 24.1
         },
         {
           "date": "11/10",
-          "value": 16.8
-        },
-        {
-          "date": "11/11",
-          "value": 19.3
-        },
-        {
-          "date": "11/12",
-          "value": 17.6
-        },
-        {
-          "date": "11/13",
-          "value": 16.6
-        },
-        {
-          "date": "11/16",
-          "value": 16.1
-        },
-        {
-          "date": "11/17",
-          "value": 15.1
-        },
-        {
-          "date": "11/18",
-          "value": 14.9
-        },
-        {
-          "date": "11/19",
-          "value": 11.0
-        },
-        {
-          "date": "11/20",
-          "value": 11.8
-        },
-        {
-          "date": "11/23",
-          "value": 11.5
-        },
-        {
-          "date": "11/24",
-          "value": 13.6
-        },
-        {
-          "date": "11/25",
-          "value": 15.2
-        },
-        {
-          "date": "11/27",
-          "value": 20.4
-        },
-        {
-          "date": "11/30",
-          "value": 19.6
-        },
-        {
-          "date": "12/1",
           "value": 26.1
         },
         {
+          "date": "11/11",
+          "value": 35.2
+        },
+        {
+          "date": "11/12",
+          "value": 29.1
+        },
+        {
+          "date": "11/13",
+          "value": 27.0
+        },
+        {
+          "date": "11/16",
+          "value": 16.6
+        },
+        {
+          "date": "11/17",
+          "value": 13.0
+        },
+        {
+          "date": "11/18",
+          "value": 13.8
+        },
+        {
+          "date": "11/19",
+          "value": 8.2
+        },
+        {
+          "date": "11/20",
+          "value": 5.9
+        },
+        {
+          "date": "11/23",
+          "value": 9.9
+        },
+        {
+          "date": "11/24",
+          "value": 11.2
+        },
+        {
+          "date": "11/25",
+          "value": 10.1
+        },
+        {
+          "date": "11/27",
+          "value": 17.6
+        },
+        {
+          "date": "11/30",
+          "value": 21.1
+        },
+        {
+          "date": "12/1",
+          "value": 32.4
+        },
+        {
           "date": "12/2",
-          "value": 24.7
+          "value": 36.0
         },
         {
           "date": "12/3",
-          "value": 24.2
+          "value": 35.4
         },
         {
           "date": "12/4",
-          "value": 23.5
+          "value": 24.1
         }
       ],
       "factors": [
+        {
+          "id": "vix",
+          "name": "VIX",
+          "value": "21.67",
+          "sevenDayChange": "\u2198 -2.14%",
+          "changeDirection": "down",
+          "historicalPercentile5Y": 67.3,
+          "status": "restrictive",
+          "velocity": "rising",
+          "trendData": [
+            {
+              "date": "7/30",
+              "value": 17.09
+            },
+            {
+              "date": "7/31",
+              "value": 15.99
+            },
+            {
+              "date": "8/3",
+              "value": 15.86
+            },
+            {
+              "date": "8/4",
+              "value": 16.5
+            },
+            {
+              "date": "8/5",
+              "value": 15.81
+            },
+            {
+              "date": "8/6",
+              "value": 15.15
+            },
+            {
+              "date": "8/7",
+              "value": 14.9
+            },
+            {
+              "date": "8/10",
+              "value": 15.46
+            },
+            {
+              "date": "8/11",
+              "value": 15.28
+            },
+            {
+              "date": "8/12",
+              "value": 14.55
+            },
+            {
+              "date": "8/13",
+              "value": 14.63
+            },
+            {
+              "date": "8/14",
+              "value": 14.25
+            },
+            {
+              "date": "8/17",
+              "value": 15.19
+            },
+            {
+              "date": "8/18",
+              "value": 15.84
+            },
+            {
+              "date": "8/19",
+              "value": 14.89
+            },
+            {
+              "date": "8/20",
+              "value": 16.01
+            },
+            {
+              "date": "8/21",
+              "value": 15.13
+            },
+            {
+              "date": "8/24",
+              "value": 15.85
+            },
+            {
+              "date": "8/25",
+              "value": 15.45
+            },
+            {
+              "date": "8/26",
+              "value": 15.21
+            },
+            {
+              "date": "8/27",
+              "value": 14.51
+            },
+            {
+              "date": "8/28",
+              "value": 14.43
+            },
+            {
+              "date": "8/31",
+              "value": 14.92
+            },
+            {
+              "date": "9/1",
+              "value": 16.34
+            },
+            {
+              "date": "9/2",
+              "value": 15.2
+            },
+            {
+              "date": "9/3",
+              "value": 14.32
+            },
+            {
+              "date": "9/4",
+              "value": 14.53
+            },
+            {
+              "date": "9/8",
+              "value": 15.72
+            },
+            {
+              "date": "9/9",
+              "value": 16.46
+            },
+            {
+              "date": "9/10",
+              "value": 17.84
+            },
+            {
+              "date": "9/11",
+              "value": 15.84
+            },
+            {
+              "date": "9/14",
+              "value": 17.1
+            },
+            {
+              "date": "9/15",
+              "value": 17.2
+            },
+            {
+              "date": "9/16",
+              "value": 17.71
+            },
+            {
+              "date": "9/17",
+              "value": 15.44
+            },
+            {
+              "date": "9/18",
+              "value": 14.81
+            },
+            {
+              "date": "9/21",
+              "value": 14.87
+            },
+            {
+              "date": "9/22",
+              "value": 14.21
+            },
+            {
+              "date": "9/23",
+              "value": 15.18
+            },
+            {
+              "date": "9/24",
+              "value": 15.67
+            },
+            {
+              "date": "9/25",
+              "value": 14.87
+            },
+            {
+              "date": "9/28",
+              "value": 16.07
+            },
+            {
+              "date": "9/29",
+              "value": 16.04
+            },
+            {
+              "date": "9/30",
+              "value": 16.34
+            },
+            {
+              "date": "10/1",
+              "value": 16.39
+            },
+            {
+              "date": "10/2",
+              "value": 15.31
+            },
+            {
+              "date": "10/5",
+              "value": 15.52
+            },
+            {
+              "date": "10/6",
+              "value": 15.01
+            },
+            {
+              "date": "10/7",
+              "value": 15.08
+            },
+            {
+              "date": "10/8",
+              "value": 15.41
+            },
+            {
+              "date": "10/9",
+              "value": 14.84
+            },
+            {
+              "date": "10/12",
+              "value": 15.21
+            },
+            {
+              "date": "10/13",
+              "value": 15.27
+            },
+            {
+              "date": "10/14",
+              "value": 16.87
+            },
+            {
+              "date": "10/15",
+              "value": 16.46
+            },
+            {
+              "date": "10/16",
+              "value": 19.99
+            },
+            {
+              "date": "10/19",
+              "value": 18.44
+            },
+            {
+              "date": "10/20",
+              "value": 17.31
+            },
+            {
+              "date": "10/21",
+              "value": 16.68
+            },
+            {
+              "date": "10/22",
+              "value": 19.03
+            },
+            {
+              "date": "10/23",
+              "value": 19.45
+            },
+            {
+              "date": "10/26",
+              "value": 18.39
+            },
+            {
+              "date": "10/27",
+              "value": 17.52
+            },
+            {
+              "date": "10/28",
+              "value": 16.91
+            },
+            {
+              "date": "10/29",
+              "value": 17.2
+            },
+            {
+              "date": "10/30",
+              "value": 19.42
+            },
+            {
+              "date": "11/2",
+              "value": 21.15
+            },
+            {
+              "date": "11/3",
+              "value": 20.83
+            },
+            {
+              "date": "11/4",
+              "value": 16.61
+            },
+            {
+              "date": "11/5",
+              "value": 28.18
+            },
+            {
+              "date": "11/6",
+              "value": 25.64
+            },
+            {
+              "date": "11/9",
+              "value": 19.92
+            },
+            {
+              "date": "11/10",
+              "value": 19.46
+            },
+            {
+              "date": "11/11",
+              "value": 17.49
+            },
+            {
+              "date": "11/12",
+              "value": 18.7
+            },
+            {
+              "date": "11/13",
+              "value": 19.3
+            },
+            {
+              "date": "11/16",
+              "value": 22.91
+            },
+            {
+              "date": "11/17",
+              "value": 25.46
+            },
+            {
+              "date": "11/18",
+              "value": 24.56
+            },
+            {
+              "date": "11/19",
+              "value": 28.44
+            },
+            {
+              "date": "11/20",
+              "value": 35.89
+            },
+            {
+              "date": "11/23",
+              "value": 26.62
+            },
+            {
+              "date": "11/24",
+              "value": 26.36
+            },
+            {
+              "date": "11/25",
+              "value": 28.29
+            },
+            {
+              "date": "11/27",
+              "value": 23.81
+            },
+            {
+              "date": "11/30",
+              "value": 21.96
+            },
+            {
+              "date": "12/1",
+              "value": 19.26
+            },
+            {
+              "date": "12/2",
+              "value": 18.38
+            },
+            {
+              "date": "12/3",
+              "value": 18.46
+            },
+            {
+              "date": "12/4",
+              "value": 21.67
+            }
+          ],
+          "percentileData": [
+            {
+              "range": "0-10",
+              "freq": 126
+            },
+            {
+              "range": "10-20",
+              "freq": 125
+            },
+            {
+              "range": "20-30",
+              "freq": 123
+            },
+            {
+              "range": "30-40",
+              "freq": 128
+            },
+            {
+              "range": "40-50",
+              "freq": 127
+            },
+            {
+              "range": "50-60",
+              "freq": 122
+            },
+            {
+              "range": "60-70",
+              "freq": 128
+            },
+            {
+              "range": "70-80",
+              "freq": 127
+            },
+            {
+              "range": "80-90",
+              "freq": 126
+            },
+            {
+              "range": "90-100",
+              "freq": 126
+            }
+          ],
+          "isExtra": false,
+          "factorId": "vix",
+          "score": 32.7
+        },
+        {
+          "id": "vix-term-structure",
+          "name": "VIX Term Structure",
+          "value": "0.9614",
+          "sevenDayChange": "\u2198 -0.04%",
+          "changeDirection": "down",
+          "historicalPercentile5Y": 85.0,
+          "status": "restrictive",
+          "velocity": "rising",
+          "trendData": [
+            {
+              "date": "7/30",
+              "value": 0.8764
+            },
+            {
+              "date": "7/31",
+              "value": 0.8407
+            },
+            {
+              "date": "8/3",
+              "value": 0.8378
+            },
+            {
+              "date": "8/4",
+              "value": 0.8532
+            },
+            {
+              "date": "8/5",
+              "value": 0.8343
+            },
+            {
+              "date": "8/6",
+              "value": 0.8106
+            },
+            {
+              "date": "8/7",
+              "value": 0.7959
+            },
+            {
+              "date": "8/10",
+              "value": 0.8145
+            },
+            {
+              "date": "8/11",
+              "value": 0.808
+            },
+            {
+              "date": "8/12",
+              "value": 0.7852
+            },
+            {
+              "date": "8/13",
+              "value": 0.7861
+            },
+            {
+              "date": "8/14",
+              "value": 0.7719
+            },
+            {
+              "date": "8/17",
+              "value": 0.7978
+            },
+            {
+              "date": "8/18",
+              "value": 0.822
+            },
+            {
+              "date": "8/19",
+              "value": 0.8018
+            },
+            {
+              "date": "8/20",
+              "value": 0.84
+            },
+            {
+              "date": "8/21",
+              "value": 0.8178
+            },
+            {
+              "date": "8/24",
+              "value": 0.854
+            },
+            {
+              "date": "8/25",
+              "value": 0.8484
+            },
+            {
+              "date": "8/26",
+              "value": 0.8455
+            },
+            {
+              "date": "8/27",
+              "value": 0.8263
+            },
+            {
+              "date": "8/28",
+              "value": 0.8255
+            },
+            {
+              "date": "8/31",
+              "value": 0.8511
+            },
+            {
+              "date": "9/1",
+              "value": 0.8914
+            },
+            {
+              "date": "9/2",
+              "value": 0.8573
+            },
+            {
+              "date": "9/3",
+              "value": 0.822
+            },
+            {
+              "date": "9/4",
+              "value": 0.8251
+            },
+            {
+              "date": "9/8",
+              "value": 0.8548
+            },
+            {
+              "date": "9/9",
+              "value": 0.8723
+            },
+            {
+              "date": "9/10",
+              "value": 0.9042
+            },
+            {
+              "date": "9/11",
+              "value": 0.8516
+            },
+            {
+              "date": "9/14",
+              "value": 0.8869
+            },
+            {
+              "date": "9/15",
+              "value": 0.8884
+            },
+            {
+              "date": "9/16",
+              "value": 0.8976
+            },
+            {
+              "date": "9/17",
+              "value": 0.8323
+            },
+            {
+              "date": "9/18",
+              "value": 0.812
+            },
+            {
+              "date": "9/21",
+              "value": 0.8225
+            },
+            {
+              "date": "9/22",
+              "value": 0.8069
+            },
+            {
+              "date": "9/23",
+              "value": 0.8382
+            },
+            {
+              "date": "9/24",
+              "value": 0.8502
+            },
+            {
+              "date": "9/25",
+              "value": 0.8293
+            },
+            {
+              "date": "9/28",
+              "value": 0.8815
+            },
+            {
+              "date": "9/29",
+              "value": 0.8867
+            },
+            {
+              "date": "9/30",
+              "value": 0.8895
+            },
+            {
+              "date": "10/1",
+              "value": 0.8821
+            },
+            {
+              "date": "10/2",
+              "value": 0.8501
+            },
+            {
+              "date": "10/5",
+              "value": 0.8622
+            },
+            {
+              "date": "10/6",
+              "value": 0.8509
+            },
+            {
+              "date": "10/7",
+              "value": 0.851
+            },
+            {
+              "date": "10/8",
+              "value": 0.8523
+            },
+            {
+              "date": "10/9",
+              "value": 0.8351
+            },
+            {
+              "date": "10/12",
+              "value": 0.8483
+            },
+            {
+              "date": "10/13",
+              "value": 0.8502
+            },
+            {
+              "date": "10/14",
+              "value": 0.8978
+            },
+            {
+              "date": "10/15",
+              "value": 0.8902
+            },
+            {
+              "date": "10/16",
+              "value": 0.9751
+            },
+            {
+              "date": "10/19",
+              "value": 0.9408
+            },
+            {
+              "date": "10/20",
+              "value": 0.9115
+            },
+            {
+              "date": "10/21",
+              "value": 0.891
+            },
+            {
+              "date": "10/22",
+              "value": 0.9458
+            },
+            {
+              "date": "10/23",
+              "value": 0.9497
+            },
+            {
+              "date": "10/26",
+              "value": 0.9223
+            },
+            {
+              "date": "10/27",
+              "value": 0.8952
+            },
+            {
+              "date": "10/28",
+              "value": 0.8798
+            },
+            {
+              "date": "10/29",
+              "value": 0.888
+            },
+            {
+              "date": "10/30",
+              "value": 0.9346
+            },
+            {
+              "date": "11/2",
+              "value": 0.9792
+            },
+            {
+              "date": "11/3",
+              "value": 0.9793
+            },
+            {
+              "date": "11/4",
+              "value": 0.8835
+            },
+            {
+              "date": "11/5",
+              "value": 1.1029
+            },
+            {
+              "date": "11/6",
+              "value": 1.0423
+            },
+            {
+              "date": "11/9",
+              "value": 0.9554
+            },
+            {
+              "date": "11/10",
+              "value": 0.9428
+            },
+            {
+              "date": "11/11",
+              "value": 0.909
+            },
+            {
+              "date": "11/12",
+              "value": 0.9322
+            },
+            {
+              "date": "11/13",
+              "value": 0.936
+            },
+            {
+              "date": "11/16",
+              "value": 0.9952
+            },
+            {
+              "date": "11/17",
+              "value": 1.0192
+            },
+            {
+              "date": "11/18",
+              "value": 1.0111
+            },
+            {
+              "date": "11/19",
+              "value": 1.0522
+            },
+            {
+              "date": "11/20",
+              "value": 1.16
+            },
+            {
+              "date": "11/23",
+              "value": 1.0439
+            },
+            {
+              "date": "11/24",
+              "value": 1.0349
+            },
+            {
+              "date": "11/25",
+              "value": 1.0761
+            },
+            {
+              "date": "11/27",
+              "value": 0.9996
+            },
+            {
+              "date": "11/30",
+              "value": 0.9704
+            },
+            {
+              "date": "12/1",
+              "value": 0.9269
+            },
+            {
+              "date": "12/2",
+              "value": 0.9077
+            },
+            {
+              "date": "12/3",
+              "value": 0.9089
+            },
+            {
+              "date": "12/4",
+              "value": 0.9614
+            }
+          ],
+          "percentileData": [
+            {
+              "range": "0-10",
+              "freq": 126
+            },
+            {
+              "range": "10-20",
+              "freq": 125
+            },
+            {
+              "range": "20-30",
+              "freq": 126
+            },
+            {
+              "range": "30-40",
+              "freq": 125
+            },
+            {
+              "range": "40-50",
+              "freq": 125
+            },
+            {
+              "range": "50-60",
+              "freq": 126
+            },
+            {
+              "range": "60-70",
+              "freq": 125
+            },
+            {
+              "range": "70-80",
+              "freq": 126
+            },
+            {
+              "range": "80-90",
+              "freq": 125
+            },
+            {
+              "range": "90-100",
+              "freq": 126
+            }
+          ],
+          "isExtra": false,
+          "factorId": "vix_term_structure",
+          "score": 15.0
+        },
         {
           "id": "risk-vs-safe",
           "name": "Risk vs Safe",
@@ -19438,7 +20301,7 @@
       "trendDirection": "stable",
       "percentile5Y": 80.8,
       "lastUpdated": "Updated Dec 04, 2026",
-      "updatedAt": "2026-12-04T21:31:13Z",
+      "updatedAt": "2026-12-04T23:01:32Z",
       "color": "#14b8a6",
       "trendData": [
         {
@@ -20640,8 +21503,8 @@
         {
           "id": "wti-oil",
           "name": "WTI Oil",
-          "value": "$83.03",
-          "sevenDayChange": "\u2198 -0.41%",
+          "value": "$83.07",
+          "sevenDayChange": "\u2198 -0.37%",
           "changeDirection": "down",
           "historicalPercentile5Y": 0.0,
           "status": "supportive",
@@ -21005,7 +21868,7 @@
             },
             {
               "date": "12/4",
-              "value": 83.03
+              "value": 83.07
             }
           ],
           "percentileData": [
@@ -21901,8 +22764,16 @@
       "pts": 0.53
     },
     {
+      "name": "VIX",
+      "pts": 0.4
+    },
+    {
       "name": "Corridor Friction 2",
       "pts": 0.36
+    },
+    {
+      "name": "VIX Term Structure",
+      "pts": 0.33
     },
     {
       "name": "Collateral/Repo Friction",
@@ -21921,6 +22792,10 @@
       "pts": 0.1
     },
     {
+      "name": "10Y Breakeven",
+      "pts": 0.07
+    },
+    {
       "name": "HY Credit",
       "pts": 0.05
     },
@@ -21930,10 +22805,6 @@
     },
     {
       "name": "ON RRP Buffer Risk",
-      "pts": 0.03
-    },
-    {
-      "name": "10Y Breakeven",
       "pts": 0.03
     }
   ],
