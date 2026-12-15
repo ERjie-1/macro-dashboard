@@ -1,46 +1,41 @@
 {
   "calibrationVersion": "v2-20261121",
-  "asOfTradingDate": "2026-12-14",
-  "generatedAtUtc": "2026-12-14T23:02:22Z",
-  "generatedAtEt": "2026-12-14T18:02:22.031232-05:00",
-  "sessionScope": "post_close",
+  "asOfTradingDate": "2026-12-15",
+  "generatedAtUtc": "2026-12-15T15:29:53Z",
+  "generatedAtEt": "2026-12-15T10:29:53.063065-05:00",
+  "sessionScope": "intraday",
   "sourceFreshness": {
-    "optionsSpotDate": "2026-12-14",
+    "optionsSpotDate": "2026-12-15",
     "cotAsOfDate": "2026-12-08",
     "riskFreeRate": 0.0414
   },
-  "updatedAt": "2026-12-14T23:02:22.031232+00:00",
+  "updatedAt": "2026-12-15T15:29:53.063065+00:00",
   "vixTermStructure": {
     "points": [
       {
         "tenor": "9D",
-        "value": 25.27
+        "value": 26.31
       },
       {
         "tenor": "30D",
-        "value": 24.61
+        "value": 25.53
       },
       {
         "tenor": "3M",
-        "value": 25.06
+        "value": 25.83
       },
       {
         "tenor": "6M",
-        "value": 25.54
+        "value": 26.14
       },
       {
         "tenor": "1Y",
-        "value": 25.24
+        "value": 25.82
       }
     ],
     "shape": "mixed",
-    "vixPercentile1Y": 89.8,
+    "vixPercentile1Y": 92.2,
     "history90D": [
-      {
-        "date": "Aug 11",
-        "vix": 15.28,
-        "vix3m": 18.91
-      },
       {
         "date": "Aug 12",
         "vix": 14.55,
@@ -475,6 +470,11 @@
         "date": "Dec 14",
         "vix": 24.61,
         "vix3m": 25.06
+      },
+      {
+        "date": "Dec 15",
+        "vix": 25.53,
+        "vix3m": 25.83
       }
     ]
   },
@@ -847,64 +847,63 @@
   "options": {
     "SPY": {
       "expiryDetails": {
-        "2026-12-15": null,
         "2026-12-16": null,
         "2026-12-17": null,
         "2026-12-18": {
           "keyLevels": {
             "putWall": {
               "strike": 480.0,
-              "oi": 104197
+              "oi": 104201
             },
             "callWall": {
               "strike": 750.0,
-              "oi": 60049
+              "oi": 60151
             },
             "topLevels": [
               {
                 "strike": 480.0,
                 "type": "put",
-                "oi": 104197
+                "oi": 104201
               },
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 72348
+                "oi": 84319
               },
               {
                 "strike": 750.0,
                 "type": "call",
-                "oi": 60049
+                "oi": 60151
               },
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 58303
-              },
-              {
-                "strike": 680.0,
-                "type": "put",
-                "oi": 57267
+                "oi": 58106
               },
               {
                 "strike": 800.0,
                 "type": "call",
-                "oi": 54404
+                "oi": 58077
               },
               {
-                "strike": 610.0,
+                "strike": 680.0,
                 "type": "put",
-                "oi": 52313
-              },
-              {
-                "strike": 350.0,
-                "type": "put",
-                "oi": 51186
+                "oi": 57527
               },
               {
                 "strike": 670.0,
                 "type": "put",
-                "oi": 51086
+                "oi": 55180
+              },
+              {
+                "strike": 610.0,
+                "type": "put",
+                "oi": 52314
+              },
+              {
+                "strike": 350.0,
+                "type": "put",
+                "oi": 51188
               },
               {
                 "strike": 710.0,
@@ -913,10 +912,10 @@
               }
             ]
           },
-          "maxPain": 728.0,
+          "maxPain": 727.0,
           "pcr": {
             "targetExpiry": "2026-12-18",
-            "oiRatio": 1.51,
+            "oiRatio": 1.46,
             "volRatio": null
           }
         },
@@ -926,37 +925,42 @@
           "keyLevels": {
             "putWall": {
               "strike": 660.0,
-              "oi": 4726
+              "oi": 4778
             },
             "callWall": {
               "strike": 730.0,
-              "oi": 1612
+              "oi": 1756
             },
             "topLevels": [
               {
                 "strike": 660.0,
                 "type": "put",
-                "oi": 4726
+                "oi": 4778
               },
               {
                 "strike": 705.0,
                 "type": "put",
-                "oi": 2769
+                "oi": 2677
               },
               {
                 "strike": 730.0,
                 "type": "call",
-                "oi": 1612
-              },
-              {
-                "strike": 665.0,
-                "type": "put",
-                "oi": 1304
+                "oi": 1756
               },
               {
                 "strike": 725.0,
                 "type": "call",
-                "oi": 1136
+                "oi": 1577
+              },
+              {
+                "strike": 665.0,
+                "type": "put",
+                "oi": 1283
+              },
+              {
+                "strike": 650.0,
+                "type": "put",
+                "oi": 972
               },
               {
                 "strike": 720.0,
@@ -966,33 +970,97 @@
               {
                 "strike": 665.0,
                 "type": "call",
-                "oi": 826
+                "oi": 816
               },
               {
-                "strike": 735.0,
+                "strike": 750.0,
                 "type": "call",
-                "oi": 663
+                "oi": 728
               },
               {
-                "strike": 655.0,
+                "strike": 720.0,
                 "type": "call",
-                "oi": 622
-              },
-              {
-                "strike": 650.0,
-                "type": "put",
-                "oi": 622
+                "oi": 714
               }
             ]
           },
           "maxPain": 705.0,
           "pcr": {
             "targetExpiry": "2026-12-23",
-            "oiRatio": 1.44,
+            "oiRatio": 1.26,
             "volRatio": null
           }
         },
-        "2026-12-24": null,
+        "2026-12-24": {
+          "keyLevels": {
+            "putWall": {
+              "strike": 680.0,
+              "oi": 9300
+            },
+            "callWall": {
+              "strike": 750.0,
+              "oi": 7452
+            },
+            "topLevels": [
+              {
+                "strike": 680.0,
+                "type": "put",
+                "oi": 9300
+              },
+              {
+                "strike": 695.0,
+                "type": "put",
+                "oi": 8232
+              },
+              {
+                "strike": 665.0,
+                "type": "put",
+                "oi": 7728
+              },
+              {
+                "strike": 750.0,
+                "type": "call",
+                "oi": 7452
+              },
+              {
+                "strike": 721.0,
+                "type": "call",
+                "oi": 7211
+              },
+              {
+                "strike": 734.0,
+                "type": "call",
+                "oi": 7145
+              },
+              {
+                "strike": 660.0,
+                "type": "put",
+                "oi": 7137
+              },
+              {
+                "strike": 690.0,
+                "type": "put",
+                "oi": 6908
+              },
+              {
+                "strike": 740.0,
+                "type": "call",
+                "oi": 5657
+              },
+              {
+                "strike": 730.0,
+                "type": "call",
+                "oi": 5588
+              }
+            ]
+          },
+          "maxPain": 710.0,
+          "pcr": {
+            "targetExpiry": "2026-12-24",
+            "oiRatio": 0.79,
+            "volRatio": null
+          }
+        },
         "2026-12-31": {
           "keyLevels": {
             "putWall": {
@@ -1001,13 +1069,13 @@
             },
             "callWall": {
               "strike": 775.0,
-              "oi": 125639
+              "oi": 123483
             },
             "topLevels": [
               {
                 "strike": 775.0,
                 "type": "call",
-                "oi": 125639
+                "oi": 123483
               },
               {
                 "strike": 650.0,
@@ -1017,42 +1085,42 @@
               {
                 "strike": 550.0,
                 "type": "put",
-                "oi": 62715
+                "oi": 63575
               },
               {
                 "strike": 610.0,
                 "type": "put",
-                "oi": 32838
-              },
-              {
-                "strike": 730.0,
-                "type": "put",
-                "oi": 29060
-              },
-              {
-                "strike": 900.0,
-                "type": "call",
-                "oi": 23520
-              },
-              {
-                "strike": 723.0,
-                "type": "put",
-                "oi": 23157
+                "oi": 32949
               },
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 23052
+                "oi": 30222
+              },
+              {
+                "strike": 730.0,
+                "type": "put",
+                "oi": 28914
+              },
+              {
+                "strike": 900.0,
+                "type": "call",
+                "oi": 24019
+              },
+              {
+                "strike": 723.0,
+                "type": "put",
+                "oi": 23221
+              },
+              {
+                "strike": 675.0,
+                "type": "put",
+                "oi": 22447
               },
               {
                 "strike": 802.0,
                 "type": "call",
-                "oi": 22171
-              },
-              {
-                "strike": 778.0,
-                "type": "call",
-                "oi": 21704
+                "oi": 22252
               }
             ]
           },
@@ -1072,7 +1140,7 @@
             },
             "callWall": {
               "strike": 800.0,
-              "oi": 45638
+              "oi": 46004
             },
             "topLevels": [
               {
@@ -1083,22 +1151,17 @@
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 63398
-              },
-              {
-                "strike": 635.0,
-                "type": "put",
-                "oi": 54296
+                "oi": 61746
               },
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 51790
+                "oi": 54521
               },
               {
-                "strike": 605.0,
+                "strike": 635.0,
                 "type": "put",
-                "oi": 50138
+                "oi": 54375
               },
               {
                 "strike": 50.0,
@@ -1106,14 +1169,9 @@
                 "oi": 47782
               },
               {
-                "strike": 535.0,
-                "type": "put",
-                "oi": 45941
-              },
-              {
                 "strike": 800.0,
                 "type": "call",
-                "oi": 45638
+                "oi": 46004
               },
               {
                 "strike": 60.0,
@@ -1121,46 +1179,125 @@
                 "oi": 43847
               },
               {
+                "strike": 605.0,
+                "type": "put",
+                "oi": 42567
+              },
+              {
                 "strike": 715.0,
                 "type": "put",
-                "oi": 41651
+                "oi": 41551
+              },
+              {
+                "strike": 400.0,
+                "type": "put",
+                "oi": 41282
               }
             ]
           },
           "maxPain": 730.0,
           "pcr": {
             "targetExpiry": "2027-01-15",
-            "oiRatio": 2.13,
+            "oiRatio": 2.12,
             "volRatio": null
           }
         },
         "2027-01-22": null,
-        "2027-01-29": null,
+        "2027-01-29": {
+          "keyLevels": {
+            "putWall": {
+              "strike": 605.0,
+              "oi": 21972
+            },
+            "callWall": {
+              "strike": 794.0,
+              "oi": 21310
+            },
+            "topLevels": [
+              {
+                "strike": 605.0,
+                "type": "put",
+                "oi": 21972
+              },
+              {
+                "strike": 716.0,
+                "type": "put",
+                "oi": 21744
+              },
+              {
+                "strike": 794.0,
+                "type": "call",
+                "oi": 21310
+              },
+              {
+                "strike": 655.0,
+                "type": "put",
+                "oi": 16564
+              },
+              {
+                "strike": 695.0,
+                "type": "put",
+                "oi": 14731
+              },
+              {
+                "strike": 685.0,
+                "type": "put",
+                "oi": 9171
+              },
+              {
+                "strike": 750.0,
+                "type": "call",
+                "oi": 8430
+              },
+              {
+                "strike": 640.0,
+                "type": "put",
+                "oi": 6270
+              },
+              {
+                "strike": 665.0,
+                "type": "put",
+                "oi": 5892
+              },
+              {
+                "strike": 700.0,
+                "type": "put",
+                "oi": 5542
+              }
+            ]
+          },
+          "maxPain": 740.0,
+          "pcr": {
+            "targetExpiry": "2027-01-29",
+            "oiRatio": 1.37,
+            "volRatio": null
+          }
+        },
         "2027-02-19": {
           "keyLevels": {
             "putWall": {
               "strike": 615.0,
-              "oi": 171088
+              "oi": 150720
             },
             "callWall": {
               "strike": 770.0,
-              "oi": 14075
+              "oi": 15112
             },
             "topLevels": [
               {
                 "strike": 615.0,
                 "type": "put",
-                "oi": 171088
+                "oi": 150720
               },
               {
                 "strike": 480.0,
                 "type": "put",
-                "oi": 170865
+                "oi": 150621
               },
               {
                 "strike": 620.0,
                 "type": "put",
-                "oi": 82007
+                "oi": 81644
               },
               {
                 "strike": 515.0,
@@ -1175,34 +1312,34 @@
               {
                 "strike": 610.0,
                 "type": "put",
-                "oi": 36355
+                "oi": 36416
               },
               {
                 "strike": 675.0,
                 "type": "put",
-                "oi": 26030
+                "oi": 26334
               },
               {
                 "strike": 680.0,
                 "type": "put",
-                "oi": 23918
+                "oi": 24643
               },
               {
                 "strike": 670.0,
                 "type": "put",
-                "oi": 22258
+                "oi": 22760
               },
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 19998
+                "oi": 21292
               }
             ]
           },
           "maxPain": 735.0,
           "pcr": {
             "targetExpiry": "2027-02-19",
-            "oiRatio": 5.67,
+            "oiRatio": 5.23,
             "volRatio": null
           }
         },
@@ -1211,17 +1348,17 @@
           "keyLevels": {
             "putWall": {
               "strike": 700.0,
-              "oi": 136697
+              "oi": 135678
             },
             "callWall": {
               "strike": 770.0,
-              "oi": 29074
+              "oi": 30003
             },
             "topLevels": [
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 136697
+                "oi": 135678
               },
               {
                 "strike": 655.0,
@@ -1231,49 +1368,49 @@
               {
                 "strike": 500.0,
                 "type": "put",
-                "oi": 109953
+                "oi": 109792
               },
               {
                 "strike": 660.0,
                 "type": "put",
-                "oi": 65910
+                "oi": 70288
               },
               {
                 "strike": 715.0,
                 "type": "put",
-                "oi": 44973
+                "oi": 45266
               },
               {
                 "strike": 560.0,
                 "type": "put",
-                "oi": 37521
+                "oi": 42085
               },
               {
                 "strike": 770.0,
                 "type": "call",
-                "oi": 29074
+                "oi": 30003
+              },
+              {
+                "strike": 675.0,
+                "type": "put",
+                "oi": 26953
               },
               {
                 "strike": 690.0,
                 "type": "put",
-                "oi": 27218
+                "oi": 26910
               },
               {
                 "strike": 800.0,
                 "type": "call",
-                "oi": 26684
-              },
-              {
-                "strike": 820.0,
-                "type": "call",
-                "oi": 25340
+                "oi": 26821
               }
             ]
           },
           "maxPain": 740.0,
           "pcr": {
             "targetExpiry": "2027-03-19",
-            "oiRatio": 2.21,
+            "oiRatio": 2.24,
             "volRatio": null
           }
         },
@@ -1281,22 +1418,22 @@
           "keyLevels": {
             "putWall": {
               "strike": 700.0,
-              "oi": 8702
+              "oi": 8936
             },
             "callWall": {
               "strike": 900.0,
-              "oi": 17311
+              "oi": 17513
             },
             "topLevels": [
               {
                 "strike": 900.0,
                 "type": "call",
-                "oi": 17311
+                "oi": 17513
               },
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 8702
+                "oi": 8936
               },
               {
                 "strike": 584.0,
@@ -1306,12 +1443,12 @@
               {
                 "strike": 740.0,
                 "type": "put",
-                "oi": 6712
+                "oi": 6721
               },
               {
                 "strike": 400.0,
                 "type": "put",
-                "oi": 6414
+                "oi": 6413
               },
               {
                 "strike": 800.0,
@@ -1321,17 +1458,17 @@
               {
                 "strike": 755.0,
                 "type": "put",
-                "oi": 4614
+                "oi": 4669
               },
               {
                 "strike": 775.0,
                 "type": "put",
-                "oi": 4561
+                "oi": 4557
               },
               {
                 "strike": 810.0,
                 "type": "call",
-                "oi": 4452
+                "oi": 4456
               },
               {
                 "strike": 785.0,
@@ -1343,7 +1480,7 @@
           "maxPain": 750.0,
           "pcr": {
             "targetExpiry": "2027-03-31",
-            "oiRatio": 1.17,
+            "oiRatio": 1.18,
             "volRatio": null
           }
         },
@@ -1351,69 +1488,69 @@
           "keyLevels": {
             "putWall": {
               "strike": 600.0,
-              "oi": 75600
+              "oi": 40738
             },
             "callWall": {
               "strike": 785.0,
-              "oi": 7089
+              "oi": 7090
             },
             "topLevels": [
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 75600
+                "oi": 40738
               },
               {
                 "strike": 785.0,
                 "type": "call",
-                "oi": 7089
+                "oi": 7090
               },
               {
                 "strike": 640.0,
                 "type": "put",
-                "oi": 6855
+                "oi": 6877
               },
               {
                 "strike": 400.0,
                 "type": "put",
-                "oi": 6103
+                "oi": 6105
               },
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 5235
-              },
-              {
-                "strike": 710.0,
-                "type": "put",
-                "oi": 5040
+                "oi": 5536
               },
               {
                 "strike": 720.0,
                 "type": "put",
-                "oi": 4623
+                "oi": 5114
+              },
+              {
+                "strike": 710.0,
+                "type": "put",
+                "oi": 5043
               },
               {
                 "strike": 500.0,
                 "type": "put",
-                "oi": 4517
-              },
-              {
-                "strike": 770.0,
-                "type": "call",
-                "oi": 4447
+                "oi": 4521
               },
               {
                 "strike": 750.0,
                 "type": "put",
-                "oi": 4437
+                "oi": 4436
+              },
+              {
+                "strike": 770.0,
+                "type": "call",
+                "oi": 4398
               }
             ]
           },
-          "maxPain": 745.0,
+          "maxPain": 740.0,
           "pcr": {
             "targetExpiry": "2027-04-16",
-            "oiRatio": 2.61,
+            "oiRatio": 2.06,
             "volRatio": null
           }
         },
@@ -1428,13 +1565,13 @@
             },
             "callWall": {
               "strike": 950.0,
-              "oi": 13205
+              "oi": 13225
             },
             "topLevels": [
               {
                 "strike": 950.0,
                 "type": "call",
-                "oi": 13205
+                "oi": 13225
               },
               {
                 "strike": 672.0,
@@ -1449,17 +1586,17 @@
               {
                 "strike": 665.0,
                 "type": "put",
-                "oi": 3020
-              },
-              {
-                "strike": 900.0,
-                "type": "call",
-                "oi": 2601
+                "oi": 3021
               },
               {
                 "strike": 800.0,
                 "type": "call",
-                "oi": 2498
+                "oi": 2567
+              },
+              {
+                "strike": 900.0,
+                "type": "call",
+                "oi": 2529
               },
               {
                 "strike": 580.0,
@@ -1474,7 +1611,7 @@
               {
                 "strike": 825.0,
                 "type": "call",
-                "oi": 2193
+                "oi": 2191
               },
               {
                 "strike": 920.0,
@@ -1483,10 +1620,10 @@
               }
             ]
           },
-          "maxPain": 755.0,
+          "maxPain": 750.0,
           "pcr": {
             "targetExpiry": "2027-06-30",
-            "oiRatio": 0.79,
+            "oiRatio": 0.77,
             "volRatio": null
           }
         },
@@ -1498,13 +1635,13 @@
             },
             "callWall": {
               "strike": 880.0,
-              "oi": 9301
+              "oi": 9441
             },
             "topLevels": [
               {
                 "strike": 880.0,
                 "type": "call",
-                "oi": 9301
+                "oi": 9441
               },
               {
                 "strike": 700.0,
@@ -1519,12 +1656,12 @@
               {
                 "strike": 770.0,
                 "type": "put",
-                "oi": 8184
+                "oi": 8167
               },
               {
                 "strike": 725.0,
                 "type": "put",
-                "oi": 7307
+                "oi": 8006
               },
               {
                 "strike": 900.0,
@@ -1539,7 +1676,7 @@
               {
                 "strike": 680.0,
                 "type": "put",
-                "oi": 6718
+                "oi": 6783
               },
               {
                 "strike": 1000.0,
@@ -1556,7 +1693,7 @@
           "maxPain": 795.0,
           "pcr": {
             "targetExpiry": "2027-09-17",
-            "oiRatio": 1.08,
+            "oiRatio": 1.09,
             "volRatio": null
           }
         },
@@ -1642,23 +1779,23 @@
             },
             "callWall": {
               "strike": 1480.0,
-              "oi": 16002
+              "oi": 16008
             },
             "topLevels": [
               {
                 "strike": 1480.0,
                 "type": "call",
-                "oi": 16002
+                "oi": 16008
               },
               {
                 "strike": 1000.0,
                 "type": "call",
-                "oi": 12132
+                "oi": 12333
               },
               {
                 "strike": 1050.0,
                 "type": "call",
-                "oi": 9776
+                "oi": 9782
               },
               {
                 "strike": 700.0,
@@ -1688,7 +1825,7 @@
               {
                 "strike": 535.0,
                 "type": "put",
-                "oi": 5205
+                "oi": 5207
               },
               {
                 "strike": 50.0,
@@ -1706,342 +1843,337 @@
         },
         "2029-01-19": null
       },
-      "spot": 697.43,
+      "spot": 695.52,
       "gex": {
-        "total": -2057470392.0,
+        "total": -1972362552.0,
         "byExpiry": [
           {
-            "expiry": "2026-12-15",
-            "gex": -94335347.0,
+            "expiry": "2026-12-16",
+            "gex": -99866886.0,
             "dte": 1
           },
           {
-            "expiry": "2026-12-16",
-            "gex": -73279900.0,
+            "expiry": "2026-12-17",
+            "gex": -23136809.0,
             "dte": 2
           },
           {
-            "expiry": "2026-12-17",
-            "gex": -14215211.0,
+            "expiry": "2026-12-18",
+            "gex": -739419960.0,
             "dte": 3
           },
           {
-            "expiry": "2026-12-18",
-            "gex": -751074225.0,
-            "dte": 4
-          },
-          {
             "expiry": "2026-12-21",
-            "gex": 237714.0,
-            "dte": 7
+            "gex": 8254910.0,
+            "dte": 6
           },
           {
             "expiry": "2026-12-22",
-            "gex": 1272572.0,
-            "dte": 8
+            "gex": 479647.0,
+            "dte": 7
           },
           {
             "expiry": "2026-12-23",
-            "gex": -5429061.0,
-            "dte": 9
+            "gex": -5484707.0,
+            "dte": 8
           },
           {
             "expiry": "2026-12-24",
-            "gex": -34720025.0,
-            "dte": 10
+            "gex": -34914138.0,
+            "dte": 9
           },
           {
             "expiry": "2026-12-31",
-            "gex": -239046720.0,
-            "dte": 17
+            "gex": -244901508.0,
+            "dte": 16
           },
           {
             "expiry": "2027-01-08",
-            "gex": 7102365.0,
-            "dte": 25
+            "gex": 6370005.0,
+            "dte": 24
           },
           {
             "expiry": "2027-01-15",
-            "gex": -294866060.0,
-            "dte": 32
+            "gex": -287978352.0,
+            "dte": 31
           },
           {
             "expiry": "2027-01-22",
-            "gex": -15482577.0,
-            "dte": 39
+            "gex": -14357236.0,
+            "dte": 38
           },
           {
             "expiry": "2027-01-29",
-            "gex": -54575660.0,
-            "dte": 46
+            "gex": -55321045.0,
+            "dte": 45
           },
           {
             "expiry": "2027-02-19",
-            "gex": -135251556.0,
-            "dte": 67
+            "gex": -131290974.0,
+            "dte": 66
           },
           {
             "expiry": "2027-02-26",
-            "gex": -22909737.0,
-            "dte": 74
+            "gex": -25540018.0,
+            "dte": 73
           },
           {
             "expiry": "2027-03-19",
-            "gex": -198822674.0,
-            "dte": 95
+            "gex": -201292790.0,
+            "dte": 94
           },
           {
             "expiry": "2027-03-31",
-            "gex": -15482773.0,
-            "dte": 107
+            "gex": -15567245.0,
+            "dte": 106
           },
           {
             "expiry": "2027-04-16",
-            "gex": -20739067.0,
-            "dte": 123
+            "gex": -15434191.0,
+            "dte": 122
           },
           {
             "expiry": "2027-04-30",
-            "gex": -3546826.0,
-            "dte": 137
+            "gex": -3274859.0,
+            "dte": 136
           },
           {
             "expiry": "2027-05-28",
-            "gex": -2488787.0,
-            "dte": 165
+            "gex": -2441505.0,
+            "dte": 164
           },
           {
             "expiry": "2027-06-17",
-            "gex": -28226892.0,
-            "dte": 185
+            "gex": -26346232.0,
+            "dte": 184
           },
           {
             "expiry": "2027-06-30",
-            "gex": -4408788.0,
-            "dte": 198
+            "gex": -3826053.0,
+            "dte": 197
           },
           {
             "expiry": "2027-09-17",
-            "gex": -20408483.0,
-            "dte": 277
+            "gex": -20795716.0,
+            "dte": 276
           },
           {
             "expiry": "2027-09-30",
-            "gex": -4842043.0,
-            "dte": 290
+            "gex": -4708050.0,
+            "dte": 289
           },
           {
             "expiry": "2027-12-17",
-            "gex": -14232828.0,
-            "dte": 368
+            "gex": -14111629.0,
+            "dte": 367
           },
           {
             "expiry": "2028-01-21",
-            "gex": -9634430.0,
-            "dte": 403
+            "gex": -9629545.0,
+            "dte": 402
           },
           {
             "expiry": "2028-03-17",
-            "gex": -949775.0,
-            "dte": 459
+            "gex": -924877.0,
+            "dte": 458
           },
           {
             "expiry": "2028-06-16",
-            "gex": -3280078.0,
-            "dte": 550
+            "gex": -3217883.0,
+            "dte": 549
           },
           {
             "expiry": "2028-12-15",
-            "gex": -3193840.0,
-            "dte": 732
+            "gex": -2980385.0,
+            "dte": 731
           },
           {
             "expiry": "2029-01-19",
-            "gex": -639679.0,
-            "dte": 767
+            "gex": -704520.0,
+            "dte": 766
           }
         ],
         "byStrike": [
           {
             "strike": 600.0,
-            "gex": -26883063.0
+            "gex": -23388701.0
           },
           {
             "strike": 610.0,
-            "gex": -16781062.0
+            "gex": -17557086.0
           },
           {
             "strike": 615.0,
-            "gex": -34835989.0
+            "gex": -32646448.0
           },
           {
             "strike": 620.0,
-            "gex": -24428334.0
+            "gex": -25425777.0
           },
           {
             "strike": 630.0,
-            "gex": -13736404.0
+            "gex": -14598597.0
           },
           {
             "strike": 635.0,
-            "gex": -17310626.0
+            "gex": -18521735.0
           },
           {
             "strike": 640.0,
-            "gex": -19796133.0
+            "gex": -21757461.0
           },
           {
             "strike": 650.0,
-            "gex": -69134908.0
+            "gex": -71298115.0
           },
           {
             "strike": 655.0,
-            "gex": -49483686.0
+            "gex": -50513686.0
           },
           {
             "strike": 660.0,
-            "gex": -60219807.0
+            "gex": -64160967.0
           },
           {
             "strike": 665.0,
-            "gex": -47975493.0
+            "gex": -51410533.0
           },
           {
             "strike": 670.0,
-            "gex": -78116273.0
+            "gex": -83285015.0
           },
           {
             "strike": 675.0,
-            "gex": -65184876.0
+            "gex": -74210831.0
           },
           {
             "strike": 680.0,
-            "gex": -134101570.0
+            "gex": -139770059.0
           },
           {
             "strike": 685.0,
-            "gex": -110818973.0
+            "gex": -105758993.0
+          },
+          {
+            "strike": 688.0,
+            "gex": -14075877.0
           },
           {
             "strike": 690.0,
-            "gex": -166174015.0
-          },
-          {
-            "strike": 691.0,
-            "gex": -15166775.0
+            "gex": -125047123.0
           },
           {
             "strike": 692.0,
-            "gex": -25949669.0
+            "gex": -39131678.0
           },
           {
             "strike": 693.0,
-            "gex": -26822246.0
+            "gex": -14009176.0
           },
           {
             "strike": 694.0,
-            "gex": -17278868.0
+            "gex": -16747060.0
           },
           {
             "strike": 695.0,
-            "gex": -147273644.0
+            "gex": -124932758.0
           },
           {
             "strike": 696.0,
-            "gex": -17595290.0
+            "gex": -15223935.0
           },
           {
             "strike": 697.0,
-            "gex": -16961289.0
+            "gex": -12213273.0
           },
           {
             "strike": 698.0,
-            "gex": -36851698.0
+            "gex": -20838798.0
           },
           {
             "strike": 700.0,
-            "gex": -285331711.0
+            "gex": -268565483.0
           },
           {
             "strike": 702.0,
-            "gex": -37412661.0
+            "gex": -25297282.0
           },
           {
             "strike": 704.0,
-            "gex": -23677080.0
+            "gex": -20235573.0
           },
           {
             "strike": 705.0,
-            "gex": -45178233.0
+            "gex": -33124960.0
           },
           {
             "strike": 706.0,
-            "gex": -25467826.0
+            "gex": -22595738.0
           },
           {
             "strike": 710.0,
-            "gex": -87050322.0
-          },
-          {
-            "strike": 712.0,
-            "gex": -13203768.0
+            "gex": -67272826.0
           },
           {
             "strike": 715.0,
-            "gex": -54499299.0
+            "gex": -50791433.0
           },
           {
             "strike": 716.0,
-            "gex": -14233786.0
+            "gex": -15605740.0
+          },
+          {
+            "strike": 718.0,
+            "gex": -13340772.0
           },
           {
             "strike": 720.0,
-            "gex": -44080487.0
+            "gex": -43813980.0
           },
           {
             "strike": 723.0,
-            "gex": -13203040.0
+            "gex": -12394229.0
           },
           {
             "strike": 725.0,
-            "gex": -17231652.0
+            "gex": -20198433.0
           },
           {
             "strike": 730.0,
-            "gex": -38348913.0
+            "gex": -36484269.0
           },
           {
             "strike": 735.0,
-            "gex": -16189596.0
+            "gex": -17058471.0
           },
           {
             "strike": 740.0,
-            "gex": -12743290.0
+            "gex": -13713212.0
           },
           {
             "strike": 800.0,
-            "gex": 14177151.0
+            "gex": 13417846.0
           }
         ],
-        "flipPrice": 724.45
+        "flipPrice": 722.48
       },
       "pcr": {
         "targetExpiry": "2027-01-15",
-        "oiRatio": 2.13,
+        "oiRatio": 2.12,
         "volRatio": null,
         "allExpOiRatio": null,
         "allExpVolRatio": null
       },
       "skew": {
-        "riskReversal25d": 5.36,
-        "putIV25d": 23.27,
-        "callIV25d": 17.91,
-        "atmIV": 21.04
+        "riskReversal25d": 7.25,
+        "putIV25d": 24.75,
+        "callIV25d": 17.5,
+        "atmIV": 21.1
       },
       "vrp": {
-        "iv": 21.04,
+        "iv": 21.1,
         "hv21": 27.16,
-        "premium": -6.12
+        "premium": -6.06
       },
       "maxPain": 730.0,
       "keyLevels": {
@@ -2051,7 +2183,7 @@
         },
         "callWall": {
           "strike": 800.0,
-          "oi": 45638
+          "oi": 46004
         },
         "topLevels": [
           {
@@ -2062,22 +2194,17 @@
           {
             "strike": 700.0,
             "type": "put",
-            "oi": 63398
-          },
-          {
-            "strike": 635.0,
-            "type": "put",
-            "oi": 54296
+            "oi": 61746
           },
           {
             "strike": 600.0,
             "type": "put",
-            "oi": 51790
+            "oi": 54521
           },
           {
-            "strike": 605.0,
+            "strike": 635.0,
             "type": "put",
-            "oi": 50138
+            "oi": 54375
           },
           {
             "strike": 50.0,
@@ -2085,14 +2212,9 @@
             "oi": 47782
           },
           {
-            "strike": 535.0,
-            "type": "put",
-            "oi": 45941
-          },
-          {
             "strike": 800.0,
             "type": "call",
-            "oi": 45638
+            "oi": 46004
           },
           {
             "strike": 60.0,
@@ -2100,89 +2222,167 @@
             "oi": 43847
           },
           {
+            "strike": 605.0,
+            "type": "put",
+            "oi": 42567
+          },
+          {
             "strike": 715.0,
             "type": "put",
-            "oi": 41651
+            "oi": 41551
+          },
+          {
+            "strike": 400.0,
+            "type": "put",
+            "oi": 41282
           }
         ]
       }
     },
     "QQQ": {
       "expiryDetails": {
-        "2026-12-15": null,
         "2026-12-16": null,
         "2026-12-17": null,
         "2026-12-18": null,
         "2026-12-21": null,
         "2026-12-22": null,
-        "2026-12-23": null,
+        "2026-12-23": {
+          "keyLevels": {
+            "putWall": {
+              "strike": 640.0,
+              "oi": 1013
+            },
+            "callWall": {
+              "strike": 680.0,
+              "oi": 1601
+            },
+            "topLevels": [
+              {
+                "strike": 680.0,
+                "type": "call",
+                "oi": 1601
+              },
+              {
+                "strike": 670.0,
+                "type": "call",
+                "oi": 1519
+              },
+              {
+                "strike": 640.0,
+                "type": "put",
+                "oi": 1013
+              },
+              {
+                "strike": 650.0,
+                "type": "put",
+                "oi": 1002
+              },
+              {
+                "strike": 640.0,
+                "type": "call",
+                "oi": 652
+              },
+              {
+                "strike": 625.0,
+                "type": "put",
+                "oi": 650
+              },
+              {
+                "strike": 645.0,
+                "type": "put",
+                "oi": 647
+              },
+              {
+                "strike": 555.0,
+                "type": "put",
+                "oi": 578
+              },
+              {
+                "strike": 655.0,
+                "type": "call",
+                "oi": 561
+              },
+              {
+                "strike": 560.0,
+                "type": "put",
+                "oi": 553
+              }
+            ]
+          },
+          "maxPain": 645.0,
+          "pcr": {
+            "targetExpiry": "2026-12-23",
+            "oiRatio": 1.05,
+            "volRatio": null
+          }
+        },
         "2026-12-24": {
           "keyLevels": {
             "putWall": {
               "strike": 635.0,
-              "oi": 12097
+              "oi": 12402
             },
             "callWall": {
               "strike": 670.0,
-              "oi": 10900
+              "oi": 10767
             },
             "topLevels": [
               {
                 "strike": 635.0,
                 "type": "put",
-                "oi": 12097
-              },
-              {
-                "strike": 610.0,
-                "type": "put",
-                "oi": 11095
+                "oi": 12402
               },
               {
                 "strike": 640.0,
                 "type": "put",
-                "oi": 11062
+                "oi": 11259
               },
               {
-                "strike": 670.0,
-                "type": "call",
-                "oi": 10900
+                "strike": 610.0,
+                "type": "put",
+                "oi": 11123
               },
               {
                 "strike": 570.0,
                 "type": "put",
-                "oi": 10245
+                "oi": 10948
+              },
+              {
+                "strike": 670.0,
+                "type": "call",
+                "oi": 10767
               },
               {
                 "strike": 620.0,
                 "type": "put",
-                "oi": 9387
+                "oi": 9422
               },
               {
                 "strike": 550.0,
                 "type": "put",
-                "oi": 7617
+                "oi": 7876
               },
               {
                 "strike": 661.0,
                 "type": "call",
-                "oi": 6984
+                "oi": 7102
               },
               {
-                "strike": 681.0,
-                "type": "call",
-                "oi": 6850
+                "strike": 630.0,
+                "type": "put",
+                "oi": 7095
               },
               {
                 "strike": 710.0,
                 "type": "call",
-                "oi": 6773
+                "oi": 7018
               }
             ]
           },
-          "maxPain": 655.0,
+          "maxPain": 652.0,
           "pcr": {
             "targetExpiry": "2026-12-24",
-            "oiRatio": 1.34,
+            "oiRatio": 1.38,
             "volRatio": null
           }
         },
@@ -2190,7 +2390,7 @@
           "keyLevels": {
             "putWall": {
               "strike": 715.0,
-              "oi": 39453
+              "oi": 39451
             },
             "callWall": {
               "strike": 715.0,
@@ -2205,54 +2405,54 @@
               {
                 "strike": 715.0,
                 "type": "put",
-                "oi": 39453
+                "oi": 39451
               },
               {
                 "strike": 625.0,
                 "type": "put",
-                "oi": 38471
-              },
-              {
-                "strike": 680.0,
-                "type": "call",
-                "oi": 32979
-              },
-              {
-                "strike": 600.0,
-                "type": "put",
-                "oi": 25324
+                "oi": 38717
               },
               {
                 "strike": 630.0,
                 "type": "put",
-                "oi": 21665
+                "oi": 37674
+              },
+              {
+                "strike": 680.0,
+                "type": "call",
+                "oi": 32361
+              },
+              {
+                "strike": 600.0,
+                "type": "put",
+                "oi": 27636
               },
               {
                 "strike": 700.0,
                 "type": "call",
-                "oi": 20479
+                "oi": 22545
               },
               {
-                "strike": 810.0,
-                "type": "call",
-                "oi": 18744
+                "strike": 620.0,
+                "type": "put",
+                "oi": 21231
               },
               {
-                "strike": 710.0,
-                "type": "call",
-                "oi": 18698
+                "strike": 640.0,
+                "type": "put",
+                "oi": 20572
               },
               {
-                "strike": 800.0,
-                "type": "call",
-                "oi": 18616
+                "strike": 605.0,
+                "type": "put",
+                "oi": 18803
               }
             ]
           },
-          "maxPain": 675.0,
+          "maxPain": 670.0,
           "pcr": {
             "targetExpiry": "2026-12-31",
-            "oiRatio": 0.87,
+            "oiRatio": 0.92,
             "volRatio": null
           }
         },
@@ -2264,7 +2464,7 @@
           "keyLevels": {
             "putWall": {
               "strike": 450.0,
-              "oi": 66170
+              "oi": 66294
             },
             "callWall": {
               "strike": 1085.0,
@@ -2274,7 +2474,7 @@
               {
                 "strike": 450.0,
                 "type": "put",
-                "oi": 66170
+                "oi": 66294
               },
               {
                 "strike": 1085.0,
@@ -2284,49 +2484,49 @@
               {
                 "strike": 620.0,
                 "type": "put",
-                "oi": 19110
+                "oi": 21524
               },
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 15931
+                "oi": 17393
               },
               {
                 "strike": 650.0,
                 "type": "put",
-                "oi": 13714
+                "oi": 13819
               },
               {
                 "strike": 460.0,
                 "type": "put",
-                "oi": 13264
+                "oi": 13277
+              },
+              {
+                "strike": 640.0,
+                "type": "put",
+                "oi": 12721
               },
               {
                 "strike": 630.0,
                 "type": "put",
-                "oi": 12628
+                "oi": 12419
               },
               {
                 "strike": 680.0,
                 "type": "call",
-                "oi": 12156
+                "oi": 12230
               },
               {
                 "strike": 780.0,
                 "type": "call",
                 "oi": 11244
-              },
-              {
-                "strike": 690.0,
-                "type": "call",
-                "oi": 11155
               }
             ]
           },
-          "maxPain": 670.0,
+          "maxPain": 665.0,
           "pcr": {
             "targetExpiry": "2027-02-19",
-            "oiRatio": 1.45,
+            "oiRatio": 1.46,
             "volRatio": null
           }
         },
@@ -2335,7 +2535,7 @@
           "keyLevels": {
             "putWall": {
               "strike": 670.0,
-              "oi": 166160
+              "oi": 166236
             },
             "callWall": {
               "strike": 875.0,
@@ -2345,17 +2545,17 @@
               {
                 "strike": 670.0,
                 "type": "put",
-                "oi": 166160
+                "oi": 166236
               },
               {
                 "strike": 650.0,
                 "type": "put",
-                "oi": 57399
+                "oi": 57852
               },
               {
                 "strike": 550.0,
                 "type": "put",
-                "oi": 55588
+                "oi": 55789
               },
               {
                 "strike": 500.0,
@@ -2365,22 +2565,22 @@
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 44874
+                "oi": 46212
               },
               {
                 "strike": 530.0,
                 "type": "put",
-                "oi": 35081
-              },
-              {
-                "strike": 630.0,
-                "type": "put",
-                "oi": 29913
+                "oi": 35089
               },
               {
                 "strike": 635.0,
                 "type": "put",
-                "oi": 29380
+                "oi": 29375
+              },
+              {
+                "strike": 630.0,
+                "type": "put",
+                "oi": 28976
               },
               {
                 "strike": 875.0,
@@ -2388,13 +2588,13 @@
                 "oi": 27802
               },
               {
-                "strike": 950.0,
-                "type": "call",
-                "oi": 26194
+                "strike": 690.0,
+                "type": "put",
+                "oi": 25951
               }
             ]
           },
-          "maxPain": 700.0,
+          "maxPain": 695.0,
           "pcr": {
             "targetExpiry": "2027-03-19",
             "oiRatio": 1.57,
@@ -2404,8 +2604,8 @@
         "2027-03-31": {
           "keyLevels": {
             "putWall": {
-              "strike": 590.0,
-              "oi": 14780
+              "strike": 585.0,
+              "oi": 14663
             },
             "callWall": {
               "strike": 980.0,
@@ -2413,14 +2613,14 @@
             },
             "topLevels": [
               {
-                "strike": 590.0,
-                "type": "put",
-                "oi": 14780
-              },
-              {
                 "strike": 585.0,
                 "type": "put",
                 "oi": 14663
+              },
+              {
+                "strike": 590.0,
+                "type": "put",
+                "oi": 8655
               },
               {
                 "strike": 980.0,
@@ -2430,7 +2630,7 @@
               {
                 "strike": 650.0,
                 "type": "put",
-                "oi": 4310
+                "oi": 4301
               },
               {
                 "strike": 650.0,
@@ -2440,7 +2640,7 @@
               {
                 "strike": 800.0,
                 "type": "call",
-                "oi": 3747
+                "oi": 3788
               },
               {
                 "strike": 740.0,
@@ -2455,19 +2655,19 @@
               {
                 "strike": 680.0,
                 "type": "call",
-                "oi": 2671
+                "oi": 2669
               },
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 2618
+                "oi": 2630
               }
             ]
           },
           "maxPain": 675.0,
           "pcr": {
             "targetExpiry": "2027-03-31",
-            "oiRatio": 1.1,
+            "oiRatio": 1.04,
             "volRatio": null
           }
         },
@@ -2491,22 +2691,22 @@
               {
                 "strike": 490.0,
                 "type": "put",
-                "oi": 4264
+                "oi": 4267
               },
               {
                 "strike": 550.0,
                 "type": "put",
-                "oi": 3126
+                "oi": 3136
               },
               {
                 "strike": 620.0,
                 "type": "put",
-                "oi": 3035
+                "oi": 3049
               },
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 2579
+                "oi": 2606
               },
               {
                 "strike": 525.0,
@@ -2521,7 +2721,7 @@
               {
                 "strike": 625.0,
                 "type": "put",
-                "oi": 1910
+                "oi": 1976
               },
               {
                 "strike": 670.0,
@@ -2538,15 +2738,15 @@
           "maxPain": 650.0,
           "pcr": {
             "targetExpiry": "2027-05-21",
-            "oiRatio": 3.61,
+            "oiRatio": 3.53,
             "volRatio": null
           }
         },
         "2027-06-17": {
           "keyLevels": {
             "putWall": {
-              "strike": 750.0,
-              "oi": 38611
+              "strike": 650.0,
+              "oi": 38658
             },
             "callWall": {
               "strike": 900.0,
@@ -2559,29 +2759,29 @@
                 "oi": 60950
               },
               {
-                "strike": 750.0,
-                "type": "put",
-                "oi": 38611
-              },
-              {
                 "strike": 650.0,
                 "type": "put",
-                "oi": 38351
+                "oi": 38658
+              },
+              {
+                "strike": 750.0,
+                "type": "put",
+                "oi": 38612
               },
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 36293
+                "oi": 36411
               },
               {
                 "strike": 840.0,
                 "type": "call",
-                "oi": 34725
+                "oi": 34726
               },
               {
                 "strike": 660.0,
                 "type": "put",
-                "oi": 27917
+                "oi": 27926
               },
               {
                 "strike": 865.0,
@@ -2591,12 +2791,12 @@
               {
                 "strike": 780.0,
                 "type": "call",
-                "oi": 27371
+                "oi": 27249
               },
               {
                 "strike": 880.0,
                 "type": "call",
-                "oi": 25039
+                "oi": 25047
               },
               {
                 "strike": 825.0,
@@ -2608,7 +2808,7 @@
           "maxPain": 720.0,
           "pcr": {
             "targetExpiry": "2027-06-17",
-            "oiRatio": 0.92,
+            "oiRatio": 0.93,
             "volRatio": null
           }
         },
@@ -2617,17 +2817,17 @@
           "keyLevels": {
             "putWall": {
               "strike": 650.0,
-              "oi": 20586
+              "oi": 20661
             },
             "callWall": {
               "strike": 850.0,
-              "oi": 27492
+              "oi": 27619
             },
             "topLevels": [
               {
                 "strike": 850.0,
                 "type": "call",
-                "oi": 27492
+                "oi": 27619
               },
               {
                 "strike": 815.0,
@@ -2637,12 +2837,12 @@
               {
                 "strike": 900.0,
                 "type": "call",
-                "oi": 21425
+                "oi": 21424
               },
               {
                 "strike": 650.0,
                 "type": "put",
-                "oi": 20586
+                "oi": 20661
               },
               {
                 "strike": 865.0,
@@ -2655,6 +2855,11 @@
                 "oi": 17234
               },
               {
+                "strike": 915.0,
+                "type": "call",
+                "oi": 10704
+              },
+              {
                 "strike": 580.0,
                 "type": "put",
                 "oi": 9889
@@ -2662,24 +2867,19 @@
               {
                 "strike": 1000.0,
                 "type": "call",
-                "oi": 9752
+                "oi": 9770
               },
               {
                 "strike": 700.0,
                 "type": "put",
-                "oi": 9599
-              },
-              {
-                "strike": 800.0,
-                "type": "call",
-                "oi": 8935
+                "oi": 9562
               }
             ]
           },
           "maxPain": 710.0,
           "pcr": {
             "targetExpiry": "2027-09-17",
-            "oiRatio": 0.88,
+            "oiRatio": 0.85,
             "volRatio": null
           }
         },
@@ -2702,7 +2902,7 @@
               {
                 "strike": 705.0,
                 "type": "call",
-                "oi": 2209
+                "oi": 2208
               },
               {
                 "strike": 730.0,
@@ -2712,7 +2912,7 @@
               {
                 "strike": 670.0,
                 "type": "put",
-                "oi": 1833
+                "oi": 1829
               },
               {
                 "strike": 880.0,
@@ -2749,7 +2949,7 @@
           "maxPain": 670.0,
           "pcr": {
             "targetExpiry": "2027-09-30",
-            "oiRatio": 0.7,
+            "oiRatio": 0.71,
             "volRatio": null
           }
         },
@@ -2772,7 +2972,7 @@
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 28148
+                "oi": 28226
               },
               {
                 "strike": 550.0,
@@ -2787,7 +2987,7 @@
               {
                 "strike": 800.0,
                 "type": "call",
-                "oi": 19114
+                "oi": 19067
               },
               {
                 "strike": 880.0,
@@ -2854,7 +3054,7 @@
               {
                 "strike": 600.0,
                 "type": "put",
-                "oi": 7822
+                "oi": 7821
               },
               {
                 "strike": 700.0,
@@ -2903,7 +3103,7 @@
             },
             "callWall": {
               "strike": 700.0,
-              "oi": 7421
+              "oi": 7425
             },
             "topLevels": [
               {
@@ -2949,7 +3149,7 @@
               {
                 "strike": 700.0,
                 "type": "call",
-                "oi": 7421
+                "oi": 7425
               },
               {
                 "strike": 1050.0,
@@ -2967,319 +3167,314 @@
         },
         "2029-01-19": null
       },
-      "spot": 631.8,
+      "spot": 632.9,
       "gex": {
-        "total": -1155192589.0,
+        "total": -1076187170.0,
         "byExpiry": [
           {
-            "expiry": "2026-12-15",
-            "gex": -46571585.0,
+            "expiry": "2026-12-16",
+            "gex": -35716132.0,
             "dte": 1
           },
           {
-            "expiry": "2026-12-16",
-            "gex": -16999567.0,
+            "expiry": "2026-12-17",
+            "gex": -5713486.0,
             "dte": 2
           },
           {
-            "expiry": "2026-12-17",
-            "gex": -2991866.0,
+            "expiry": "2026-12-18",
+            "gex": -447428264.0,
             "dte": 3
           },
           {
-            "expiry": "2026-12-18",
-            "gex": -481941734.0,
-            "dte": 4
-          },
-          {
             "expiry": "2026-12-21",
-            "gex": -5945290.0,
-            "dte": 7
+            "gex": -8419216.0,
+            "dte": 6
           },
           {
             "expiry": "2026-12-22",
-            "gex": -1483147.0,
-            "dte": 8
+            "gex": -3839155.0,
+            "dte": 7
           },
           {
             "expiry": "2026-12-23",
-            "gex": -352994.0,
-            "dte": 9
+            "gex": -1151274.0,
+            "dte": 8
           },
           {
             "expiry": "2026-12-24",
-            "gex": -36213248.0,
-            "dte": 10
+            "gex": -35683704.0,
+            "dte": 9
           },
           {
             "expiry": "2026-12-31",
-            "gex": -93562677.0,
-            "dte": 17
+            "gex": -105598827.0,
+            "dte": 16
           },
           {
             "expiry": "2027-01-08",
-            "gex": -866.0,
-            "dte": 25
+            "gex": 2159490.0,
+            "dte": 24
           },
           {
             "expiry": "2027-01-15",
-            "gex": -168409405.0,
-            "dte": 32
+            "gex": -148265805.0,
+            "dte": 31
           },
           {
             "expiry": "2027-01-22",
-            "gex": -1307581.0,
-            "dte": 39
+            "gex": -846449.0,
+            "dte": 38
           },
           {
             "expiry": "2027-01-29",
-            "gex": 10541638.0,
-            "dte": 46
+            "gex": 11828728.0,
+            "dte": 45
           },
           {
             "expiry": "2027-02-19",
-            "gex": -36289072.0,
-            "dte": 67
+            "gex": -34464191.0,
+            "dte": 66
           },
           {
             "expiry": "2027-02-26",
-            "gex": -2836170.0,
-            "dte": 74
+            "gex": -3091402.0,
+            "dte": 73
           },
           {
             "expiry": "2027-03-19",
-            "gex": -162495361.0,
-            "dte": 95
+            "gex": -155723493.0,
+            "dte": 94
           },
           {
             "expiry": "2027-03-31",
-            "gex": -7719148.0,
-            "dte": 107
+            "gex": -6248335.0,
+            "dte": 106
           },
           {
             "expiry": "2027-04-16",
-            "gex": -785135.0,
-            "dte": 123
+            "gex": -1283487.0,
+            "dte": 122
           },
           {
             "expiry": "2027-05-21",
-            "gex": -3522868.0,
-            "dte": 158
+            "gex": -3359956.0,
+            "dte": 157
           },
           {
             "expiry": "2027-06-17",
-            "gex": -40598398.0,
-            "dte": 185
+            "gex": -39647441.0,
+            "dte": 184
           },
           {
             "expiry": "2027-06-30",
-            "gex": -2468668.0,
-            "dte": 198
+            "gex": -2407398.0,
+            "dte": 197
           },
           {
             "expiry": "2027-09-17",
-            "gex": -10406098.0,
-            "dte": 277
+            "gex": -9742825.0,
+            "dte": 276
           },
           {
             "expiry": "2027-09-30",
-            "gex": 115318.0,
-            "dte": 290
+            "gex": 195457.0,
+            "dte": 289
           },
           {
             "expiry": "2027-12-17",
-            "gex": -17080938.0,
-            "dte": 368
+            "gex": -16798636.0,
+            "dte": 367
           },
           {
             "expiry": "2028-01-21",
-            "gex": -6700456.0,
-            "dte": 403
+            "gex": -6531600.0,
+            "dte": 402
           },
           {
             "expiry": "2028-03-17",
-            "gex": -844284.0,
-            "dte": 459
+            "gex": -816897.0,
+            "dte": 458
           },
           {
             "expiry": "2028-06-16",
-            "gex": -8866605.0,
-            "dte": 550
+            "gex": -8522639.0,
+            "dte": 549
           },
           {
             "expiry": "2028-12-15",
-            "gex": -8905423.0,
-            "dte": 732
+            "gex": -8542260.0,
+            "dte": 731
           },
           {
             "expiry": "2029-01-19",
-            "gex": -550961.0,
-            "dte": 767
+            "gex": -527971.0,
+            "dte": 766
           }
         ],
         "byStrike": [
           {
             "strike": 450.0,
-            "gex": -5833208.0
+            "gex": -5908093.0
           },
           {
             "strike": 500.0,
-            "gex": -13268122.0
+            "gex": -13469181.0
           },
           {
             "strike": 530.0,
-            "gex": -7642373.0
+            "gex": -7921449.0
           },
           {
             "strike": 540.0,
-            "gex": -9174206.0
+            "gex": -9115883.0
           },
           {
             "strike": 550.0,
-            "gex": -32350879.0
+            "gex": -32947509.0
           },
           {
             "strike": 560.0,
-            "gex": -11382811.0
+            "gex": -11542233.0
+          },
+          {
+            "strike": 565.0,
+            "gex": -4751841.0
           },
           {
             "strike": 570.0,
-            "gex": -21384583.0
+            "gex": -21416249.0
           },
           {
             "strike": 575.0,
-            "gex": -12101167.0
+            "gex": -11715774.0
           },
           {
             "strike": 580.0,
-            "gex": -34470179.0
+            "gex": -29717409.0
           },
           {
             "strike": 585.0,
-            "gex": -19232608.0
+            "gex": -18690200.0
           },
           {
             "strike": 590.0,
-            "gex": -38035121.0
+            "gex": -35861880.0
           },
           {
             "strike": 595.0,
-            "gex": -16460635.0
+            "gex": -16858391.0
           },
           {
             "strike": 600.0,
-            "gex": -93152785.0
+            "gex": -87665295.0
           },
           {
             "strike": 605.0,
-            "gex": -36251155.0
+            "gex": -37443979.0
           },
           {
             "strike": 610.0,
-            "gex": -79197799.0
+            "gex": -76119756.0
           },
           {
             "strike": 615.0,
-            "gex": -38700739.0
+            "gex": -37795353.0
           },
           {
             "strike": 620.0,
-            "gex": -119265849.0
+            "gex": -107446765.0
+          },
+          {
+            "strike": 623.0,
+            "gex": -5376387.0
           },
           {
             "strike": 625.0,
-            "gex": -108244341.0
+            "gex": -89958245.0
           },
           {
             "strike": 630.0,
-            "gex": -136210469.0
+            "gex": -118436690.0
           },
           {
             "strike": 632.0,
-            "gex": -6837128.0
+            "gex": -5612446.0
           },
           {
             "strike": 634.0,
-            "gex": -22365338.0
+            "gex": -18972980.0
           },
           {
             "strike": 635.0,
-            "gex": -133033996.0
+            "gex": -77296440.0
+          },
+          {
+            "strike": 636.0,
+            "gex": 5042971.0
           },
           {
             "strike": 640.0,
-            "gex": -121316509.0
+            "gex": -96682135.0
           },
           {
             "strike": 645.0,
-            "gex": -40084592.0
-          },
-          {
-            "strike": 646.0,
-            "gex": -4913406.0
+            "gex": -32343672.0
           },
           {
             "strike": 650.0,
-            "gex": -82588152.0
-          },
-          {
-            "strike": 651.0,
-            "gex": 6111135.0
+            "gex": -71657533.0
           },
           {
             "strike": 655.0,
-            "gex": 10379571.0
+            "gex": -12988051.0
           },
           {
             "strike": 660.0,
-            "gex": -12397335.0
+            "gex": -18275000.0
+          },
+          {
+            "strike": 665.0,
+            "gex": -5912011.0
           },
           {
             "strike": 670.0,
-            "gex": -42149642.0
+            "gex": -49102590.0
           },
           {
             "strike": 680.0,
-            "gex": 14424468.0
+            "gex": 7920044.0
           },
           {
             "strike": 685.0,
-            "gex": 8756595.0
+            "gex": 8124592.0
           },
           {
             "strike": 695.0,
-            "gex": 8037443.0
+            "gex": 6753158.0
           },
           {
-            "strike": 700.0,
-            "gex": 5630107.0
-          },
-          {
-            "strike": 715.0,
-            "gex": 5435108.0
-          },
-          {
-            "strike": 720.0,
-            "gex": 5374777.0
+            "strike": 725.0,
+            "gex": -5974380.0
           },
           {
             "strike": 780.0,
-            "gex": 5158264.0
+            "gex": 4823509.0
           },
           {
             "strike": 800.0,
-            "gex": 8823906.0
+            "gex": 8378150.0
           },
           {
             "strike": 850.0,
-            "gex": 5966004.0
+            "gex": 5818642.0
           },
           {
             "strike": 900.0,
-            "gex": 5970653.0
+            "gex": 5823118.0
           }
         ],
-        "flipPrice": 659.86
+        "flipPrice": 657.97
       },
       "pcr": {
         "targetExpiry": "2027-01-15",
@@ -3289,15 +3484,15 @@
         "allExpVolRatio": null
       },
       "skew": {
-        "riskReversal25d": 5.41,
-        "putIV25d": 30.79,
-        "callIV25d": 25.38,
-        "atmIV": 28.57
+        "riskReversal25d": 8.44,
+        "putIV25d": 32.71,
+        "callIV25d": 24.27,
+        "atmIV": 28.0
       },
       "vrp": {
-        "iv": 28.57,
-        "hv21": 41.07,
-        "premium": -12.5
+        "iv": 28.0,
+        "hv21": 40.99,
+        "premium": -12.99
       },
       "maxPain": null,
       "keyLevels": {
@@ -3308,81 +3503,11 @@
     },
     "IWM": {
       "expiryDetails": {
-        "2026-12-15": {
-          "keyLevels": {
-            "putWall": {
-              "strike": 250.0,
-              "oi": 5944
-            },
-            "callWall": {
-              "strike": 270.0,
-              "oi": 1176
-            },
-            "topLevels": [
-              {
-                "strike": 250.0,
-                "type": "put",
-                "oi": 5944
-              },
-              {
-                "strike": 262.0,
-                "type": "put",
-                "oi": 2049
-              },
-              {
-                "strike": 260.0,
-                "type": "put",
-                "oi": 1954
-              },
-              {
-                "strike": 254.0,
-                "type": "put",
-                "oi": 1749
-              },
-              {
-                "strike": 261.0,
-                "type": "put",
-                "oi": 1300
-              },
-              {
-                "strike": 270.0,
-                "type": "call",
-                "oi": 1176
-              },
-              {
-                "strike": 263.0,
-                "type": "put",
-                "oi": 1109
-              },
-              {
-                "strike": 268.0,
-                "type": "put",
-                "oi": 995
-              },
-              {
-                "strike": 279.0,
-                "type": "put",
-                "oi": 932
-              },
-              {
-                "strike": 264.0,
-                "type": "put",
-                "oi": 929
-              }
-            ]
-          },
-          "maxPain": 271.0,
-          "pcr": {
-            "targetExpiry": "2026-12-15",
-            "oiRatio": 2.5,
-            "volRatio": null
-          }
-        },
         "2026-12-16": {
           "keyLevels": {
             "putWall": {
-              "strike": 256.0,
-              "oi": 3648
+              "strike": 260.0,
+              "oi": 3087
             },
             "callWall": {
               "strike": 270.0,
@@ -3390,19 +3515,24 @@
             },
             "topLevels": [
               {
-                "strike": 256.0,
-                "type": "put",
-                "oi": 3648
-              },
-              {
                 "strike": 270.0,
                 "type": "call",
                 "oi": 3452
               },
               {
+                "strike": 267.0,
+                "type": "call",
+                "oi": 3415
+              },
+              {
+                "strike": 271.0,
+                "type": "call",
+                "oi": 3322
+              },
+              {
                 "strike": 277.0,
                 "type": "call",
-                "oi": 3151
+                "oi": 3150
               },
               {
                 "strike": 260.0,
@@ -3410,41 +3540,36 @@
                 "oi": 3087
               },
               {
-                "strike": 271.0,
-                "type": "call",
-                "oi": 2792
-              },
-              {
                 "strike": 265.0,
                 "type": "call",
-                "oi": 2157
+                "oi": 3053
+              },
+              {
+                "strike": 256.0,
+                "type": "put",
+                "oi": 2965
               },
               {
                 "strike": 274.0,
                 "type": "call",
-                "oi": 1902
+                "oi": 1874
               },
               {
                 "strike": 273.0,
                 "type": "call",
-                "oi": 1409
+                "oi": 1320
               },
               {
                 "strike": 263.0,
                 "type": "put",
-                "oi": 1224
-              },
-              {
-                "strike": 270.0,
-                "type": "put",
-                "oi": 1144
+                "oi": 1297
               }
             ]
           },
-          "maxPain": 269.0,
+          "maxPain": 265.0,
           "pcr": {
             "targetExpiry": "2026-12-16",
-            "oiRatio": 1.1,
+            "oiRatio": 0.82,
             "volRatio": null
           }
         },
@@ -3452,37 +3577,52 @@
           "keyLevels": {
             "putWall": {
               "strike": 260.0,
-              "oi": 1987
+              "oi": 2063
             },
             "callWall": {
-              "strike": 275.0,
-              "oi": 1020
+              "strike": 264.0,
+              "oi": 1100
             },
             "topLevels": [
               {
                 "strike": 260.0,
                 "type": "put",
-                "oi": 1987
+                "oi": 2063
               },
               {
                 "strike": 265.0,
                 "type": "put",
-                "oi": 1314
+                "oi": 1326
               },
               {
-                "strike": 275.0,
+                "strike": 264.0,
                 "type": "call",
-                "oi": 1020
+                "oi": 1100
               },
               {
                 "strike": 266.0,
                 "type": "call",
-                "oi": 874
+                "oi": 1065
+              },
+              {
+                "strike": 275.0,
+                "type": "call",
+                "oi": 1029
               },
               {
                 "strike": 255.0,
                 "type": "put",
-                "oi": 817
+                "oi": 847
+              },
+              {
+                "strike": 263.0,
+                "type": "put",
+                "oi": 719
+              },
+              {
+                "strike": 264.0,
+                "type": "put",
+                "oi": 688
               },
               {
                 "strike": 269.0,
@@ -3493,28 +3633,13 @@
                 "strike": 272.0,
                 "type": "put",
                 "oi": 596
-              },
-              {
-                "strike": 266.0,
-                "type": "put",
-                "oi": 559
-              },
-              {
-                "strike": 280.0,
-                "type": "call",
-                "oi": 525
-              },
-              {
-                "strike": 263.0,
-                "type": "put",
-                "oi": 460
               }
             ]
           },
-          "maxPain": 271.0,
+          "maxPain": 267.0,
           "pcr": {
             "targetExpiry": "2026-12-17",
-            "oiRatio": 2.02,
+            "oiRatio": 1.56,
             "volRatio": null
           }
         },
@@ -3522,57 +3647,57 @@
           "keyLevels": {
             "putWall": {
               "strike": 260.0,
-              "oi": 124200
+              "oi": 123010
             },
             "callWall": {
               "strike": 300.0,
-              "oi": 78945
+              "oi": 78951
             },
             "topLevels": [
               {
                 "strike": 260.0,
                 "type": "put",
-                "oi": 124200
+                "oi": 123010
               },
               {
                 "strike": 240.0,
                 "type": "put",
-                "oi": 107633
+                "oi": 106329
               },
               {
                 "strike": 255.0,
                 "type": "put",
-                "oi": 96301
+                "oi": 95424
               },
               {
                 "strike": 200.0,
                 "type": "put",
-                "oi": 87936
+                "oi": 87885
               },
               {
                 "strike": 275.0,
                 "type": "put",
-                "oi": 87295
+                "oi": 86551
               },
               {
                 "strike": 270.0,
                 "type": "put",
-                "oi": 86680
+                "oi": 86357
               },
               {
                 "strike": 300.0,
                 "type": "call",
-                "oi": 78945
+                "oi": 78951
               },
               {
                 "strike": 250.0,
                 "type": "put",
-                "oi": 78493
+                "oi": 75541
               },
               {
                 "strike": 265.0,
                 "type": "put",
-                "oi": 74811
+                "oi": 72725
               },
               {
                 "strike": 170.0,
@@ -3584,7 +3709,7 @@
           "maxPain": 275.0,
           "pcr": {
             "targetExpiry": "2026-12-18",
-            "oiRatio": 2.31,
+            "oiRatio": 2.44,
             "volRatio": null
           }
         },
@@ -3594,8 +3719,8 @@
         "2026-12-24": {
           "keyLevels": {
             "putWall": {
-              "strike": 263.0,
-              "oi": 3817
+              "strike": 245.0,
+              "oi": 3981
             },
             "callWall": {
               "strike": 291.0,
@@ -3613,24 +3738,34 @@
                 "oi": 9291
               },
               {
+                "strike": 245.0,
+                "type": "put",
+                "oi": 3981
+              },
+              {
                 "strike": 263.0,
                 "type": "put",
-                "oi": 3817
+                "oi": 3834
               },
               {
                 "strike": 251.0,
                 "type": "put",
-                "oi": 3799
+                "oi": 3806
               },
               {
                 "strike": 262.0,
                 "type": "put",
-                "oi": 3127
+                "oi": 3162
               },
               {
                 "strike": 260.0,
                 "type": "put",
-                "oi": 2709
+                "oi": 2795
+              },
+              {
+                "strike": 280.0,
+                "type": "call",
+                "oi": 2356
               },
               {
                 "strike": 254.0,
@@ -3640,24 +3775,14 @@
               {
                 "strike": 264.0,
                 "type": "put",
-                "oi": 2068
-              },
-              {
-                "strike": 256.0,
-                "type": "put",
-                "oi": 2027
-              },
-              {
-                "strike": 280.0,
-                "type": "call",
-                "oi": 1974
+                "oi": 2040
               }
             ]
           },
-          "maxPain": 270.0,
+          "maxPain": 269.0,
           "pcr": {
             "targetExpiry": "2026-12-24",
-            "oiRatio": 0.99,
+            "oiRatio": 1.04,
             "volRatio": null
           }
         },
@@ -3665,27 +3790,37 @@
           "keyLevels": {
             "putWall": {
               "strike": 260.0,
-              "oi": 45435
+              "oi": 50302
             },
             "callWall": {
-              "strike": 275.0,
-              "oi": 10876
+              "strike": 280.0,
+              "oi": 16059
             },
             "topLevels": [
               {
                 "strike": 260.0,
                 "type": "put",
-                "oi": 45435
+                "oi": 50302
               },
               {
                 "strike": 250.0,
                 "type": "put",
-                "oi": 34097
+                "oi": 35972
               },
               {
                 "strike": 242.0,
                 "type": "put",
-                "oi": 28163
+                "oi": 28154
+              },
+              {
+                "strike": 280.0,
+                "type": "call",
+                "oi": 16059
+              },
+              {
+                "strike": 295.0,
+                "type": "call",
+                "oi": 13995
               },
               {
                 "strike": 295.0,
@@ -3695,7 +3830,7 @@
               {
                 "strike": 265.0,
                 "type": "put",
-                "oi": 12671
+                "oi": 11758
               },
               {
                 "strike": 275.0,
@@ -3703,31 +3838,21 @@
                 "oi": 10876
               },
               {
-                "strike": 280.0,
-                "type": "call",
-                "oi": 10782
-              },
-              {
                 "strike": 262.0,
                 "type": "put",
-                "oi": 10057
+                "oi": 10056
               },
               {
                 "strike": 288.0,
                 "type": "call",
-                "oi": 9671
-              },
-              {
-                "strike": 286.0,
-                "type": "call",
-                "oi": 9198
+                "oi": 9669
               }
             ]
           },
           "maxPain": 275.0,
           "pcr": {
             "targetExpiry": "2026-12-31",
-            "oiRatio": 1.74,
+            "oiRatio": 1.69,
             "volRatio": null
           }
         },
@@ -3745,7 +3870,7 @@
             },
             "callWall": {
               "strike": 300.0,
-              "oi": 1824
+              "oi": 1940
             },
             "topLevels": [
               {
@@ -3766,7 +3891,7 @@
               {
                 "strike": 300.0,
                 "type": "call",
-                "oi": 1824
+                "oi": 1940
               },
               {
                 "strike": 290.0,
@@ -3777,6 +3902,11 @@
                 "strike": 330.0,
                 "type": "call",
                 "oi": 1434
+              },
+              {
+                "strike": 280.0,
+                "type": "call",
+                "oi": 1402
               },
               {
                 "strike": 285.0,
@@ -3792,18 +3922,13 @@
                 "strike": 222.0,
                 "type": "put",
                 "oi": 1027
-              },
-              {
-                "strike": 280.0,
-                "type": "call",
-                "oi": 995
               }
             ]
           },
           "maxPain": 270.0,
           "pcr": {
             "targetExpiry": "2027-03-31",
-            "oiRatio": 1.41,
+            "oiRatio": 1.34,
             "volRatio": null
           }
         },
@@ -3839,14 +3964,14 @@
                 "oi": 13075
               },
               {
+                "strike": 260.0,
+                "type": "put",
+                "oi": 10535
+              },
+              {
                 "strike": 230.0,
                 "type": "put",
                 "oi": 10504
-              },
-              {
-                "strike": 260.0,
-                "type": "put",
-                "oi": 10466
               },
               {
                 "strike": 245.0,
@@ -3920,14 +4045,14 @@
                 "oi": 34380
               },
               {
+                "strike": 265.0,
+                "type": "put",
+                "oi": 31942
+              },
+              {
                 "strike": 230.0,
                 "type": "put",
                 "oi": 30758
-              },
-              {
-                "strike": 265.0,
-                "type": "put",
-                "oi": 30089
               },
               {
                 "strike": 260.0,
@@ -3944,7 +4069,7 @@
           "maxPain": 285.0,
           "pcr": {
             "targetExpiry": "2027-06-17",
-            "oiRatio": 2.35,
+            "oiRatio": 2.36,
             "volRatio": null
           }
         },
@@ -3973,7 +4098,7 @@
               {
                 "strike": 220.0,
                 "type": "put",
-                "oi": 25483
+                "oi": 25536
               },
               {
                 "strike": 230.0,
@@ -4086,7 +4211,7 @@
           "maxPain": 290.0,
           "pcr": {
             "targetExpiry": "2027-10-15",
-            "oiRatio": 2.74,
+            "oiRatio": 2.72,
             "volRatio": null
           }
         },
@@ -4098,7 +4223,7 @@
             },
             "callWall": {
               "strike": 300.0,
-              "oi": 22587
+              "oi": 22586
             },
             "topLevels": [
               {
@@ -4129,7 +4254,7 @@
               {
                 "strike": 240.0,
                 "type": "put",
-                "oi": 37194
+                "oi": 37189
               },
               {
                 "strike": 275.0,
@@ -4144,12 +4269,12 @@
               {
                 "strike": 270.0,
                 "type": "put",
-                "oi": 23811
+                "oi": 23949
               },
               {
                 "strike": 260.0,
                 "type": "put",
-                "oi": 23721
+                "oi": 23722
               }
             ]
           },
@@ -4179,7 +4304,7 @@
               {
                 "strike": 230.0,
                 "type": "put",
-                "oi": 17960
+                "oi": 17952
               },
               {
                 "strike": 220.0,
@@ -4189,32 +4314,32 @@
               {
                 "strike": 260.0,
                 "type": "put",
-                "oi": 12389
+                "oi": 12399
               },
               {
                 "strike": 250.0,
                 "type": "put",
-                "oi": 11223
+                "oi": 11219
               },
               {
                 "strike": 280.0,
                 "type": "put",
-                "oi": 9071
+                "oi": 9127
               },
               {
                 "strike": 210.0,
                 "type": "put",
-                "oi": 7292
+                "oi": 7294
               },
               {
                 "strike": 205.0,
                 "type": "put",
-                "oi": 5662
+                "oi": 5663
               },
               {
                 "strike": 200.0,
                 "type": "put",
-                "oi": 4976
+                "oi": 4977
               },
               {
                 "strike": 190.0,
@@ -4250,7 +4375,7 @@
               {
                 "strike": 240.0,
                 "type": "put",
-                "oi": 20697
+                "oi": 20737
               },
               {
                 "strike": 230.0,
@@ -4303,314 +4428,309 @@
         },
         "2029-01-19": null
       },
-      "spot": 260.92,
+      "spot": 258.7,
       "gex": {
-        "total": -1930366132.0,
+        "total": -1987067041.0,
         "byExpiry": [
           {
-            "expiry": "2026-12-15",
-            "gex": -25746262.0,
+            "expiry": "2026-12-16",
+            "gex": -18357300.0,
             "dte": 1
           },
           {
-            "expiry": "2026-12-16",
-            "gex": -18273438.0,
+            "expiry": "2026-12-17",
+            "gex": -6884292.0,
             "dte": 2
           },
           {
-            "expiry": "2026-12-17",
-            "gex": -8592208.0,
+            "expiry": "2026-12-18",
+            "gex": -1131850203.0,
             "dte": 3
           },
           {
-            "expiry": "2026-12-18",
-            "gex": -1121424679.0,
-            "dte": 4
-          },
-          {
             "expiry": "2026-12-21",
-            "gex": -8293725.0,
-            "dte": 7
+            "gex": -11599146.0,
+            "dte": 6
           },
           {
             "expiry": "2026-12-22",
-            "gex": -2398114.0,
-            "dte": 8
+            "gex": -3790937.0,
+            "dte": 7
           },
           {
             "expiry": "2026-12-23",
-            "gex": 2387321.0,
-            "dte": 9
+            "gex": 1749615.0,
+            "dte": 8
           },
           {
             "expiry": "2026-12-24",
-            "gex": -19512950.0,
-            "dte": 10
+            "gex": -25645509.0,
+            "dte": 9
           },
           {
             "expiry": "2026-12-31",
-            "gex": -90870628.0,
-            "dte": 17
+            "gex": -108277451.0,
+            "dte": 16
           },
           {
             "expiry": "2027-01-08",
-            "gex": -4141701.0,
-            "dte": 25
+            "gex": -7642418.0,
+            "dte": 24
           },
           {
             "expiry": "2027-01-15",
-            "gex": -238025208.0,
-            "dte": 32
+            "gex": -253155819.0,
+            "dte": 31
           },
           {
             "expiry": "2027-01-22",
-            "gex": 485473.0,
-            "dte": 39
+            "gex": 401163.0,
+            "dte": 38
           },
           {
             "expiry": "2027-01-29",
-            "gex": 566395.0,
-            "dte": 46
+            "gex": 514581.0,
+            "dte": 45
           },
           {
             "expiry": "2027-02-19",
-            "gex": -39542424.0,
-            "dte": 67
+            "gex": -42202975.0,
+            "dte": 66
           },
           {
             "expiry": "2027-03-19",
-            "gex": -123361584.0,
-            "dte": 95
+            "gex": -129165528.0,
+            "dte": 94
           },
           {
             "expiry": "2027-03-31",
-            "gex": -526566.0,
-            "dte": 107
+            "gex": -388890.0,
+            "dte": 106
           },
           {
             "expiry": "2027-04-16",
-            "gex": -31474291.0,
-            "dte": 123
+            "gex": -33562982.0,
+            "dte": 122
           },
           {
             "expiry": "2027-05-21",
-            "gex": -4833650.0,
-            "dte": 158
+            "gex": -5716755.0,
+            "dte": 157
           },
           {
             "expiry": "2027-06-17",
-            "gex": -74056436.0,
-            "dte": 185
+            "gex": -77806300.0,
+            "dte": 184
           },
           {
             "expiry": "2027-06-30",
-            "gex": -1535806.0,
-            "dte": 198
+            "gex": -1847355.0,
+            "dte": 197
           },
           {
             "expiry": "2027-09-17",
-            "gex": -34018704.0,
-            "dte": 277
+            "gex": -36917393.0,
+            "dte": 276
           },
           {
             "expiry": "2027-09-30",
-            "gex": -1267376.0,
-            "dte": 290
+            "gex": -1417126.0,
+            "dte": 289
           },
           {
             "expiry": "2027-10-15",
-            "gex": -4275479.0,
-            "dte": 305
+            "gex": -4563949.0,
+            "dte": 304
           },
           {
             "expiry": "2027-12-17",
-            "gex": -55028807.0,
-            "dte": 368
+            "gex": -59642006.0,
+            "dte": 367
           },
           {
             "expiry": "2028-01-21",
-            "gex": -11154504.0,
-            "dte": 403
+            "gex": -12354800.0,
+            "dte": 402
           },
           {
             "expiry": "2028-06-16",
-            "gex": -3247108.0,
-            "dte": 550
+            "gex": -3625296.0,
+            "dte": 549
           },
           {
             "expiry": "2028-12-15",
-            "gex": -12051359.0,
-            "dte": 732
+            "gex": -13117768.0,
+            "dte": 731
           },
           {
             "expiry": "2029-01-19",
-            "gex": -152312.0,
-            "dte": 767
+            "gex": -200201.0,
+            "dte": 766
           }
         ],
         "byStrike": [
           {
             "strike": 200.0,
-            "gex": -11706963.0
+            "gex": -12256331.0
           },
           {
             "strike": 210.0,
-            "gex": -9463731.0
+            "gex": -10634734.0
+          },
+          {
+            "strike": 215.0,
+            "gex": -5816513.0
           },
           {
             "strike": 220.0,
-            "gex": -16807825.0
+            "gex": -17469369.0
           },
           {
             "strike": 225.0,
-            "gex": -12614540.0
+            "gex": -13373242.0
           },
           {
             "strike": 230.0,
-            "gex": -24159934.0
+            "gex": -29229759.0
           },
           {
             "strike": 235.0,
-            "gex": -16433685.0
+            "gex": -19761716.0
           },
           {
             "strike": 240.0,
-            "gex": -66258972.0
+            "gex": -72858058.0
           },
           {
             "strike": 242.0,
-            "gex": -8395934.0
+            "gex": -9874797.0
           },
           {
             "strike": 245.0,
-            "gex": -39485923.0
+            "gex": -45791166.0
           },
           {
             "strike": 247.0,
-            "gex": -6170996.0
+            "gex": -8650077.0
           },
           {
             "strike": 248.0,
-            "gex": -7867799.0
+            "gex": -11792647.0
           },
           {
             "strike": 249.0,
-            "gex": -11961745.0
+            "gex": -20425675.0
           },
           {
             "strike": 250.0,
-            "gex": -175331957.0
+            "gex": -206469898.0
           },
           {
             "strike": 251.0,
-            "gex": -16678771.0
+            "gex": -23787453.0
           },
           {
             "strike": 252.0,
-            "gex": -30754626.0
+            "gex": -48562670.0
           },
           {
             "strike": 253.0,
-            "gex": -34223233.0
+            "gex": -71416186.0
           },
           {
             "strike": 254.0,
-            "gex": -33417369.0
+            "gex": -44382469.0
           },
           {
             "strike": 255.0,
-            "gex": -187103955.0
+            "gex": -231863798.0
           },
           {
             "strike": 256.0,
-            "gex": -52958453.0
+            "gex": -71767521.0
           },
           {
             "strike": 257.0,
-            "gex": -55766878.0
+            "gex": -74809429.0
           },
           {
             "strike": 258.0,
-            "gex": -68020962.0
+            "gex": -96194143.0
           },
           {
             "strike": 259.0,
-            "gex": -54831711.0
+            "gex": -68853442.0
           },
           {
             "strike": 260.0,
-            "gex": -295292488.0
+            "gex": -365867021.0
           },
           {
             "strike": 261.0,
-            "gex": -42879931.0
+            "gex": -46996676.0
           },
           {
             "strike": 262.0,
-            "gex": -88257921.0
+            "gex": -101445599.0
           },
           {
             "strike": 263.0,
-            "gex": -82957891.0
+            "gex": -83796546.0
           },
           {
             "strike": 264.0,
-            "gex": -48309066.0
+            "gex": -41783550.0
           },
           {
             "strike": 265.0,
-            "gex": -128969462.0
+            "gex": -102380455.0
           },
           {
             "strike": 266.0,
-            "gex": -18178400.0
+            "gex": 4875998.0
           },
           {
             "strike": 267.0,
-            "gex": -30320225.0
-          },
-          {
-            "strike": 268.0,
-            "gex": -18654202.0
-          },
-          {
-            "strike": 269.0,
-            "gex": -14487128.0
+            "gex": 12839219.0
           },
           {
             "strike": 270.0,
-            "gex": -90600355.0
+            "gex": -41826894.0
           },
           {
             "strike": 275.0,
-            "gex": -55606483.0
+            "gex": -19753083.0
           },
           {
             "strike": 280.0,
-            "gex": -33489099.0
+            "gex": -14897944.0
           },
           {
             "strike": 285.0,
-            "gex": -16733313.0
+            "gex": -10805649.0
           },
           {
             "strike": 290.0,
-            "gex": -29479310.0
+            "gex": -9373473.0
           },
           {
             "strike": 300.0,
-            "gex": 9079885.0
+            "gex": 14156059.0
           },
           {
             "strike": 310.0,
-            "gex": 6768771.0
+            "gex": 6894775.0
           },
           {
             "strike": 315.0,
-            "gex": 5505286.0
+            "gex": 5384670.0
+          },
+          {
+            "strike": 320.0,
+            "gex": 5124744.0
           }
         ],
-        "flipPrice": 281.4
+        "flipPrice": 278.25
       },
       "pcr": {
         "targetExpiry": "2027-01-15",
@@ -4620,15 +4740,15 @@
         "allExpVolRatio": null
       },
       "skew": {
-        "riskReversal25d": 4.61,
-        "putIV25d": 24.25,
-        "callIV25d": 19.63,
-        "atmIV": 21.76
+        "riskReversal25d": 3.6,
+        "putIV25d": 24.53,
+        "callIV25d": 20.93,
+        "atmIV": 22.4
       },
       "vrp": {
-        "iv": 21.76,
-        "hv21": 24.38,
-        "premium": -2.62
+        "iv": 22.4,
+        "hv21": 24.46,
+        "premium": -2.06
       },
       "maxPain": null,
       "keyLevels": {
@@ -6431,1107 +6551,1107 @@
   "etfFlows": {
     "SPY": {
       "name": "SPY",
-      "obv": -852612789.0,
-      "mfi14": 30.3,
-      "volumeVsAvg": 0.83,
+      "obv": -825499473.0,
+      "mfi14": 32.7,
+      "volumeVsAvg": 0.2,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -455004300.0,
-          "mfi": 40.2
-        },
-        {
           "date": "Nov 03",
-          "obv": -422112700.0,
+          "obv": -382863200.0,
           "mfi": 41.8
         },
         {
           "date": "Nov 04",
-          "obv": -359986300.0,
+          "obv": -320736800.0,
           "mfi": 50.7
         },
         {
           "date": "Nov 05",
-          "obv": -485879100.0,
+          "obv": -446629600.0,
           "mfi": 46.3
         },
         {
           "date": "Nov 06",
-          "obv": -426900300.0,
+          "obv": -387650800.0,
           "mfi": 39.4
         },
         {
           "date": "Nov 09",
-          "obv": -376619100.0,
+          "obv": -337369600.0,
           "mfi": 40.6
         },
         {
           "date": "Nov 10",
-          "obv": -417317700.0,
+          "obv": -378068200.0,
           "mfi": 35.7
         },
         {
           "date": "Nov 11",
-          "obv": -378166700.0,
+          "obv": -338917200.0,
           "mfi": 42.0
         },
         {
           "date": "Nov 12",
-          "obv": -415627300.0,
+          "obv": -376377800.0,
           "mfi": 41.8
         },
         {
           "date": "Nov 13",
-          "obv": -454347300.0,
+          "obv": -415097800.0,
           "mfi": 36.9
         },
         {
           "date": "Nov 16",
-          "obv": -523554600.0,
+          "obv": -484305100.0,
           "mfi": 31.1
         },
         {
           "date": "Nov 17",
-          "obv": -595190900.0,
+          "obv": -555941400.0,
           "mfi": 25.7
         },
         {
           "date": "Nov 18",
-          "obv": -646995700.0,
+          "obv": -607746200.0,
           "mfi": 25.4
         },
         {
           "date": "Nov 19",
-          "obv": -723698300.0,
+          "obv": -684448800.0,
           "mfi": 25.6
         },
         {
           "date": "Nov 20",
-          "obv": -875111600.0,
+          "obv": -835862100.0,
           "mfi": 17.2
         },
         {
           "date": "Nov 23",
-          "obv": -786827800.0,
+          "obv": -747578300.0,
           "mfi": 25.3
         },
         {
           "date": "Nov 24",
-          "obv": -851171000.0,
+          "obv": -811921500.0,
           "mfi": 18.6
         },
         {
           "date": "Nov 25",
-          "obv": -924283800.0,
+          "obv": -885034300.0,
           "mfi": 19.8
         },
         {
           "date": "Nov 27",
-          "obv": -883841600.0,
+          "obv": -844592100.0,
           "mfi": 24.7
         },
         {
           "date": "Nov 30",
-          "obv": -823910900.0,
+          "obv": -784661400.0,
           "mfi": 25.4
         },
         {
           "date": "Dec 01",
-          "obv": -781783300.0,
+          "obv": -742533800.0,
           "mfi": 30.1
         },
         {
           "date": "Dec 02",
-          "obv": -816274400.0,
+          "obv": -777024900.0,
           "mfi": 29.7
         },
         {
           "date": "Dec 03",
-          "obv": -779504900.0,
+          "obv": -740255400.0,
           "mfi": 29.7
         },
         {
           "date": "Dec 04",
-          "obv": -833586200.0,
+          "obv": -794336700.0,
           "mfi": 29.3
         },
         {
           "date": "Dec 07",
-          "obv": -873627400.0,
+          "obv": -834377900.0,
           "mfi": 30.3
         },
         {
           "date": "Dec 08",
-          "obv": -839808800.0,
+          "obv": -800559300.0,
           "mfi": 35.7
         },
         {
           "date": "Dec 09",
-          "obv": -793230000.0,
+          "obv": -753980500.0,
           "mfi": 35.9
         },
         {
           "date": "Dec 10",
-          "obv": -863071500.0,
+          "obv": -823822000.0,
           "mfi": 36.3
         },
         {
           "date": "Dec 11",
-          "obv": -801966600.0,
+          "obv": -762633100.0,
           "mfi": 40.5
         },
         {
           "date": "Dec 14",
-          "obv": -852612789.0,
-          "mfi": 30.3
+          "obv": -813761900.0,
+          "mfi": 30.2
+        },
+        {
+          "date": "Dec 15",
+          "obv": -825499473.0,
+          "mfi": 32.7
         }
       ]
     },
     "QQQ": {
       "name": "QQQ",
-      "obv": -481705945.0,
-      "mfi14": 38.1,
-      "volumeVsAvg": 0.68,
+      "obv": -445431837.0,
+      "mfi14": 40.9,
+      "volumeVsAvg": 0.19,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -269884600.0,
-          "mfi": 26.1
-        },
-        {
           "date": "Nov 03",
-          "obv": -232360200.0,
+          "obv": -206117000.0,
           "mfi": 26.8
         },
         {
           "date": "Nov 04",
-          "obv": -169994300.0,
+          "obv": -143751100.0,
           "mfi": 36.1
         },
         {
           "date": "Nov 05",
-          "obv": -300671700.0,
+          "obv": -274428500.0,
           "mfi": 33.2
         },
         {
           "date": "Nov 06",
-          "obv": -229980300.0,
+          "obv": -203737100.0,
           "mfi": 26.6
         },
         {
           "date": "Nov 09",
-          "obv": -175074700.0,
+          "obv": -148831500.0,
           "mfi": 33.0
         },
         {
           "date": "Nov 10",
-          "obv": -213919900.0,
+          "obv": -187676700.0,
           "mfi": 28.3
         },
         {
           "date": "Nov 11",
-          "obv": -169048100.0,
+          "obv": -142804900.0,
           "mfi": 35.2
         },
         {
           "date": "Nov 12",
-          "obv": -206267600.0,
+          "obv": -180024400.0,
           "mfi": 34.9
         },
         {
           "date": "Nov 13",
-          "obv": -248366200.0,
+          "obv": -222123000.0,
           "mfi": 30.0
         },
         {
           "date": "Nov 16",
-          "obv": -291943200.0,
+          "obv": -265700000.0,
           "mfi": 25.4
         },
         {
           "date": "Nov 17",
-          "obv": -347637000.0,
+          "obv": -321393800.0,
           "mfi": 20.6
         },
         {
           "date": "Nov 18",
-          "obv": -302491300.0,
+          "obv": -276248100.0,
           "mfi": 26.0
         },
         {
           "date": "Nov 19",
-          "obv": -373956700.0,
+          "obv": -347713500.0,
           "mfi": 26.6
         },
         {
           "date": "Nov 20",
-          "obv": -508710200.0,
+          "obv": -482467000.0,
           "mfi": 24.5
         },
         {
           "date": "Nov 23",
-          "obv": -423379400.0,
+          "obv": -397136200.0,
           "mfi": 32.5
         },
         {
           "date": "Nov 24",
-          "obv": -481061500.0,
+          "obv": -454818300.0,
           "mfi": 25.6
         },
         {
           "date": "Nov 25",
-          "obv": -563058200.0,
+          "obv": -536815000.0,
           "mfi": 27.2
         },
         {
           "date": "Nov 27",
-          "obv": -527554500.0,
+          "obv": -501311300.0,
           "mfi": 32.6
         },
         {
           "date": "Nov 30",
-          "obv": -477151900.0,
+          "obv": -450908700.0,
           "mfi": 32.1
         },
         {
           "date": "Dec 01",
-          "obv": -427144500.0,
+          "obv": -400901300.0,
           "mfi": 37.8
         },
         {
           "date": "Dec 02",
-          "obv": -464784900.0,
+          "obv": -438541700.0,
           "mfi": 32.5
         },
         {
           "date": "Dec 03",
-          "obv": -425111600.0,
+          "obv": -398868400.0,
           "mfi": 37.3
         },
         {
           "date": "Dec 04",
-          "obv": -478472200.0,
+          "obv": -452229000.0,
           "mfi": 36.9
         },
         {
           "date": "Dec 07",
-          "obv": -517996100.0,
+          "obv": -491752900.0,
           "mfi": 37.1
         },
         {
           "date": "Dec 08",
-          "obv": -484879000.0,
+          "obv": -458635800.0,
           "mfi": 42.3
         },
         {
           "date": "Dec 09",
-          "obv": -440086600.0,
+          "obv": -413843400.0,
           "mfi": 42.2
         },
         {
           "date": "Dec 10",
-          "obv": -498820000.0,
+          "obv": -472576800.0,
           "mfi": 43.0
         },
         {
           "date": "Dec 11",
-          "obv": -443980500.0,
+          "obv": -417621200.0,
           "mfi": 47.4
         },
         {
           "date": "Dec 14",
-          "obv": -481705945.0,
+          "obv": -455852600.0,
           "mfi": 38.1
+        },
+        {
+          "date": "Dec 15",
+          "obv": -445431837.0,
+          "mfi": 40.9
         }
       ]
     },
     "TLT": {
       "name": "TLT",
-      "obv": 258755367.0,
-      "mfi14": 68.6,
-      "volumeVsAvg": 0.88,
+      "obv": 287519531.0,
+      "mfi14": 65.4,
+      "volumeVsAvg": 0.24,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -83211400.0,
-          "mfi": 70.9
-        },
-        {
           "date": "Nov 03",
-          "obv": -113236000.0,
+          "obv": -76492400.0,
           "mfi": 64.2
         },
         {
           "date": "Nov 04",
-          "obv": -71341200.0,
+          "obv": -34597600.0,
           "mfi": 61.1
         },
         {
           "date": "Nov 05",
-          "obv": -21075600.0,
+          "obv": 15668000.0,
           "mfi": 70.1
         },
         {
           "date": "Nov 06",
-          "obv": -59405600.0,
+          "obv": -22662000.0,
           "mfi": 76.5
         },
         {
           "date": "Nov 09",
-          "obv": -30460100.0,
+          "obv": 6283500.0,
           "mfi": 76.6
         },
         {
           "date": "Nov 10",
-          "obv": -70921200.0,
+          "obv": -34177600.0,
           "mfi": 69.0
         },
         {
           "date": "Nov 11",
-          "obv": -44352400.0,
+          "obv": -7608800.0,
           "mfi": 60.9
         },
         {
           "date": "Nov 12",
-          "obv": -91405400.0,
+          "obv": -54661800.0,
           "mfi": 59.5
         },
         {
           "date": "Nov 13",
-          "obv": -123257300.0,
+          "obv": -86513700.0,
           "mfi": 53.7
         },
         {
           "date": "Nov 16",
-          "obv": -123257300.0,
+          "obv": -86513700.0,
           "mfi": 58.6
         },
         {
           "date": "Nov 17",
-          "obv": -88397700.0,
+          "obv": -51654100.0,
           "mfi": 65.4
         },
         {
           "date": "Nov 18",
-          "obv": -46384700.0,
+          "obv": -9641100.0,
           "mfi": 66.5
         },
         {
           "date": "Nov 19",
-          "obv": -7631300.0,
+          "obv": 29112300.0,
           "mfi": 66.3
         },
         {
           "date": "Nov 20",
-          "obv": 58508700.0,
+          "obv": 95252300.0,
           "mfi": 68.0
         },
         {
           "date": "Nov 23",
-          "obv": 110851100.0,
+          "obv": 147594700.0,
           "mfi": 74.6
         },
         {
           "date": "Nov 24",
-          "obv": 80889500.0,
+          "obv": 117633100.0,
           "mfi": 74.0
         },
         {
           "date": "Nov 25",
-          "obv": 129887800.0,
+          "obv": 166631400.0,
           "mfi": 74.0
         },
         {
           "date": "Nov 27",
-          "obv": 92431200.0,
+          "obv": 129174800.0,
           "mfi": 67.2
         },
         {
           "date": "Nov 30",
-          "obv": 127372800.0,
+          "obv": 164116400.0,
           "mfi": 61.2
         },
         {
           "date": "Dec 01",
-          "obv": 68204300.0,
+          "obv": 104947900.0,
           "mfi": 59.3
         },
         {
           "date": "Dec 02",
-          "obv": 39533100.0,
+          "obv": 76276700.0,
           "mfi": 59.1
         },
         {
           "date": "Dec 03",
-          "obv": 63739900.0,
+          "obv": 100483500.0,
           "mfi": 65.8
         },
         {
           "date": "Dec 04",
-          "obv": 99581600.0,
+          "obv": 136325200.0,
           "mfi": 71.6
         },
         {
           "date": "Dec 07",
-          "obv": 120444900.0,
+          "obv": 157188500.0,
           "mfi": 71.1
         },
         {
           "date": "Dec 08",
-          "obv": 96494500.0,
+          "obv": 133238100.0,
           "mfi": 70.6
         },
         {
           "date": "Dec 09",
-          "obv": 133326200.0,
+          "obv": 170069800.0,
           "mfi": 70.3
         },
         {
           "date": "Dec 10",
-          "obv": 182474200.0,
+          "obv": 219217800.0,
           "mfi": 70.9
         },
         {
           "date": "Dec 11",
-          "obv": 224657900.0,
+          "obv": 261417000.0,
           "mfi": 69.6
         },
         {
           "date": "Dec 14",
-          "obv": 258755367.0,
+          "obv": 296532800.0,
           "mfi": 68.6
+        },
+        {
+          "date": "Dec 15",
+          "obv": 287519531.0,
+          "mfi": 65.4
         }
       ]
     },
     "HYG": {
       "name": "HYG",
-      "obv": -755645755.0,
-      "mfi14": 59.6,
-      "volumeVsAvg": 0.72,
+      "obv": -729190255.0,
+      "mfi14": 66.1,
+      "volumeVsAvg": 0.1,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -752717600.0,
-          "mfi": 43.2
-        },
-        {
           "date": "Nov 03",
-          "obv": -714049600.0,
+          "obv": -683757200.0,
           "mfi": 44.6
         },
         {
           "date": "Nov 04",
-          "obv": -648098800.0,
+          "obv": -617806400.0,
           "mfi": 43.5
         },
         {
           "date": "Nov 05",
-          "obv": -718996300.0,
+          "obv": -688703900.0,
           "mfi": 43.9
         },
         {
           "date": "Nov 06",
-          "obv": -750806300.0,
+          "obv": -720513900.0,
           "mfi": 43.8
         },
         {
           "date": "Nov 09",
-          "obv": -712802600.0,
+          "obv": -682510200.0,
           "mfi": 49.5
         },
         {
           "date": "Nov 10",
-          "obv": -760812400.0,
+          "obv": -730520000.0,
           "mfi": 43.6
         },
         {
           "date": "Nov 11",
-          "obv": -747284000.0,
+          "obv": -716991600.0,
           "mfi": 40.8
         },
         {
           "date": "Nov 12",
-          "obv": -790047200.0,
+          "obv": -759754800.0,
           "mfi": 41.7
         },
         {
           "date": "Nov 13",
-          "obv": -824966900.0,
+          "obv": -794674500.0,
           "mfi": 35.9
         },
         {
           "date": "Nov 16",
-          "obv": -850170600.0,
+          "obv": -819878200.0,
           "mfi": 28.9
         },
         {
           "date": "Nov 17",
-          "obv": -889471000.0,
+          "obv": -859178600.0,
           "mfi": 19.4
         },
         {
           "date": "Nov 18",
-          "obv": -855992900.0,
+          "obv": -825700500.0,
           "mfi": 20.0
         },
         {
           "date": "Nov 19",
-          "obv": -904062500.0,
+          "obv": -873770100.0,
           "mfi": 20.4
         },
         {
           "date": "Nov 20",
-          "obv": -965877100.0,
+          "obv": -935584700.0,
           "mfi": 19.9
         },
         {
           "date": "Nov 23",
-          "obv": -913150800.0,
+          "obv": -882858400.0,
           "mfi": 28.1
         },
         {
           "date": "Nov 24",
-          "obv": -969302500.0,
+          "obv": -939010100.0,
           "mfi": 17.5
         },
         {
           "date": "Nov 25",
-          "obv": -915898800.0,
+          "obv": -885606400.0,
           "mfi": 27.2
         },
         {
           "date": "Nov 27",
-          "obv": -902138400.0,
+          "obv": -871846000.0,
           "mfi": 30.6
         },
         {
           "date": "Nov 30",
-          "obv": -848876000.0,
+          "obv": -818583600.0,
           "mfi": 32.4
         },
         {
           "date": "Dec 01",
-          "obv": -808232900.0,
+          "obv": -777940500.0,
           "mfi": 32.8
         },
         {
           "date": "Dec 02",
-          "obv": -773010000.0,
+          "obv": -742717600.0,
           "mfi": 35.3
         },
         {
           "date": "Dec 03",
-          "obv": -773010000.0,
+          "obv": -742717600.0,
           "mfi": 40.9
         },
         {
           "date": "Dec 04",
-          "obv": -745026000.0,
+          "obv": -714733600.0,
           "mfi": 46.3
         },
         {
           "date": "Dec 07",
-          "obv": -776979000.0,
+          "obv": -746686600.0,
           "mfi": 45.8
         },
         {
           "date": "Dec 08",
-          "obv": -747896700.0,
+          "obv": -717604300.0,
           "mfi": 46.6
         },
         {
           "date": "Dec 09",
-          "obv": -708449400.0,
+          "obv": -678157000.0,
           "mfi": 53.1
         },
         {
           "date": "Dec 10",
-          "obv": -765408800.0,
+          "obv": -735116400.0,
           "mfi": 52.3
         },
         {
           "date": "Dec 11",
-          "obv": -727153500.0,
+          "obv": -696861100.0,
           "mfi": 61.4
         },
         {
           "date": "Dec 14",
-          "obv": -755645755.0,
+          "obv": -725364200.0,
           "mfi": 59.6
+        },
+        {
+          "date": "Dec 15",
+          "obv": -729190255.0,
+          "mfi": 66.1
         }
       ]
     },
     "LQD": {
       "name": "LQD",
-      "obv": 10928789.0,
-      "mfi14": 58.3,
-      "volumeVsAvg": 0.91,
+      "obv": 32635669.0,
+      "mfi14": 61.6,
+      "volumeVsAvg": 0.17,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -205983300.0,
-          "mfi": 63.3
-        },
-        {
           "date": "Nov 03",
-          "obv": -173199300.0,
+          "obv": -147177700.0,
           "mfi": 63.3
         },
         {
           "date": "Nov 04",
-          "obv": -129724000.0,
+          "obv": -103702400.0,
           "mfi": 62.9
         },
         {
           "date": "Nov 05",
-          "obv": -73401900.0,
+          "obv": -47380300.0,
           "mfi": 70.3
         },
         {
           "date": "Nov 06",
-          "obv": -101629800.0,
+          "obv": -75608200.0,
           "mfi": 75.3
         },
         {
           "date": "Nov 09",
-          "obv": -80632300.0,
+          "obv": -54610700.0,
           "mfi": 74.3
         },
         {
           "date": "Nov 10",
-          "obv": -109419400.0,
+          "obv": -83397800.0,
           "mfi": 74.9
         },
         {
           "date": "Nov 11",
-          "obv": -100607500.0,
+          "obv": -74585900.0,
           "mfi": 73.0
         },
         {
           "date": "Nov 12",
-          "obv": -122196000.0,
+          "obv": -96174400.0,
           "mfi": 74.4
         },
         {
           "date": "Nov 13",
-          "obv": -140154500.0,
+          "obv": -114132900.0,
           "mfi": 70.0
         },
         {
           "date": "Nov 16",
-          "obv": -161049500.0,
+          "obv": -135027900.0,
           "mfi": 69.7
         },
         {
           "date": "Nov 17",
-          "obv": -183011900.0,
+          "obv": -156990300.0,
           "mfi": 71.7
         },
         {
           "date": "Nov 18",
-          "obv": -155130800.0,
+          "obv": -129109200.0,
           "mfi": 70.0
         },
         {
           "date": "Nov 19",
-          "obv": -183418300.0,
+          "obv": -157396700.0,
           "mfi": 69.0
         },
         {
           "date": "Nov 20",
-          "obv": -148096200.0,
+          "obv": -122074600.0,
           "mfi": 68.8
         },
         {
           "date": "Nov 23",
-          "obv": -111620000.0,
+          "obv": -85598400.0,
           "mfi": 77.4
         },
         {
           "date": "Nov 24",
-          "obv": -135685500.0,
+          "obv": -109663900.0,
           "mfi": 69.8
         },
         {
           "date": "Nov 25",
-          "obv": -105065400.0,
+          "obv": -79043800.0,
           "mfi": 67.6
         },
         {
           "date": "Nov 27",
-          "obv": -119169400.0,
+          "obv": -93147800.0,
           "mfi": 62.0
         },
         {
           "date": "Nov 30",
-          "obv": -150977700.0,
+          "obv": -124956100.0,
           "mfi": 54.0
         },
         {
           "date": "Dec 01",
-          "obv": -178625600.0,
+          "obv": -152604000.0,
           "mfi": 54.2
         },
         {
           "date": "Dec 02",
-          "obv": -147500100.0,
+          "obv": -121478500.0,
           "mfi": 48.6
         },
         {
           "date": "Dec 03",
-          "obv": -122125200.0,
+          "obv": -96103600.0,
           "mfi": 54.9
         },
         {
           "date": "Dec 04",
-          "obv": -93072800.0,
+          "obv": -67051200.0,
           "mfi": 60.8
         },
         {
           "date": "Dec 07",
-          "obv": -118032700.0,
+          "obv": -92011100.0,
           "mfi": 54.8
         },
         {
           "date": "Dec 08",
-          "obv": -94458700.0,
+          "obv": -68437100.0,
           "mfi": 60.6
         },
         {
           "date": "Dec 09",
-          "obv": -70087700.0,
+          "obv": -44066100.0,
           "mfi": 60.3
         },
         {
           "date": "Dec 10",
-          "obv": -45765800.0,
+          "obv": -19744200.0,
           "mfi": 59.9
         },
         {
           "date": "Dec 11",
-          "obv": -13587800.0,
+          "obv": 12433800.0,
           "mfi": 59.6
         },
         {
           "date": "Dec 14",
-          "obv": 10928789.0,
+          "obv": 36950400.0,
           "mfi": 58.3
+        },
+        {
+          "date": "Dec 15",
+          "obv": 32635669.0,
+          "mfi": 61.6
         }
       ]
     },
     "GLD": {
       "name": "GLD",
-      "obv": -36256730.0,
-      "mfi14": 51.0,
-      "volumeVsAvg": 0.59,
+      "obv": -45448457.0,
+      "mfi14": 55.2,
+      "volumeVsAvg": 0.18,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -4112700.0,
-          "mfi": 37.1
-        },
-        {
           "date": "Nov 03",
-          "obv": -10268100.0,
+          "obv": -21325100.0,
           "mfi": 38.4
         },
         {
           "date": "Nov 04",
-          "obv": 1270300.0,
+          "obv": -9786700.0,
           "mfi": 39.6
         },
         {
           "date": "Nov 05",
-          "obv": 13692000.0,
+          "obv": 2635000.0,
           "mfi": 41.1
         },
         {
           "date": "Nov 06",
-          "obv": 5922300.0,
+          "obv": -5134700.0,
           "mfi": 40.3
         },
         {
           "date": "Nov 09",
-          "obv": 13490900.0,
+          "obv": 2433900.0,
           "mfi": 45.6
         },
         {
           "date": "Nov 10",
-          "obv": 5279600.0,
+          "obv": -5777400.0,
           "mfi": 45.2
         },
         {
           "date": "Nov 11",
-          "obv": -627300.0,
+          "obv": -11684300.0,
           "mfi": 49.5
         },
         {
           "date": "Nov 12",
-          "obv": -14262100.0,
+          "obv": -25319100.0,
           "mfi": 48.3
         },
         {
           "date": "Nov 13",
-          "obv": -2377800.0,
+          "obv": -13434800.0,
           "mfi": 50.2
         },
         {
           "date": "Nov 16",
-          "obv": -12059500.0,
+          "obv": -23116500.0,
           "mfi": 44.9
         },
         {
           "date": "Nov 17",
-          "obv": -20080800.0,
+          "obv": -31137800.0,
           "mfi": 38.6
         },
         {
           "date": "Nov 18",
-          "obv": -33557400.0,
+          "obv": -44614400.0,
           "mfi": 37.6
         },
         {
           "date": "Nov 19",
-          "obv": -44790300.0,
+          "obv": -55847300.0,
           "mfi": 39.2
         },
         {
           "date": "Nov 20",
-          "obv": -68433700.0,
+          "obv": -79490700.0,
           "mfi": 30.0
         },
         {
           "date": "Nov 23",
-          "obv": -56114200.0,
+          "obv": -67171200.0,
           "mfi": 36.4
         },
         {
           "date": "Nov 24",
-          "obv": -65639800.0,
+          "obv": -76696800.0,
           "mfi": 29.3
         },
         {
           "date": "Nov 25",
-          "obv": -48577700.0,
+          "obv": -59634700.0,
           "mfi": 20.3
         },
         {
           "date": "Nov 27",
-          "obv": -41870100.0,
+          "obv": -52927100.0,
           "mfi": 24.7
         },
         {
           "date": "Nov 30",
-          "obv": -51123500.0,
+          "obv": -62180500.0,
           "mfi": 19.4
         },
         {
           "date": "Dec 01",
-          "obv": -60574700.0,
+          "obv": -71631700.0,
           "mfi": 19.3
         },
         {
           "date": "Dec 02",
-          "obv": -52662200.0,
+          "obv": -63719200.0,
           "mfi": 24.0
         },
         {
           "date": "Dec 03",
-          "obv": -38317500.0,
+          "obv": -49374500.0,
           "mfi": 32.8
         },
         {
           "date": "Dec 04",
-          "obv": -24976800.0,
+          "obv": -36033800.0,
           "mfi": 33.3
         },
         {
           "date": "Dec 07",
-          "obv": -33500100.0,
+          "obv": -44557100.0,
           "mfi": 38.9
         },
         {
           "date": "Dec 08",
-          "obv": -39664000.0,
+          "obv": -50721000.0,
           "mfi": 43.3
         },
         {
           "date": "Dec 09",
-          "obv": -25953100.0,
+          "obv": -37010100.0,
           "mfi": 51.9
         },
         {
           "date": "Dec 10",
-          "obv": -37013600.0,
+          "obv": -48070600.0,
           "mfi": 51.9
         },
         {
           "date": "Dec 11",
-          "obv": -29741400.0,
+          "obv": -40788300.0,
           "mfi": 57.4
         },
         {
           "date": "Dec 14",
-          "obv": -36256730.0,
+          "obv": -47320500.0,
           "mfi": 51.0
+        },
+        {
+          "date": "Dec 15",
+          "obv": -45448457.0,
+          "mfi": 55.2
         }
       ]
     },
     "IWM": {
       "name": "IWM",
-      "obv": -250943575.0,
-      "mfi14": 56.1,
-      "volumeVsAvg": 1.13,
+      "obv": -240399398.0,
+      "mfi14": 51.0,
+      "volumeVsAvg": 0.21,
       "history30D": [
         {
-          "date": "Nov 02",
-          "obv": -123573200.0,
-          "mfi": 52.2
-        },
-        {
           "date": "Nov 03",
-          "obv": -106152000.0,
+          "obv": -89925100.0,
           "mfi": 55.5
         },
         {
           "date": "Nov 04",
-          "obv": -71685200.0,
+          "obv": -55458300.0,
           "mfi": 55.9
         },
         {
           "date": "Nov 05",
-          "obv": -122570700.0,
+          "obv": -106343800.0,
           "mfi": 53.0
         },
         {
           "date": "Nov 06",
-          "obv": -97039800.0,
+          "obv": -80812900.0,
           "mfi": 52.1
         },
         {
           "date": "Nov 09",
-          "obv": -68097300.0,
+          "obv": -51870400.0,
           "mfi": 52.5
         },
         {
           "date": "Nov 10",
-          "obv": -89627600.0,
+          "obv": -73400700.0,
           "mfi": 47.1
         },
         {
           "date": "Nov 11",
-          "obv": -72014300.0,
+          "obv": -55787400.0,
           "mfi": 53.4
         },
         {
           "date": "Nov 12",
-          "obv": -94659300.0,
+          "obv": -78432400.0,
           "mfi": 53.1
         },
         {
           "date": "Nov 13",
-          "obv": -112381600.0,
+          "obv": -96154700.0,
           "mfi": 48.3
         },
         {
           "date": "Nov 16",
-          "obv": -138209100.0,
+          "obv": -121982200.0,
           "mfi": 42.0
         },
         {
           "date": "Nov 17",
-          "obv": -167321000.0,
+          "obv": -151094100.0,
           "mfi": 35.7
         },
         {
           "date": "Nov 18",
-          "obv": -144783400.0,
+          "obv": -128556500.0,
           "mfi": 35.6
         },
         {
           "date": "Nov 19",
-          "obv": -176216500.0,
+          "obv": -159989600.0,
           "mfi": 35.0
         },
         {
           "date": "Nov 20",
-          "obv": -233677300.0,
+          "obv": -217450400.0,
           "mfi": 26.3
         },
         {
           "date": "Nov 23",
-          "obv": -203558700.0,
+          "obv": -187331800.0,
           "mfi": 32.6
         },
         {
           "date": "Nov 24",
-          "obv": -173437400.0,
+          "obv": -157210500.0,
           "mfi": 31.5
         },
         {
           "date": "Nov 25",
-          "obv": -140115100.0,
+          "obv": -123888200.0,
           "mfi": 41.4
         },
         {
           "date": "Nov 27",
-          "obv": -123994100.0,
+          "obv": -107767200.0,
           "mfi": 46.6
         },
         {
           "date": "Nov 30",
-          "obv": -145747100.0,
+          "obv": -129520200.0,
           "mfi": 45.5
         },
         {
           "date": "Dec 01",
-          "obv": -124274000.0,
+          "obv": -108047100.0,
           "mfi": 51.3
         },
         {
           "date": "Dec 02",
-          "obv": -106410600.0,
+          "obv": -90183700.0,
           "mfi": 51.3
         },
         {
           "date": "Dec 03",
-          "obv": -124958900.0,
+          "obv": -108732000.0,
           "mfi": 51.9
         },
         {
           "date": "Dec 04",
-          "obv": -146400900.0,
+          "obv": -130174000.0,
           "mfi": 57.3
         },
         {
           "date": "Dec 07",
-          "obv": -165801100.0,
+          "obv": -149574200.0,
           "mfi": 58.3
         },
         {
           "date": "Dec 08",
-          "obv": -185751600.0,
+          "obv": -169524700.0,
           "mfi": 59.8
         },
         {
           "date": "Dec 09",
-          "obv": -159257800.0,
+          "obv": -143030900.0,
           "mfi": 60.2
         },
         {
           "date": "Dec 10",
-          "obv": -191535800.0,
+          "obv": -175308900.0,
           "mfi": 60.1
         },
         {
           "date": "Dec 11",
-          "obv": -220734300.0,
+          "obv": -204507400.0,
           "mfi": 64.8
         },
         {
           "date": "Dec 14",
-          "obv": -250943575.0,
+          "obv": -235033800.0,
           "mfi": 56.1
+        },
+        {
+          "date": "Dec 15",
+          "obv": -240399398.0,
+          "mfi": 51.0
         }
       ]
     }
