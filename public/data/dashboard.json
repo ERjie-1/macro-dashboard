@@ -1,8 +1,8 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-18",
-  "generatedAtUtc": "2026-12-18T23:02:00Z",
-  "generatedAtEt": "2026-12-18T18:02:00.324604-05:00",
+  "generatedAtUtc": "2026-12-19T00:41:01Z",
+  "generatedAtEt": "2026-12-18T19:41:01.184642-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
@@ -600,7 +600,7 @@
   "trendDirection": "improving",
   "percentile5Y": 27.9,
   "lastUpdated": "Updated Dec 18, 2026",
-  "updatedAt": "2026-12-18T23:02:00Z",
+  "updatedAt": "2026-12-19T00:41:01Z",
   "trendData": [
     {
       "date": "8/13",
@@ -974,7 +974,7 @@
       "trendDirection": "declining",
       "percentile5Y": 19.9,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -4681,7 +4681,7 @@
       "trendDirection": "stable",
       "percentile5Y": 25.4,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -9635,7 +9635,7 @@
       "trendDirection": "declining",
       "percentile5Y": 65.7,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13338,7 +13338,7 @@
       "trendDirection": "declining",
       "percentile5Y": 48.3,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -15796,7 +15796,7 @@
       "trendDirection": "stable",
       "percentile5Y": 12.5,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -16598,7 +16598,7 @@
             },
             {
               "date": "8/17",
-              "value": 0.0107
+              "value": 0.0106
             },
             {
               "date": "8/18",
@@ -17841,7 +17841,7 @@
       "trendDirection": "improving",
       "percentile5Y": 34.1,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -20301,7 +20301,7 @@
       "trendDirection": "stable",
       "percentile5Y": 78.6,
       "lastUpdated": "Updated Dec 18, 2026",
-      "updatedAt": "2026-12-18T23:02:00Z",
+      "updatedAt": "2026-12-19T00:41:01Z",
       "color": "#14b8a6",
       "trendData": [
         {
