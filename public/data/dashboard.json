@@ -1,8 +1,8 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-21",
-  "generatedAtUtc": "2026-12-21T23:02:14Z",
-  "generatedAtEt": "2026-12-21T18:02:14.860419-05:00",
+  "generatedAtUtc": "2026-12-22T02:44:29Z",
+  "generatedAtEt": "2026-12-21T21:44:29.381005-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
@@ -132,10 +132,10 @@
       "dailyReturnPct": -0.8084
     },
     "wti": {
-      "close": 81.81,
+      "close": 81.51,
       "prevClose": 81.25,
       "asOfDate": "2026-12-21",
-      "dailyReturnPct": 0.6892
+      "dailyReturnPct": 0.32
     },
     "dxyBroad": {
       "close": 125.8799,
@@ -144,10 +144,10 @@
       "dailyReturnPct": 0.0775
     },
     "dxyIce": {
-      "close": 106.136,
+      "close": 106.247,
       "prevClose": 106.29,
       "asOfDate": "2026-12-21",
-      "dailyReturnPct": -0.1449
+      "dailyReturnPct": -0.0405
     },
     "vix": {
       "close": 17.0,
@@ -446,11 +446,11 @@
       "lagTradingDays": 0
     },
     "kre_spy": {
-      "score": 14.16,
+      "score": 15.9,
       "status": "Restrictive",
-      "rawValue": -0.106963,
-      "scoreInput": -0.106963,
-      "rawPercentile5Y": 14.16,
+      "rawValue": -0.099219,
+      "scoreInput": -0.099219,
+      "rawPercentile5Y": 15.9,
       "factorId": "kre_spy",
       "slug": "regional-banks-spy",
       "module": "credit",
@@ -546,7 +546,7 @@
     "wti": {
       "score": 100.0,
       "status": "Supportive",
-      "rawValue": 81.809998,
+      "rawValue": 81.510002,
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 87.335,
@@ -594,13 +594,13 @@
       "lagTradingDays": 4
     }
   },
-  "score": 42.8,
+  "score": 42.9,
   "prevScore": 43.4,
   "trendDays": 2,
   "trendDirection": "improving",
   "percentile5Y": 26.2,
   "lastUpdated": "Updated Dec 21, 2026",
-  "updatedAt": "2026-12-21T23:02:14Z",
+  "updatedAt": "2026-12-22T02:44:29Z",
   "trendData": [
     {
       "date": "8/14",
@@ -960,7 +960,7 @@
     },
     {
       "date": "12/21",
-      "value": 42.8
+      "value": 42.9
     }
   ],
   "modules": [
@@ -974,7 +974,7 @@
       "trendDirection": "declining",
       "percentile5Y": 19.0,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -4681,7 +4681,7 @@
       "trendDirection": "declining",
       "percentile5Y": 20.4,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -9635,7 +9635,7 @@
       "trendDirection": "stable",
       "percentile5Y": 65.7,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13338,7 +13338,7 @@
       "trendDirection": "stable",
       "percentile5Y": 48.4,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -15789,14 +15789,14 @@
     {
       "slug": "credit",
       "name": "Credit",
-      "score": 24.5,
+      "score": 24.8,
       "prevScore": 23.8,
-      "sevenDayChangePct": 2.94,
+      "sevenDayChangePct": 4.2,
       "trendDays": 2,
-      "trendDirection": "stable",
-      "percentile5Y": 13.0,
+      "trendDirection": "improving",
+      "percentile5Y": 13.2,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -16157,7 +16157,7 @@
         },
         {
           "date": "12/21",
-          "value": 24.5
+          "value": 24.8
         }
       ],
       "factors": [
@@ -17415,10 +17415,10 @@
         {
           "id": "regional-banks-spy",
           "name": "Regional Banks vs SPY",
-          "value": "-10.70%",
-          "sevenDayChange": "\u2198 -0.01%",
+          "value": "-9.92%",
+          "sevenDayChange": "\u2198 -0.00%",
           "changeDirection": "down",
-          "historicalPercentile5Y": 14.2,
+          "historicalPercentile5Y": 15.9,
           "status": "restrictive",
           "velocity": "flat",
           "trendData": [
@@ -17780,7 +17780,7 @@
             },
             {
               "date": "12/21",
-              "value": -0.107
+              "value": -0.0992
             }
           ],
           "percentileData": [
@@ -17827,7 +17827,7 @@
           ],
           "isExtra": false,
           "factorId": "kre_spy",
-          "score": 14.16
+          "score": 15.9
         }
       ]
     },
@@ -17841,7 +17841,7 @@
       "trendDirection": "improving",
       "percentile5Y": 34.1,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -20301,7 +20301,7 @@
       "trendDirection": "stable",
       "percentile5Y": 77.3,
       "lastUpdated": "Updated Dec 21, 2026",
-      "updatedAt": "2026-12-21T23:02:14Z",
+      "updatedAt": "2026-12-22T02:44:29Z",
       "color": "#14b8a6",
       "trendData": [
         {
@@ -21503,8 +21503,8 @@
         {
           "id": "wti-oil",
           "name": "WTI Oil",
-          "value": "$81.81",
-          "sevenDayChange": "\u2197 +2.62%",
+          "value": "$81.51",
+          "sevenDayChange": "\u2197 +2.32%",
           "changeDirection": "up",
           "historicalPercentile5Y": 0.0,
           "status": "supportive",
@@ -21868,7 +21868,7 @@
             },
             {
               "date": "12/21",
-              "value": 81.81
+              "value": 81.51
             }
           ],
           "percentileData": [
@@ -22803,10 +22803,6 @@
     },
     {
       "name": "Real Rate Level",
-      "pts": -0.05
-    },
-    {
-      "name": "Regional Banks vs SPY",
       "pts": -0.05
     },
     {
