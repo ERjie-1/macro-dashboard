@@ -1,8 +1,8 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-24",
-  "generatedAtUtc": "2026-12-24T21:31:21Z",
-  "generatedAtEt": "2026-12-24T16:31:21.359022-05:00",
+  "generatedAtUtc": "2026-12-24T23:01:54Z",
+  "generatedAtEt": "2026-12-24T18:01:54.236501-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
@@ -70,8 +70,8 @@
       "lagTradingDays": 2
     },
     "T10YIE": {
-      "lastDate": "2026-12-23",
-      "lagTradingDays": 1
+      "lastDate": "2026-12-24",
+      "lagTradingDays": 0
     },
     "NFCI": {
       "lastDate": "2026-12-18",
@@ -390,18 +390,18 @@
       "lagTradingDays": 2
     },
     "t10yie": {
-      "score": 83.71,
+      "score": 83.72,
       "status": "Supportive",
       "rawValue": 0.0217,
       "scoreInput": 0.0217,
-      "rawPercentile5Y": 16.29,
+      "rawPercentile5Y": 16.28,
       "factorId": "t10yie",
       "slug": "10y-breakeven",
       "module": "rates",
       "direction": "lower_better",
       "weightInModule": 0.35,
-      "asOfDate": "2026-12-23",
-      "lagTradingDays": 1
+      "asOfDate": "2026-12-24",
+      "lagTradingDays": 0
     },
     "nfci": {
       "score": 46.97,
@@ -600,7 +600,7 @@
   "trendDirection": "improving",
   "percentile5Y": 40.0,
   "lastUpdated": "Updated Dec 24, 2026",
-  "updatedAt": "2026-12-24T21:31:21Z",
+  "updatedAt": "2026-12-24T23:01:54Z",
   "trendData": [
     {
       "date": "8/19",
@@ -974,7 +974,7 @@
       "trendDirection": "stable",
       "percentile5Y": 20.7,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -4681,7 +4681,7 @@
       "trendDirection": "declining",
       "percentile5Y": 16.1,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -9635,7 +9635,7 @@
       "trendDirection": "stable",
       "percentile5Y": 73.9,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13336,9 +13336,9 @@
       "sevenDayChangePct": -1.93,
       "trendDays": 2,
       "trendDirection": "stable",
-      "percentile5Y": 46.7,
+      "percentile5Y": 46.8,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -14911,7 +14911,7 @@
           "percentileData": [
             {
               "range": "0-10",
-              "freq": 116
+              "freq": 117
             },
             {
               "range": "10-20",
@@ -14952,7 +14952,7 @@
           ],
           "isExtra": false,
           "factorId": "t10yie",
-          "score": 83.71
+          "score": 83.72
         },
         {
           "id": "5y-real-rate",
@@ -15796,7 +15796,7 @@
       "trendDirection": "improving",
       "percentile5Y": 15.6,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -16141,7 +16141,7 @@
         },
         {
           "date": "12/18",
-          "value": 24.8
+          "value": 24.9
         },
         {
           "date": "12/21",
@@ -17841,7 +17841,7 @@
       "trendDirection": "improving",
       "percentile5Y": 62.8,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -20301,7 +20301,7 @@
       "trendDirection": "stable",
       "percentile5Y": 88.6,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T21:31:21Z",
+      "updatedAt": "2026-12-24T23:01:54Z",
       "color": "#14b8a6",
       "trendData": [
         {

@@ -1,15 +1,15 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-24",
-  "generatedAtUtc": "2026-12-24T21:31:44Z",
-  "generatedAtEt": "2026-12-24T16:31:44.444527-05:00",
+  "generatedAtUtc": "2026-12-24T23:02:22Z",
+  "generatedAtEt": "2026-12-24T18:02:22.485735-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "optionsSpotDate": "2026-12-24",
     "cotAsOfDate": "2026-12-21",
     "riskFreeRate": 0.0414
   },
-  "updatedAt": "2026-12-24T21:31:44.444527+00:00",
+  "updatedAt": "2026-12-24T23:02:22.485735+00:00",
   "vixTermStructure": {
     "points": [
       {
@@ -9068,9 +9068,9 @@
   "etfFlows": {
     "SPY": {
       "name": "SPY",
-      "obv": -540951746.0,
+      "obv": -540627059.0,
       "mfi14": 50.4,
-      "volumeVsAvg": 0.53,
+      "volumeVsAvg": 0.54,
       "history30D": [
         {
           "date": "Nov 12",
@@ -9219,16 +9219,16 @@
         },
         {
           "date": "Dec 24",
-          "obv": -540951746.0,
+          "obv": -540627059.0,
           "mfi": 50.4
         }
       ]
     },
     "QQQ": {
       "name": "QQQ",
-      "obv": -167199782.0,
+      "obv": -166867414.0,
       "mfi14": 56.5,
-      "volumeVsAvg": 0.41,
+      "volumeVsAvg": 0.42,
       "history30D": [
         {
           "date": "Nov 12",
@@ -9377,16 +9377,16 @@
         },
         {
           "date": "Dec 24",
-          "obv": -167199782.0,
+          "obv": -166867414.0,
           "mfi": 56.5
         }
       ]
     },
     "TLT": {
       "name": "TLT",
-      "obv": 109466938.0,
-      "mfi14": 52.2,
-      "volumeVsAvg": 0.44,
+      "obv": 109285737.0,
+      "mfi14": 52.1,
+      "volumeVsAvg": 0.45,
       "history30D": [
         {
           "date": "Nov 12",
@@ -9535,14 +9535,14 @@
         },
         {
           "date": "Dec 24",
-          "obv": 109466938.0,
-          "mfi": 52.2
+          "obv": 109285737.0,
+          "mfi": 52.1
         }
       ]
     },
     "HYG": {
       "name": "HYG",
-      "obv": -588286429.0,
+      "obv": -588206081.0,
       "mfi14": 56.4,
       "volumeVsAvg": 0.41,
       "history30D": [
@@ -9693,16 +9693,16 @@
         },
         {
           "date": "Dec 24",
-          "obv": -588286429.0,
+          "obv": -588206081.0,
           "mfi": 56.4
         }
       ]
     },
     "LQD": {
       "name": "LQD",
-      "obv": -110074117.0,
+      "obv": -110059055.0,
       "mfi14": 50.7,
-      "volumeVsAvg": 0.27,
+      "volumeVsAvg": 0.28,
       "history30D": [
         {
           "date": "Nov 12",
@@ -9851,16 +9851,16 @@
         },
         {
           "date": "Dec 24",
-          "obv": -110074117.0,
+          "obv": -110059055.0,
           "mfi": 50.7
         }
       ]
     },
     "GLD": {
       "name": "GLD",
-      "obv": -73948481.0,
+      "obv": -73923591.0,
       "mfi14": 43.1,
-      "volumeVsAvg": 0.34,
+      "volumeVsAvg": 0.35,
       "history30D": [
         {
           "date": "Nov 12",
@@ -10009,16 +10009,16 @@
         },
         {
           "date": "Dec 24",
-          "obv": -73948481.0,
+          "obv": -73923591.0,
           "mfi": 43.1
         }
       ]
     },
     "IWM": {
       "name": "IWM",
-      "obv": -173918961.0,
+      "obv": -173814674.0,
       "mfi14": 41.4,
-      "volumeVsAvg": 0.36,
+      "volumeVsAvg": 0.37,
       "history30D": [
         {
           "date": "Nov 12",
@@ -10167,7 +10167,7 @@
         },
         {
           "date": "Dec 24",
-          "obv": -173918961.0,
+          "obv": -173814674.0,
           "mfi": 41.4
         }
       ]
