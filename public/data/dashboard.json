@@ -1,8 +1,8 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-24",
-  "generatedAtUtc": "2026-12-24T23:01:54Z",
-  "generatedAtEt": "2026-12-24T18:01:54.236501-05:00",
+  "generatedAtUtc": "2026-12-25T21:31:21Z",
+  "generatedAtEt": "2026-12-25T16:31:21.547269-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
@@ -144,10 +144,10 @@
       "dailyReturnPct": 0.0775
     },
     "dxyIce": {
-      "close": 106.064,
+      "close": 106.06,
       "prevClose": 106.37,
       "asOfDate": "2026-12-24",
-      "dailyReturnPct": -0.2877
+      "dailyReturnPct": -0.2914
     },
     "vix": {
       "close": 14.82,
@@ -164,11 +164,11 @@
   },
   "scoredFactors": {
     "fed_net_liquidity": {
-      "score": 24.91,
+      "score": 24.69,
       "status": "Restrictive",
       "rawValue": 5815.409,
       "scoreInput": 5815.409,
-      "rawPercentile5Y": 24.91,
+      "rawPercentile5Y": 24.69,
       "factorId": "fed_net_liquidity",
       "slug": "fed-net-liquidity",
       "module": "liquidity",
@@ -178,11 +178,11 @@
       "lagTradingDays": 0
     },
     "bank_reserves": {
-      "score": 18.44,
+      "score": 18.5,
       "status": "Restrictive",
       "rawValue": 2995.713,
       "scoreInput": 2995.713,
-      "rawPercentile5Y": 18.44,
+      "rawPercentile5Y": 18.5,
       "factorId": "bank_reserves",
       "slug": "bank-reserves",
       "module": "liquidity",
@@ -192,11 +192,11 @@
       "lagTradingDays": 6
     },
     "delta_net_liq_13w": {
-      "score": 51.36,
+      "score": 51.21,
       "status": "Neutral",
       "rawValue": 15.483,
       "scoreInput": 15.483,
-      "rawPercentile5Y": 51.36,
+      "rawPercentile5Y": 51.21,
       "factorId": "delta_net_liq_13w",
       "slug": "net-liquidity-momentum",
       "module": "liquidity",
@@ -206,11 +206,11 @@
       "lagTradingDays": 0
     },
     "tga_dev_signed": {
-      "score": 43.24,
+      "score": 43.39,
       "status": "Neutral",
       "rawValue": 37.0605,
       "scoreInput": 37.0605,
-      "rawPercentile5Y": 56.76,
+      "rawPercentile5Y": 56.61,
       "factorId": "tga_dev_signed",
       "slug": "tga-deviation",
       "module": "liquidity",
@@ -220,11 +220,11 @@
       "lagTradingDays": 6
     },
     "onrrp_near_zero_risk": {
-      "score": 19.13,
+      "score": 19.15,
       "status": "Restrictive",
       "rawValue": 0.995741,
       "scoreInput": 0.995741,
-      "rawPercentile5Y": 80.87,
+      "rawPercentile5Y": 80.85,
       "factorId": "onrrp_near_zero_risk",
       "slug": "on-rrp-buffer-risk",
       "module": "liquidity",
@@ -234,11 +234,11 @@
       "lagTradingDays": 0
     },
     "collateral_friction": {
-      "score": 7.09,
+      "score": 7.1,
       "status": "Restrictive",
       "rawValue": 0.0006,
       "scoreInput": 0.0005,
-      "rawPercentile5Y": 92.91,
+      "rawPercentile5Y": 92.9,
       "factorId": "collateral_friction",
       "slug": "collateral-repo-friction",
       "module": "funding",
@@ -262,11 +262,11 @@
       "lagTradingDays": 1
     },
     "corridor_friction_2": {
-      "score": 14.53,
+      "score": 14.54,
       "status": "Restrictive",
       "rawValue": 0.0019,
       "scoreInput": 0.0005,
-      "rawPercentile5Y": 85.47,
+      "rawPercentile5Y": 85.46,
       "factorId": "corridor_friction_2",
       "slug": "corridor-friction-2",
       "module": "funding",
@@ -318,11 +318,11 @@
       "lagTradingDays": 1
     },
     "dgs30_dgs10": {
-      "score": 53.34,
+      "score": 53.37,
       "status": "Neutral",
       "rawValue": 0.0039,
       "scoreInput": 0.0039,
-      "rawPercentile5Y": 53.34,
+      "rawPercentile5Y": 53.37,
       "factorId": "dgs30_dgs10",
       "slug": "30y-10y-term-premium",
       "module": "treasury",
@@ -332,11 +332,11 @@
       "lagTradingDays": 2
     },
     "dgs10_vol_21d": {
-      "score": 47.26,
+      "score": 47.29,
       "status": "Neutral",
       "rawValue": 0.054002,
       "scoreInput": 0.054002,
-      "rawPercentile5Y": 52.74,
+      "rawPercentile5Y": 52.71,
       "factorId": "dgs10_vol_21d",
       "slug": "10y-rate-volatility",
       "module": "treasury",
@@ -352,7 +352,7 @@
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 0.0018,
-      "floorTieShare": 0.5432,
+      "floorTieShare": 0.5436,
       "factorId": "curve_curvature_abs",
       "slug": "curve-curvature",
       "module": "treasury",
@@ -376,11 +376,11 @@
       "lagTradingDays": 2
     },
     "real_curve": {
-      "score": 37.64,
+      "score": 37.61,
       "status": "Neutral",
       "rawValue": 0.0016,
       "scoreInput": 0.0016,
-      "rawPercentile5Y": 37.64,
+      "rawPercentile5Y": 37.61,
       "factorId": "real_curve",
       "slug": "real-curve",
       "module": "rates",
@@ -390,11 +390,11 @@
       "lagTradingDays": 2
     },
     "t10yie": {
-      "score": 83.72,
+      "score": 83.77,
       "status": "Supportive",
       "rawValue": 0.0217,
       "scoreInput": 0.0217,
-      "rawPercentile5Y": 16.28,
+      "rawPercentile5Y": 16.23,
       "factorId": "t10yie",
       "slug": "10y-breakeven",
       "module": "rates",
@@ -418,11 +418,11 @@
       "lagTradingDays": 4
     },
     "hy_credit": {
-      "score": 8.81,
+      "score": 8.82,
       "status": "Restrictive",
       "rawValue": -0.015831,
       "scoreInput": -0.015831,
-      "rawPercentile5Y": 8.81,
+      "rawPercentile5Y": 8.82,
       "factorId": "hy_credit",
       "slug": "hy-credit",
       "module": "credit",
@@ -432,11 +432,11 @@
       "lagTradingDays": 0
     },
     "ig_credit": {
-      "score": 20.79,
+      "score": 20.81,
       "status": "Restrictive",
       "rawValue": -0.006734,
       "scoreInput": -0.006734,
-      "rawPercentile5Y": 20.79,
+      "rawPercentile5Y": 20.81,
       "factorId": "ig_credit",
       "slug": "ig-credit",
       "module": "credit",
@@ -446,11 +446,11 @@
       "lagTradingDays": 0
     },
     "kre_spy": {
-      "score": 14.53,
+      "score": 14.47,
       "status": "Restrictive",
       "rawValue": -0.105039,
       "scoreInput": -0.105039,
-      "rawPercentile5Y": 14.53,
+      "rawPercentile5Y": 14.47,
       "factorId": "kre_spy",
       "slug": "regional-banks-spy",
       "module": "credit",
@@ -460,11 +460,11 @@
       "lagTradingDays": 0
     },
     "vix": {
-      "score": 85.09,
+      "score": 85.08,
       "status": "Supportive",
       "rawValue": 14.82,
       "scoreInput": 14.82,
-      "rawPercentile5Y": 14.91,
+      "rawPercentile5Y": 14.92,
       "factorId": "vix",
       "slug": "vix",
       "module": "risk",
@@ -488,11 +488,11 @@
       "lagTradingDays": 0
     },
     "risk_vs_safe": {
-      "score": 4.28,
+      "score": 4.29,
       "status": "Restrictive",
-      "rawValue": -0.058597,
-      "scoreInput": -0.058597,
-      "rawPercentile5Y": 4.28,
+      "rawValue": -0.058598,
+      "scoreInput": -0.058598,
+      "rawPercentile5Y": 4.29,
       "factorId": "risk_vs_safe",
       "slug": "risk-vs-safe",
       "module": "risk",
@@ -502,11 +502,11 @@
       "lagTradingDays": 0
     },
     "high_beta_pref": {
-      "score": 49.97,
+      "score": 50.0,
       "status": "Neutral",
       "rawValue": -0.008578,
       "scoreInput": -0.008578,
-      "rawPercentile5Y": 49.97,
+      "rawPercentile5Y": 50.0,
       "factorId": "high_beta_pref",
       "slug": "high-beta-preference",
       "module": "risk",
@@ -550,7 +550,7 @@
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 87.335,
-      "floorTieShare": 0.4862,
+      "floorTieShare": 0.4866,
       "factorId": "wti",
       "slug": "wti-oil",
       "module": "external",
@@ -567,7 +567,7 @@
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 53.92,
       "ovxMedian252d": 53.92,
-      "floorTieShare": 0.4954,
+      "floorTieShare": 0.4951,
       "rawOvx": 36.79,
       "factorId": "ovx_dev",
       "slug": "oil-volatility-deviation",
@@ -584,7 +584,7 @@
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 2.99,
-      "floorTieShare": 0.4395,
+      "floorTieShare": 0.4398,
       "factorId": "natgas",
       "slug": "natural-gas",
       "module": "external",
@@ -598,9 +598,9 @@
   "prevScore": 40.9,
   "trendDays": 2,
   "trendDirection": "improving",
-  "percentile5Y": 40.0,
+  "percentile5Y": 40.1,
   "lastUpdated": "Updated Dec 24, 2026",
-  "updatedAt": "2026-12-24T23:01:54Z",
+  "updatedAt": "2026-12-25T21:31:21Z",
   "trendData": [
     {
       "date": "8/19",
@@ -620,7 +620,7 @@
     },
     {
       "date": "8/25",
-      "value": 52.8
+      "value": 52.7
     },
     {
       "date": "8/26",
@@ -652,11 +652,11 @@
     },
     {
       "date": "9/4",
-      "value": 53.6
+      "value": 53.5
     },
     {
       "date": "9/8",
-      "value": 50.6
+      "value": 50.5
     },
     {
       "date": "9/9",
@@ -724,7 +724,7 @@
     },
     {
       "date": "10/1",
-      "value": 41.7
+      "value": 41.6
     },
     {
       "date": "10/2",
@@ -732,7 +732,7 @@
     },
     {
       "date": "10/5",
-      "value": 44.3
+      "value": 44.2
     },
     {
       "date": "10/6",
@@ -744,7 +744,7 @@
     },
     {
       "date": "10/8",
-      "value": 46.0
+      "value": 45.9
     },
     {
       "date": "10/9",
@@ -800,7 +800,7 @@
     },
     {
       "date": "10/28",
-      "value": 37.2
+      "value": 37.1
     },
     {
       "date": "10/29",
@@ -812,7 +812,7 @@
     },
     {
       "date": "11/2",
-      "value": 34.1
+      "value": 34.0
     },
     {
       "date": "11/3",
@@ -824,7 +824,7 @@
     },
     {
       "date": "11/5",
-      "value": 35.7
+      "value": 35.6
     },
     {
       "date": "11/6",
@@ -836,7 +836,7 @@
     },
     {
       "date": "11/10",
-      "value": 44.5
+      "value": 44.4
     },
     {
       "date": "11/11",
@@ -848,7 +848,7 @@
     },
     {
       "date": "11/13",
-      "value": 43.5
+      "value": 43.4
     },
     {
       "date": "11/16",
@@ -860,7 +860,7 @@
     },
     {
       "date": "11/18",
-      "value": 42.0
+      "value": 41.9
     },
     {
       "date": "11/19",
@@ -884,7 +884,7 @@
     },
     {
       "date": "11/27",
-      "value": 38.0
+      "value": 37.9
     },
     {
       "date": "11/30",
@@ -896,7 +896,7 @@
     },
     {
       "date": "12/2",
-      "value": 37.3
+      "value": 37.2
     },
     {
       "date": "12/3",
@@ -948,7 +948,7 @@
     },
     {
       "date": "12/21",
-      "value": 43.9
+      "value": 43.8
     },
     {
       "date": "12/22",
@@ -967,71 +967,71 @@
     {
       "slug": "liquidity",
       "name": "Liquidity",
-      "score": 32.4,
+      "score": 32.3,
       "prevScore": 33.7,
-      "sevenDayChangePct": -3.86,
+      "sevenDayChangePct": -4.15,
       "trendDays": 2,
       "trendDirection": "stable",
-      "percentile5Y": 20.7,
+      "percentile5Y": 21.2,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#ef4444",
       "trendData": [
         {
           "date": "8/19",
-          "value": 24.7
-        },
-        {
-          "date": "8/20",
           "value": 24.6
         },
         {
+          "date": "8/20",
+          "value": 24.5
+        },
+        {
           "date": "8/21",
-          "value": 25.0
+          "value": 24.9
         },
         {
           "date": "8/24",
-          "value": 24.7
+          "value": 24.6
         },
         {
           "date": "8/25",
-          "value": 24.8
+          "value": 24.7
         },
         {
           "date": "8/26",
-          "value": 21.2
+          "value": 21.1
         },
         {
           "date": "8/27",
-          "value": 21.1
+          "value": 20.9
         },
         {
           "date": "8/28",
-          "value": 20.8
+          "value": 20.7
         },
         {
           "date": "8/31",
-          "value": 21.7
+          "value": 21.5
         },
         {
           "date": "9/1",
-          "value": 21.2
+          "value": 21.1
         },
         {
           "date": "9/2",
-          "value": 21.0
+          "value": 20.9
         },
         {
           "date": "9/3",
-          "value": 21.1
+          "value": 21.0
         },
         {
           "date": "9/4",
-          "value": 21.1
+          "value": 21.0
         },
         {
           "date": "9/8",
-          "value": 21.5
+          "value": 21.4
         },
         {
           "date": "9/9",
@@ -1043,7 +1043,7 @@
         },
         {
           "date": "9/11",
-          "value": 40.1
+          "value": 40.0
         },
         {
           "date": "9/14",
@@ -1055,79 +1055,79 @@
         },
         {
           "date": "9/16",
-          "value": 23.6
+          "value": 23.5
         },
         {
           "date": "9/17",
-          "value": 22.6
+          "value": 22.5
         },
         {
           "date": "9/18",
-          "value": 22.9
+          "value": 22.7
         },
         {
           "date": "9/21",
-          "value": 22.7
-        },
-        {
-          "date": "9/22",
-          "value": 23.4
-        },
-        {
-          "date": "9/23",
           "value": 22.6
         },
         {
+          "date": "9/22",
+          "value": 23.3
+        },
+        {
+          "date": "9/23",
+          "value": 22.5
+        },
+        {
           "date": "9/24",
-          "value": 22.7
+          "value": 22.6
         },
         {
           "date": "9/25",
-          "value": 22.7
+          "value": 22.6
         },
         {
           "date": "9/28",
-          "value": 22.9
+          "value": 22.8
         },
         {
           "date": "9/29",
-          "value": 23.4
+          "value": 23.3
         },
         {
           "date": "9/30",
-          "value": 17.9
+          "value": 17.8
         },
         {
           "date": "10/1",
-          "value": 17.1
-        },
-        {
-          "date": "10/2",
-          "value": 17.4
-        },
-        {
-          "date": "10/5",
-          "value": 17.3
-        },
-        {
-          "date": "10/6",
           "value": 16.9
         },
         {
+          "date": "10/2",
+          "value": 17.3
+        },
+        {
+          "date": "10/5",
+          "value": 17.2
+        },
+        {
+          "date": "10/6",
+          "value": 16.8
+        },
+        {
           "date": "10/7",
-          "value": 31.0
+          "value": 30.9
         },
         {
           "date": "10/8",
-          "value": 30.2
+          "value": 30.1
         },
         {
           "date": "10/9",
-          "value": 30.2
+          "value": 30.1
         },
         {
           "date": "10/12",
-          "value": 30.2
+          "value": 30.1
         },
         {
           "date": "10/13",
@@ -1143,7 +1143,7 @@
         },
         {
           "date": "10/16",
-          "value": 32.3
+          "value": 32.2
         },
         {
           "date": "10/19",
@@ -1155,55 +1155,55 @@
         },
         {
           "date": "10/21",
-          "value": 30.9
+          "value": 30.8
         },
         {
           "date": "10/22",
-          "value": 31.0
+          "value": 30.9
         },
         {
           "date": "10/23",
-          "value": 30.9
+          "value": 30.8
         },
         {
           "date": "10/26",
-          "value": 30.9
+          "value": 30.8
         },
         {
           "date": "10/27",
-          "value": 30.9
+          "value": 30.8
         },
         {
           "date": "10/28",
-          "value": 18.7
+          "value": 18.6
         },
         {
           "date": "10/29",
-          "value": 18.9
+          "value": 18.7
         },
         {
           "date": "10/30",
-          "value": 19.8
+          "value": 19.6
         },
         {
           "date": "11/2",
-          "value": 19.8
+          "value": 19.6
         },
         {
           "date": "11/3",
-          "value": 19.0
+          "value": 18.9
         },
         {
           "date": "11/4",
-          "value": 29.1
+          "value": 29.0
         },
         {
           "date": "11/5",
-          "value": 29.0
+          "value": 28.9
         },
         {
           "date": "11/6",
-          "value": 29.0
+          "value": 28.9
         },
         {
           "date": "11/9",
@@ -1211,19 +1211,19 @@
         },
         {
           "date": "11/10",
-          "value": 29.0
+          "value": 28.9
         },
         {
           "date": "11/11",
-          "value": 33.2
+          "value": 33.1
         },
         {
           "date": "11/12",
-          "value": 33.3
+          "value": 33.2
         },
         {
           "date": "11/13",
-          "value": 33.4
+          "value": 33.3
         },
         {
           "date": "11/16",
@@ -1231,11 +1231,11 @@
         },
         {
           "date": "11/17",
-          "value": 33.4
+          "value": 33.3
         },
         {
           "date": "11/18",
-          "value": 36.5
+          "value": 36.4
         },
         {
           "date": "11/19",
@@ -1255,7 +1255,7 @@
         },
         {
           "date": "11/25",
-          "value": 30.7
+          "value": 30.6
         },
         {
           "date": "11/27",
@@ -1263,31 +1263,31 @@
         },
         {
           "date": "11/30",
-          "value": 30.7
+          "value": 30.6
         },
         {
           "date": "12/1",
-          "value": 30.9
+          "value": 30.8
         },
         {
           "date": "12/2",
-          "value": 23.3
-        },
-        {
-          "date": "12/3",
-          "value": 23.5
-        },
-        {
-          "date": "12/4",
-          "value": 23.3
-        },
-        {
-          "date": "12/7",
           "value": 23.2
         },
         {
-          "date": "12/8",
+          "date": "12/3",
+          "value": 23.4
+        },
+        {
+          "date": "12/4",
+          "value": 23.2
+        },
+        {
+          "date": "12/7",
           "value": 23.1
+        },
+        {
+          "date": "12/8",
+          "value": 23.0
         },
         {
           "date": "12/9",
@@ -1319,7 +1319,7 @@
         },
         {
           "date": "12/18",
-          "value": 32.1
+          "value": 32.0
         },
         {
           "date": "12/21",
@@ -1327,7 +1327,7 @@
         },
         {
           "date": "12/22",
-          "value": 31.8
+          "value": 31.7
         },
         {
           "date": "12/23",
@@ -1335,7 +1335,7 @@
         },
         {
           "date": "12/24",
-          "value": 32.4
+          "value": 32.3
         }
       ],
       "factors": [
@@ -1345,7 +1345,7 @@
           "value": "$5815.41B",
           "sevenDayChange": "\u2192 +0.00%",
           "changeDirection": "flat",
-          "historicalPercentile5Y": 24.9,
+          "historicalPercentile5Y": 24.7,
           "status": "restrictive",
           "velocity": "flat",
           "trendData": [
@@ -1754,7 +1754,7 @@
           ],
           "isExtra": false,
           "factorId": "fed_net_liquidity",
-          "score": 24.91
+          "score": 24.69
         },
         {
           "id": "bank-reserves",
@@ -1762,7 +1762,7 @@
           "value": "$2995.71B",
           "sevenDayChange": "\u2197 +3.42%",
           "changeDirection": "up",
-          "historicalPercentile5Y": 18.4,
+          "historicalPercentile5Y": 18.5,
           "status": "restrictive",
           "velocity": "flat",
           "trendData": [
@@ -2171,7 +2171,7 @@
           ],
           "isExtra": false,
           "factorId": "bank_reserves",
-          "score": 18.44
+          "score": 18.5
         },
         {
           "id": "net-liquidity-momentum",
@@ -2179,7 +2179,7 @@
           "value": "$15.48B",
           "sevenDayChange": "\u2192 +0.00%",
           "changeDirection": "flat",
-          "historicalPercentile5Y": 51.4,
+          "historicalPercentile5Y": 51.2,
           "status": "neutral",
           "velocity": "flat",
           "trendData": [
@@ -2588,7 +2588,7 @@
           ],
           "isExtra": false,
           "factorId": "delta_net_liq_13w",
-          "score": 51.36
+          "score": 51.21
         },
         {
           "id": "tga-deviation",
@@ -2596,7 +2596,7 @@
           "value": "$37.06B",
           "sevenDayChange": "\u2197 +99.84%",
           "changeDirection": "up",
-          "historicalPercentile5Y": 56.8,
+          "historicalPercentile5Y": 56.6,
           "status": "neutral",
           "velocity": "flat",
           "trendData": [
@@ -3005,7 +3005,7 @@
           ],
           "isExtra": false,
           "factorId": "tga_dev_signed",
-          "score": 43.24
+          "score": 43.39
         },
         {
           "id": "on-rrp-buffer-risk",
@@ -3422,7 +3422,7 @@
           ],
           "isExtra": false,
           "factorId": "onrrp_near_zero_risk",
-          "score": 19.13
+          "score": 19.15
         },
         {
           "id": "fed-total-assets",
@@ -3430,7 +3430,7 @@
           "value": "$6749.68B",
           "sevenDayChange": "\u2197 +6.57%",
           "changeDirection": "up",
-          "historicalPercentile5Y": 25.4,
+          "historicalPercentile5Y": 25.2,
           "status": "restrictive",
           "velocity": "flat",
           "trendData": [
@@ -3845,7 +3845,7 @@
           "value": "$924.40B",
           "sevenDayChange": "\u2197 +101.37%",
           "changeDirection": "up",
-          "historicalPercentile5Y": 77.4,
+          "historicalPercentile5Y": 77.6,
           "status": "supportive",
           "velocity": "flat",
           "trendData": [
@@ -4674,14 +4674,14 @@
     {
       "slug": "funding",
       "name": "Funding",
-      "score": 27.9,
+      "score": 28.0,
       "prevScore": 33.3,
-      "sevenDayChangePct": -16.22,
+      "sevenDayChangePct": -15.92,
       "trendDays": 2,
       "trendDirection": "declining",
       "percentile5Y": 16.1,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -4690,7 +4690,7 @@
         },
         {
           "date": "8/20",
-          "value": 62.3
+          "value": 62.4
         },
         {
           "date": "8/21",
@@ -4710,7 +4710,7 @@
         },
         {
           "date": "8/27",
-          "value": 58.2
+          "value": 58.3
         },
         {
           "date": "8/28",
@@ -4718,7 +4718,7 @@
         },
         {
           "date": "8/31",
-          "value": 48.1
+          "value": 48.2
         },
         {
           "date": "9/1",
@@ -4742,7 +4742,7 @@
         },
         {
           "date": "9/9",
-          "value": 62.4
+          "value": 62.5
         },
         {
           "date": "9/10",
@@ -4750,7 +4750,7 @@
         },
         {
           "date": "9/11",
-          "value": 69.4
+          "value": 69.5
         },
         {
           "date": "9/14",
@@ -4778,7 +4778,7 @@
         },
         {
           "date": "9/22",
-          "value": 76.7
+          "value": 76.8
         },
         {
           "date": "9/23",
@@ -4786,11 +4786,11 @@
         },
         {
           "date": "9/24",
-          "value": 75.1
+          "value": 75.2
         },
         {
           "date": "9/25",
-          "value": 70.8
+          "value": 70.9
         },
         {
           "date": "9/28",
@@ -4814,7 +4814,7 @@
         },
         {
           "date": "10/5",
-          "value": 65.2
+          "value": 65.3
         },
         {
           "date": "10/6",
@@ -4846,7 +4846,7 @@
         },
         {
           "date": "10/15",
-          "value": 71.6
+          "value": 71.7
         },
         {
           "date": "10/16",
@@ -4862,11 +4862,11 @@
         },
         {
           "date": "10/21",
-          "value": 73.8
+          "value": 73.9
         },
         {
           "date": "10/22",
-          "value": 69.6
+          "value": 69.7
         },
         {
           "date": "10/23",
@@ -4918,7 +4918,7 @@
         },
         {
           "date": "11/10",
-          "value": 56.4
+          "value": 56.5
         },
         {
           "date": "11/11",
@@ -4926,7 +4926,7 @@
         },
         {
           "date": "11/12",
-          "value": 59.2
+          "value": 59.3
         },
         {
           "date": "11/13",
@@ -5042,7 +5042,7 @@
         },
         {
           "date": "12/24",
-          "value": 27.9
+          "value": 28.0
         }
       ],
       "factors": [
@@ -5461,7 +5461,7 @@
           ],
           "isExtra": false,
           "factorId": "collateral_friction",
-          "score": 7.09
+          "score": 7.1
         },
         {
           "id": "corridor-friction-1",
@@ -6295,7 +6295,7 @@
           ],
           "isExtra": false,
           "factorId": "corridor_friction_2",
-          "score": 14.53
+          "score": 14.54
         },
         {
           "id": "effr-iorb-spread",
@@ -7554,7 +7554,7 @@
           "value": "4.14%",
           "sevenDayChange": "\u2192 +0 bps",
           "changeDirection": "flat",
-          "historicalPercentile5Y": 58.0,
+          "historicalPercentile5Y": 57.9,
           "status": "neutral",
           "velocity": "flat",
           "trendData": [
@@ -9633,9 +9633,9 @@
       "sevenDayChangePct": 6.19,
       "trendDays": 2,
       "trendDirection": "stable",
-      "percentile5Y": 73.9,
+      "percentile5Y": 74.0,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -9672,7 +9672,7 @@
         },
         {
           "date": "8/31",
-          "value": 72.5
+          "value": 72.6
         },
         {
           "date": "9/1",
@@ -9700,7 +9700,7 @@
         },
         {
           "date": "9/10",
-          "value": 71.9
+          "value": 72.0
         },
         {
           "date": "9/11",
@@ -9776,7 +9776,7 @@
         },
         {
           "date": "10/7",
-          "value": 44.5
+          "value": 44.6
         },
         {
           "date": "10/8",
@@ -9796,7 +9796,7 @@
         },
         {
           "date": "10/14",
-          "value": 63.1
+          "value": 63.2
         },
         {
           "date": "10/15",
@@ -9848,11 +9848,11 @@
         },
         {
           "date": "11/2",
-          "value": 64.1
+          "value": 64.2
         },
         {
           "date": "11/3",
-          "value": 64.1
+          "value": 64.2
         },
         {
           "date": "11/4",
@@ -9860,7 +9860,7 @@
         },
         {
           "date": "11/5",
-          "value": 65.0
+          "value": 65.1
         },
         {
           "date": "11/6",
@@ -9904,7 +9904,7 @@
         },
         {
           "date": "11/20",
-          "value": 57.7
+          "value": 57.8
         },
         {
           "date": "11/23",
@@ -9928,7 +9928,7 @@
         },
         {
           "date": "12/1",
-          "value": 58.0
+          "value": 58.1
         },
         {
           "date": "12/2",
@@ -9956,7 +9956,7 @@
         },
         {
           "date": "12/10",
-          "value": 58.2
+          "value": 58.3
         },
         {
           "date": "12/11",
@@ -10006,7 +10006,7 @@
           "value": "0.39%",
           "sevenDayChange": "\u2198 -0 bps",
           "changeDirection": "down",
-          "historicalPercentile5Y": 53.3,
+          "historicalPercentile5Y": 53.4,
           "status": "neutral",
           "velocity": "flat",
           "trendData": [
@@ -10415,7 +10415,7 @@
           ],
           "isExtra": false,
           "factorId": "dgs30_dgs10",
-          "score": 53.34
+          "score": 53.37
         },
         {
           "id": "10y-rate-volatility",
@@ -10832,7 +10832,7 @@
           ],
           "isExtra": false,
           "factorId": "dgs10_vol_21d",
-          "score": 47.26
+          "score": 47.29
         },
         {
           "id": "curve-curvature",
@@ -13338,7 +13338,7 @@
       "trendDirection": "stable",
       "percentile5Y": 46.8,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13367,7 +13367,7 @@
         },
         {
           "date": "8/27",
-          "value": 26.0
+          "value": 26.1
         },
         {
           "date": "8/28",
@@ -13375,7 +13375,7 @@
         },
         {
           "date": "8/31",
-          "value": 26.7
+          "value": 26.8
         },
         {
           "date": "9/1",
@@ -13439,7 +13439,7 @@
         },
         {
           "date": "9/23",
-          "value": 18.5
+          "value": 18.6
         },
         {
           "date": "9/24",
@@ -13455,7 +13455,7 @@
         },
         {
           "date": "9/29",
-          "value": 19.3
+          "value": 19.4
         },
         {
           "date": "9/30",
@@ -13583,7 +13583,7 @@
         },
         {
           "date": "11/12",
-          "value": 33.0
+          "value": 33.1
         },
         {
           "date": "11/13",
@@ -13619,7 +13619,7 @@
         },
         {
           "date": "11/25",
-          "value": 37.7
+          "value": 37.8
         },
         {
           "date": "11/27",
@@ -13667,7 +13667,7 @@
         },
         {
           "date": "12/14",
-          "value": 37.4
+          "value": 37.5
         },
         {
           "date": "12/15",
@@ -13683,11 +13683,11 @@
         },
         {
           "date": "12/18",
-          "value": 36.1
+          "value": 36.2
         },
         {
           "date": "12/21",
-          "value": 35.6
+          "value": 35.7
         },
         {
           "date": "12/22",
@@ -14535,7 +14535,7 @@
           ],
           "isExtra": false,
           "factorId": "real_curve",
-          "score": 37.64
+          "score": 37.61
         },
         {
           "id": "10y-breakeven",
@@ -14543,7 +14543,7 @@
           "value": "2.17%",
           "sevenDayChange": "\u2197 +0 bps",
           "changeDirection": "up",
-          "historicalPercentile5Y": 16.3,
+          "historicalPercentile5Y": 16.2,
           "status": "supportive",
           "velocity": "falling",
           "trendData": [
@@ -14952,7 +14952,7 @@
           ],
           "isExtra": false,
           "factorId": "t10yie",
-          "score": 83.72
+          "score": 83.77
         },
         {
           "id": "5y-real-rate",
@@ -15794,18 +15794,18 @@
       "sevenDayChangePct": 13.45,
       "trendDays": 2,
       "trendDirection": "improving",
-      "percentile5Y": 15.6,
+      "percentile5Y": 15.7,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#ef4444",
       "trendData": [
         {
           "date": "8/19",
-          "value": 59.9
+          "value": 60.0
         },
         {
           "date": "8/20",
-          "value": 57.3
+          "value": 57.4
         },
         {
           "date": "8/21",
@@ -15813,7 +15813,7 @@
         },
         {
           "date": "8/24",
-          "value": 58.2
+          "value": 58.3
         },
         {
           "date": "8/25",
@@ -15849,7 +15849,7 @@
         },
         {
           "date": "9/4",
-          "value": 57.3
+          "value": 57.4
         },
         {
           "date": "9/8",
@@ -16001,7 +16001,7 @@
         },
         {
           "date": "10/29",
-          "value": 35.3
+          "value": 35.2
         },
         {
           "date": "10/30",
@@ -16009,7 +16009,7 @@
         },
         {
           "date": "11/2",
-          "value": 32.1
+          "value": 32.0
         },
         {
           "date": "11/3",
@@ -16093,7 +16093,7 @@
         },
         {
           "date": "12/2",
-          "value": 31.5
+          "value": 31.4
         },
         {
           "date": "12/3",
@@ -16129,7 +16129,7 @@
         },
         {
           "date": "12/15",
-          "value": 23.6
+          "value": 23.5
         },
         {
           "date": "12/16",
@@ -16141,7 +16141,7 @@
         },
         {
           "date": "12/18",
-          "value": 24.9
+          "value": 24.8
         },
         {
           "date": "12/21",
@@ -16993,7 +16993,7 @@
           ],
           "isExtra": false,
           "factorId": "hy_credit",
-          "score": 8.81
+          "score": 8.82
         },
         {
           "id": "ig-credit",
@@ -17410,7 +17410,7 @@
           ],
           "isExtra": false,
           "factorId": "ig_credit",
-          "score": 20.79
+          "score": 20.81
         },
         {
           "id": "regional-banks-spy",
@@ -17827,7 +17827,7 @@
           ],
           "isExtra": false,
           "factorId": "kre_spy",
-          "score": 14.53
+          "score": 14.47
         }
       ]
     },
@@ -17839,9 +17839,9 @@
       "sevenDayChangePct": 104.03,
       "trendDays": 2,
       "trendDirection": "improving",
-      "percentile5Y": 62.8,
+      "percentile5Y": 63.0,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -17898,7 +17898,7 @@
         },
         {
           "date": "9/8",
-          "value": 62.6
+          "value": 62.5
         },
         {
           "date": "9/9",
@@ -17914,7 +17914,7 @@
         },
         {
           "date": "9/14",
-          "value": 50.5
+          "value": 50.4
         },
         {
           "date": "9/15",
@@ -17930,11 +17930,11 @@
         },
         {
           "date": "9/18",
-          "value": 66.8
+          "value": 66.9
         },
         {
           "date": "9/21",
-          "value": 64.1
+          "value": 64.2
         },
         {
           "date": "9/22",
@@ -17970,7 +17970,7 @@
         },
         {
           "date": "10/2",
-          "value": 62.5
+          "value": 62.4
         },
         {
           "date": "10/5",
@@ -17990,7 +17990,7 @@
         },
         {
           "date": "10/9",
-          "value": 64.5
+          "value": 64.4
         },
         {
           "date": "10/12",
@@ -18174,7 +18174,7 @@
         },
         {
           "date": "12/15",
-          "value": 17.5
+          "value": 17.4
         },
         {
           "date": "12/16",
@@ -18621,7 +18621,7 @@
           ],
           "isExtra": false,
           "factorId": "vix",
-          "score": 85.09
+          "score": 85.08
         },
         {
           "id": "vix-term-structure",
@@ -19455,7 +19455,7 @@
           ],
           "isExtra": false,
           "factorId": "risk_vs_safe",
-          "score": 4.28
+          "score": 4.29
         },
         {
           "id": "high-beta-preference",
@@ -19872,7 +19872,7 @@
           ],
           "isExtra": false,
           "factorId": "high_beta_pref",
-          "score": 49.97
+          "score": 50.0
         },
         {
           "id": "vix-3m",
@@ -20299,9 +20299,9 @@
       "sevenDayChangePct": 8.65,
       "trendDays": 2,
       "trendDirection": "stable",
-      "percentile5Y": 88.6,
+      "percentile5Y": 88.7,
       "lastUpdated": "Updated Dec 24, 2026",
-      "updatedAt": "2026-12-24T23:01:54Z",
+      "updatedAt": "2026-12-25T21:31:21Z",
       "color": "#14b8a6",
       "trendData": [
         {
@@ -20310,7 +20310,7 @@
         },
         {
           "date": "8/20",
-          "value": 55.9
+          "value": 56.0
         },
         {
           "date": "8/21",
@@ -20338,7 +20338,7 @@
         },
         {
           "date": "8/31",
-          "value": 71.3
+          "value": 71.2
         },
         {
           "date": "9/1",
@@ -20370,7 +20370,7 @@
         },
         {
           "date": "9/11",
-          "value": 50.5
+          "value": 50.4
         },
         {
           "date": "9/14",
@@ -20382,7 +20382,7 @@
         },
         {
           "date": "9/16",
-          "value": 50.2
+          "value": 50.1
         },
         {
           "date": "9/17",
@@ -20418,7 +20418,7 @@
         },
         {
           "date": "9/29",
-          "value": 45.6
+          "value": 45.5
         },
         {
           "date": "9/30",
@@ -20446,7 +20446,7 @@
         },
         {
           "date": "10/8",
-          "value": 58.1
+          "value": 58.0
         },
         {
           "date": "10/9",
@@ -20502,11 +20502,11 @@
         },
         {
           "date": "10/28",
-          "value": 42.0
+          "value": 41.9
         },
         {
           "date": "10/29",
-          "value": 46.5
+          "value": 46.4
         },
         {
           "date": "10/30",
@@ -20514,7 +20514,7 @@
         },
         {
           "date": "11/2",
-          "value": 46.0
+          "value": 45.9
         },
         {
           "date": "11/3",
@@ -20546,11 +20546,11 @@
         },
         {
           "date": "11/12",
-          "value": 64.6
+          "value": 64.5
         },
         {
           "date": "11/13",
-          "value": 58.9
+          "value": 58.8
         },
         {
           "date": "11/16",
@@ -20586,7 +20586,7 @@
         },
         {
           "date": "11/27",
-          "value": 69.6
+          "value": 69.5
         },
         {
           "date": "11/30",
@@ -22769,7 +22769,7 @@
     },
     {
       "name": "10Y Rate Volatility (21D)",
-      "pts": 0.54
+      "pts": 0.55
     },
     {
       "name": "IG Credit",
