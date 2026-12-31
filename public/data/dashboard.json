@@ -1,25 +1,25 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-31",
-  "generatedAtUtc": "2026-12-31T21:31:25Z",
-  "generatedAtEt": "2026-12-31T16:31:25.914142-05:00",
+  "generatedAtUtc": "2026-12-31T23:01:38Z",
+  "generatedAtEt": "2026-12-31T18:01:38.948223-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "WALCL": {
-      "lastDate": "2026-12-23",
-      "lagTradingDays": 5
+      "lastDate": "2026-12-30",
+      "lagTradingDays": 1
     },
     "WDTGAL": {
-      "lastDate": "2026-12-23",
-      "lagTradingDays": 5
+      "lastDate": "2026-12-30",
+      "lagTradingDays": 1
     },
     "RRPONTSYD": {
       "lastDate": "2026-12-31",
       "lagTradingDays": 0
     },
     "WRESBAL": {
-      "lastDate": "2026-12-23",
-      "lagTradingDays": 5
+      "lastDate": "2026-12-30",
+      "lagTradingDays": 1
     },
     "SOFR": {
       "lastDate": "2026-12-30",
@@ -70,8 +70,8 @@
       "lagTradingDays": 1
     },
     "T10YIE": {
-      "lastDate": "2026-12-30",
-      "lagTradingDays": 1
+      "lastDate": "2026-12-31",
+      "lagTradingDays": 0
     },
     "NFCI": {
       "lastDate": "2026-12-25",
@@ -132,10 +132,10 @@
       "dailyReturnPct": 1.4431
     },
     "wti": {
-      "close": 80.63,
+      "close": 80.64,
       "prevClose": 76.36,
       "asOfDate": "2026-12-31",
-      "dailyReturnPct": 5.5919
+      "dailyReturnPct": 5.605
     },
     "dxyBroad": {
       "close": 125.3748,
@@ -144,10 +144,10 @@
       "dailyReturnPct": -0.2652
     },
     "dxyIce": {
-      "close": 107.48,
+      "close": 107.449,
       "prevClose": 107.0,
       "asOfDate": "2026-12-31",
-      "dailyReturnPct": 0.4486
+      "dailyReturnPct": 0.4196
     },
     "vix": {
       "close": 17.69,
@@ -164,11 +164,11 @@
   },
   "scoredFactors": {
     "fed_net_liquidity": {
-      "score": 31.68,
+      "score": 25.94,
       "status": "Restrictive",
-      "rawValue": 5884.123,
-      "scoreInput": 5884.123,
-      "rawPercentile5Y": 31.68,
+      "rawValue": 5824.848,
+      "scoreInput": 5824.848,
+      "rawPercentile5Y": 25.94,
       "factorId": "fed_net_liquidity",
       "slug": "fed-net-liquidity",
       "module": "liquidity",
@@ -178,25 +178,25 @@
       "lagTradingDays": 0
     },
     "bank_reserves": {
-      "score": 12.39,
+      "score": 14.66,
       "status": "Restrictive",
-      "rawValue": 2950.373,
-      "scoreInput": 2950.373,
-      "rawPercentile5Y": 12.39,
+      "rawValue": 2962.022,
+      "scoreInput": 2962.022,
+      "rawPercentile5Y": 14.66,
       "factorId": "bank_reserves",
       "slug": "bank-reserves",
       "module": "liquidity",
       "direction": "higher_better",
       "weightInModule": 0.2,
-      "asOfDate": "2026-12-23",
-      "lagTradingDays": 5
+      "asOfDate": "2026-12-30",
+      "lagTradingDays": 1
     },
     "delta_net_liq_13w": {
-      "score": 71.95,
-      "status": "Supportive",
-      "rawValue": 136.677,
-      "scoreInput": 136.677,
-      "rawPercentile5Y": 71.95,
+      "score": 42.66,
+      "status": "Neutral",
+      "rawValue": -34.591,
+      "scoreInput": -34.591,
+      "rawPercentile5Y": 42.66,
       "factorId": "delta_net_liq_13w",
       "slug": "net-liquidity-momentum",
       "module": "liquidity",
@@ -206,18 +206,18 @@
       "lagTradingDays": 0
     },
     "tga_dev_signed": {
-      "score": 58.78,
+      "score": 44.11,
       "status": "Neutral",
-      "rawValue": -14.8135,
-      "scoreInput": -14.8135,
-      "rawPercentile5Y": 41.22,
+      "rawValue": 34.607,
+      "scoreInput": 34.607,
+      "rawPercentile5Y": 55.89,
       "factorId": "tga_dev_signed",
       "slug": "tga-deviation",
       "module": "liquidity",
       "direction": "lower_better",
       "weightInModule": 0.15,
-      "asOfDate": "2026-12-23",
-      "lagTradingDays": 5
+      "asOfDate": "2026-12-30",
+      "lagTradingDays": 1
     },
     "onrrp_near_zero_risk": {
       "score": 32.69,
@@ -390,18 +390,18 @@
       "lagTradingDays": 1
     },
     "t10yie": {
-      "score": 84.97,
+      "score": 81.01,
       "status": "Supportive",
-      "rawValue": 0.0216,
-      "scoreInput": 0.0216,
-      "rawPercentile5Y": 15.03,
+      "rawValue": 0.022,
+      "scoreInput": 0.022,
+      "rawPercentile5Y": 18.99,
       "factorId": "t10yie",
       "slug": "10y-breakeven",
       "module": "rates",
       "direction": "lower_better",
       "weightInModule": 0.35,
-      "asOfDate": "2026-12-30",
-      "lagTradingDays": 1
+      "asOfDate": "2026-12-31",
+      "lagTradingDays": 0
     },
     "nfci": {
       "score": 48.84,
@@ -546,7 +546,7 @@
     "wti": {
       "score": 100.0,
       "status": "Supportive",
-      "rawValue": 80.629997,
+      "rawValue": 80.639999,
       "scoreInput": 0.0,
       "rawPercentile5Y": 0.0,
       "baselineMedian252d": 87.335,
@@ -594,13 +594,13 @@
       "lagTradingDays": 2
     }
   },
-  "score": 45.4,
+  "score": 43.7,
   "prevScore": 46.5,
   "trendDays": 2,
   "trendDirection": "declining",
-  "percentile5Y": 36.9,
+  "percentile5Y": 29.6,
   "lastUpdated": "Updated Dec 31, 2026",
-  "updatedAt": "2026-12-31T21:31:25Z",
+  "updatedAt": "2026-12-31T23:01:38Z",
   "trendData": [
     {
       "date": "8/25",
@@ -948,7 +948,7 @@
     },
     {
       "date": "12/28",
-      "value": 46.9
+      "value": 46.8
     },
     {
       "date": "12/29",
@@ -956,26 +956,26 @@
     },
     {
       "date": "12/30",
-      "value": 45.8
+      "value": 44.3
     },
     {
       "date": "12/31",
-      "value": 45.4
+      "value": 43.7
     }
   ],
   "modules": [
     {
       "slug": "liquidity",
       "name": "Liquidity",
-      "score": 42.1,
+      "score": 31.3,
       "prevScore": 41.1,
-      "sevenDayChangePct": 2.43,
+      "sevenDayChangePct": -23.84,
       "trendDays": 2,
-      "trendDirection": "improving",
-      "percentile5Y": 41.3,
+      "trendDirection": "declining",
+      "percentile5Y": 17.4,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
-      "color": "#f97316",
+      "updatedAt": "2026-12-31T23:01:38Z",
+      "color": "#ef4444",
       "trendData": [
         {
           "date": "8/25",
@@ -1319,35 +1319,35 @@
         },
         {
           "date": "12/24",
-          "value": 40.8
+          "value": 40.4
         },
         {
           "date": "12/28",
-          "value": 40.8
-        },
-        {
-          "date": "12/29",
-          "value": 40.7
-        },
-        {
-          "date": "12/30",
           "value": 40.5
         },
         {
+          "date": "12/29",
+          "value": 40.4
+        },
+        {
+          "date": "12/30",
+          "value": 29.7
+        },
+        {
           "date": "12/31",
-          "value": 42.1
+          "value": 31.3
         }
       ],
       "factors": [
         {
           "id": "fed-net-liquidity",
           "name": "Fed Net Liquidity",
-          "value": "$5884.12B",
-          "sevenDayChange": "\u2192 +0.00%",
-          "changeDirection": "flat",
-          "historicalPercentile5Y": 31.7,
+          "value": "$5824.85B",
+          "sevenDayChange": "\u2198 -59.84%",
+          "changeDirection": "down",
+          "historicalPercentile5Y": 25.9,
           "status": "restrictive",
-          "velocity": "flat",
+          "velocity": "falling",
           "trendData": [
             {
               "date": "8/25",
@@ -1691,23 +1691,23 @@
             },
             {
               "date": "12/24",
-              "value": 5884.123
+              "value": 5884.688
             },
             {
               "date": "12/28",
-              "value": 5884.123
+              "value": 5884.688
             },
             {
               "date": "12/29",
-              "value": 5884.123
+              "value": 5884.813
             },
             {
               "date": "12/30",
-              "value": 5884.123
+              "value": 5824.848
             },
             {
               "date": "12/31",
-              "value": 5884.123
+              "value": 5824.848
             }
           ],
           "percentileData": [
@@ -1754,17 +1754,17 @@
           ],
           "isExtra": false,
           "factorId": "fed_net_liquidity",
-          "score": 31.68
+          "score": 25.94
         },
         {
           "id": "bank-reserves",
           "name": "Bank Reserves",
-          "value": "$2950.37B",
-          "sevenDayChange": "\u2198 -45.34%",
-          "changeDirection": "down",
-          "historicalPercentile5Y": 12.4,
+          "value": "$2962.02B",
+          "sevenDayChange": "\u2197 +11.65%",
+          "changeDirection": "up",
+          "historicalPercentile5Y": 14.7,
           "status": "restrictive",
-          "velocity": "flat",
+          "velocity": "rising",
           "trendData": [
             {
               "date": "8/25",
@@ -2120,21 +2120,21 @@
             },
             {
               "date": "12/30",
-              "value": 2950.373
+              "value": 2962.022
             },
             {
               "date": "12/31",
-              "value": 2950.373
+              "value": 2962.022
             }
           ],
           "percentileData": [
             {
               "range": "0-10",
-              "freq": 183
+              "freq": 182
             },
             {
               "range": "10-20",
-              "freq": 182
+              "freq": 183
             },
             {
               "range": "20-30",
@@ -2171,17 +2171,17 @@
           ],
           "isExtra": false,
           "factorId": "bank_reserves",
-          "score": 12.39
+          "score": 14.66
         },
         {
           "id": "net-liquidity-momentum",
           "name": "Net Liquidity Momentum (13W)",
-          "value": "$136.68B",
-          "sevenDayChange": "\u2192 +0.00%",
-          "changeDirection": "flat",
-          "historicalPercentile5Y": 72.0,
-          "status": "supportive",
-          "velocity": "flat",
+          "value": "$-34.59B",
+          "sevenDayChange": "\u2198 -160.64%",
+          "changeDirection": "down",
+          "historicalPercentile5Y": 42.7,
+          "status": "neutral",
+          "velocity": "falling",
           "trendData": [
             {
               "date": "8/25",
@@ -2525,23 +2525,23 @@
             },
             {
               "date": "12/24",
-              "value": 136.677
+              "value": 126.053
             },
             {
               "date": "12/28",
-              "value": 136.677
+              "value": 126.707
             },
             {
               "date": "12/29",
-              "value": 136.677
+              "value": 126.242
             },
             {
               "date": "12/30",
-              "value": 136.677
+              "value": -34.591
             },
             {
               "date": "12/31",
-              "value": 136.677
+              "value": -34.591
             }
           ],
           "percentileData": [
@@ -2588,17 +2588,17 @@
           ],
           "isExtra": false,
           "factorId": "delta_net_liq_13w",
-          "score": 71.95
+          "score": 42.66
         },
         {
           "id": "tga-deviation",
           "name": "TGA Deviation",
-          "value": "$-14.81B",
-          "sevenDayChange": "\u2198 -51.87%",
-          "changeDirection": "down",
-          "historicalPercentile5Y": 41.2,
+          "value": "$34.61B",
+          "sevenDayChange": "\u2197 +49.42%",
+          "changeDirection": "up",
+          "historicalPercentile5Y": 55.9,
           "status": "neutral",
-          "velocity": "flat",
+          "velocity": "falling",
           "trendData": [
             {
               "date": "8/25",
@@ -2954,11 +2954,11 @@
             },
             {
               "date": "12/30",
-              "value": -14.8135
+              "value": 34.607
             },
             {
               "date": "12/31",
-              "value": -14.8135
+              "value": 34.607
             }
           ],
           "percentileData": [
@@ -3005,7 +3005,7 @@
           ],
           "isExtra": false,
           "factorId": "tga_dev_signed",
-          "score": 58.78
+          "score": 44.11
         },
         {
           "id": "on-rrp-buffer-risk",
@@ -3427,10 +3427,10 @@
         {
           "id": "fed-total-assets",
           "name": "Fed Total Assets",
-          "value": "$6758.06B",
-          "sevenDayChange": "\u2197 +8.38%",
-          "changeDirection": "up",
-          "historicalPercentile5Y": 26.6,
+          "value": "$6750.64B",
+          "sevenDayChange": "\u2198 -7.43%",
+          "changeDirection": "down",
+          "historicalPercentile5Y": 25.3,
           "status": "restrictive",
           "velocity": "flat",
           "trendData": [
@@ -3788,11 +3788,11 @@
             },
             {
               "date": "12/30",
-              "value": 6758.063
+              "value": 6750.637
             },
             {
               "date": "12/31",
-              "value": 6758.063
+              "value": 6750.637
             }
           ],
           "percentileData": [
@@ -3842,10 +3842,10 @@
         {
           "id": "treasury-general-account",
           "name": "Treasury General Account",
-          "value": "$872.52B",
-          "sevenDayChange": "\u2198 -51.87%",
-          "changeDirection": "down",
-          "historicalPercentile5Y": 71.9,
+          "value": "$925.19B",
+          "sevenDayChange": "\u2197 +52.66%",
+          "changeDirection": "up",
+          "historicalPercentile5Y": 78.1,
           "status": "supportive",
           "velocity": "flat",
           "trendData": [
@@ -4203,11 +4203,11 @@
             },
             {
               "date": "12/30",
-              "value": 872.525
+              "value": 925.189
             },
             {
               "date": "12/31",
-              "value": 872.525
+              "value": 925.189
             }
           ],
           "percentileData": [
@@ -4245,11 +4245,11 @@
             },
             {
               "range": "80-90",
-              "freq": 183
+              "freq": 189
             },
             {
               "range": "90-100",
-              "freq": 189
+              "freq": 183
             }
           ],
           "isExtra": true
@@ -4681,7 +4681,7 @@
       "trendDirection": "stable",
       "percentile5Y": 17.5,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
+      "updatedAt": "2026-12-31T23:01:38Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -9635,7 +9635,7 @@
       "trendDirection": "stable",
       "percentile5Y": 85.6,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
+      "updatedAt": "2026-12-31T23:01:38Z",
       "color": "#14b8a6",
       "trendData": [
         {
@@ -13331,14 +13331,14 @@
     {
       "slug": "rates",
       "name": "Rates",
-      "score": 35.9,
+      "score": 34.5,
       "prevScore": 35.8,
-      "sevenDayChangePct": 0.28,
+      "sevenDayChangePct": -3.63,
       "trendDays": 2,
       "trendDirection": "stable",
-      "percentile5Y": 48.1,
+      "percentile5Y": 44.6,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
+      "updatedAt": "2026-12-31T23:01:38Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -13699,7 +13699,7 @@
         },
         {
           "date": "12/31",
-          "value": 35.9
+          "value": 34.5
         }
       ],
       "factors": [
@@ -14540,12 +14540,12 @@
         {
           "id": "10y-breakeven",
           "name": "10Y Breakeven",
-          "value": "2.16%",
-          "sevenDayChange": "\u2198 -0 bps",
-          "changeDirection": "down",
-          "historicalPercentile5Y": 15.0,
+          "value": "2.20%",
+          "sevenDayChange": "\u2197 +0 bps",
+          "changeDirection": "up",
+          "historicalPercentile5Y": 19.0,
           "status": "supportive",
-          "velocity": "flat",
+          "velocity": "falling",
           "trendData": [
             {
               "date": "8/25",
@@ -14905,7 +14905,7 @@
             },
             {
               "date": "12/31",
-              "value": 0.0216
+              "value": 0.022
             }
           ],
           "percentileData": [
@@ -14915,7 +14915,7 @@
             },
             {
               "range": "10-20",
-              "freq": 108
+              "freq": 109
             },
             {
               "range": "20-30",
@@ -14947,12 +14947,12 @@
             },
             {
               "range": "90-100",
-              "freq": 134
+              "freq": 133
             }
           ],
           "isExtra": false,
           "factorId": "t10yie",
-          "score": 84.97
+          "score": 81.01
         },
         {
           "id": "5y-real-rate",
@@ -15796,7 +15796,7 @@
       "trendDirection": "stable",
       "percentile5Y": 18.1,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
+      "updatedAt": "2026-12-31T23:01:38Z",
       "color": "#ef4444",
       "trendData": [
         {
@@ -17841,7 +17841,7 @@
       "trendDirection": "declining",
       "percentile5Y": 22.0,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
+      "updatedAt": "2026-12-31T23:01:38Z",
       "color": "#f97316",
       "trendData": [
         {
@@ -20301,7 +20301,7 @@
       "trendDirection": "stable",
       "percentile5Y": 89.3,
       "lastUpdated": "Updated Dec 31, 2026",
-      "updatedAt": "2026-12-31T21:31:25Z",
+      "updatedAt": "2026-12-31T23:01:38Z",
       "color": "#14b8a6",
       "trendData": [
         {
@@ -21503,8 +21503,8 @@
         {
           "id": "wti-oil",
           "name": "WTI Oil",
-          "value": "$80.63",
-          "sevenDayChange": "\u2198 -2.55%",
+          "value": "$80.64",
+          "sevenDayChange": "\u2198 -2.54%",
           "changeDirection": "down",
           "historicalPercentile5Y": 0.0,
           "status": "supportive",
@@ -21868,7 +21868,7 @@
             },
             {
               "date": "12/31",
-              "value": 80.63
+              "value": 80.64
             }
           ],
           "percentileData": [
@@ -22784,12 +22784,12 @@
       "pts": 0.09
     },
     {
-      "name": "Regional Banks vs SPY",
+      "name": "Bank Reserves",
       "pts": 0.06
     },
     {
-      "name": "10Y Breakeven",
-      "pts": 0.05
+      "name": "Regional Banks vs SPY",
+      "pts": 0.06
     },
     {
       "name": "Collateral/Repo Friction",
@@ -22814,10 +22814,6 @@
   ],
   "scoreDrag": [
     {
-      "name": "Net Liquidity Momentum (13W)",
-      "pts": -0.01
-    },
-    {
       "name": "Corridor Friction 1",
       "pts": -0.04
     },
@@ -22834,8 +22830,24 @@
       "pts": -0.14
     },
     {
+      "name": "10Y Breakeven",
+      "pts": -0.15
+    },
+    {
+      "name": "Fed Net Liquidity",
+      "pts": -0.25
+    },
+    {
+      "name": "TGA Deviation",
+      "pts": -0.31
+    },
+    {
       "name": "VIX",
       "pts": -0.89
+    },
+    {
+      "name": "Net Liquidity Momentum (13W)",
+      "pts": -1.05
     },
     {
       "name": "VIX Term Structure",
