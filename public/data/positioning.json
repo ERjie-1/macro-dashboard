@@ -1,15 +1,15 @@
 {
   "calibrationVersion": "v2-20261121",
   "asOfTradingDate": "2026-12-31",
-  "generatedAtUtc": "2027-01-01T21:31:37Z",
-  "generatedAtEt": "2027-01-01T16:31:37.053017-05:00",
+  "generatedAtUtc": "2027-01-01T23:01:57Z",
+  "generatedAtEt": "2027-01-01T18:01:57.325048-05:00",
   "sessionScope": "post_close",
   "sourceFreshness": {
     "optionsSpotDate": "2026-12-31",
     "cotAsOfDate": null,
     "riskFreeRate": 0.0414
   },
-  "updatedAt": "2027-01-01T21:31:37.053017+00:00",
+  "updatedAt": "2027-01-01T23:01:57.325048+00:00",
   "vixTermStructure": {
     "points": [
       {
